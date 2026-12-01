@@ -58,3 +58,17 @@ BiG Super, Novos Montantes, Standard, TOP e Renda Mensal. Foram confirmados pelo
 
 - BPstat. Há valor novo: setembro de 2026, Portugal 1,82%, publicado a 02/11/2026 (série 12519807). Zona euro 2,37% (BCE, MIR de 02/11/2026). O `data/referencias.json` ainda tem agosto (1,63% e 2,18%). Os dados de outubro saem a 02/12/2026
 - Fórum, post do JRJordao. Última atualização a 24/11/2026. A tabela é imagem e não se lê
+
+## Segunda tentativa nos "Não consegui confirmar" (pedida pelo Franklin)
+
+- Bankinter, Net Boas Vindas. Abriu a FIN em bankinter.pt/documents/20182/502178/FIN+Deposito+NET+BV.pdf (sem www, caminho 502178). Confirma 6 meses a 3,00%, sem máximo, só para novos clientes com novos fundos. **O mínimo é 10.000€ e não 1.000€.** A FIN tem a referência 01.062024, por isso não prova que esteja em vigor hoje.
+- ActivoBank, Dinheiro Novo. A homepage PT confirma 3% a 90 dias, mínimo 5.000€, máximo 125.000€ (que não está guardado), só novos montantes dos últimos 30 dias. **Mas a homepage EN diz "Campaign valid from 23/10 to 30/11/2026"**, ou seja, terminou ontem. A PT não mostra data de fim.
+- ActivoBank, Dinheiro Novo Plus. Não aparece na homepage PT nem na EN, e o preçário de julho também não o tem. Provavelmente já não existe. A FIN SC0788 continua bloqueada.
+- BiG, linha a linha. Corrige o complemento, onde estava "confirmado pelo conjunto":
+  - Super 3 meses a 4,00%: confirmado na FIN PTDP2026040 (big.pt sem www), com condições válidas desde 01/12/2026, mínimo 5.000€, máximo 50.000€, só novos clientes com novos recursos.
+  - Super 6 meses a 3,50%: a taxa bate certo, mas o preçário dá mínimo de 10.000€ e não 5.000€.
+  - TOP 1,75%, 2,00% e 2,25%: confirmado, porque o nome está na mesma linha. O mínimo fica ambíguo.
+  - Renda Mensal 1,85% e 2,10%: confirmado, com mínimo de 10.000€.
+  - Novos Montantes 2,75% e Standard 1,50%, 1,75% e 2,00%: **continuam sem confirmação.** A FIN PTDP2026033 não abre, e no preçário não há nenhum 2,75% a 3 meses, só o GO a 6 meses.
+- Montepio, Poupança Super. Continua à venda: a página EN dos depósitos lista-o com botão Subscribe, a 3 anos, de 1,750% a 2,250%, de 2.500€ a 500.000€. Está fora da grelha de prazos.
+- Atlântico, DP ATLANTICO. Confirmado no preçário de 30/11/2026: 3, 6 e 12 meses a 3,000%, 18 meses a 2,250%, de 500€ a 500.000€, sem condição de novos clientes. Não encontrei FIN.
