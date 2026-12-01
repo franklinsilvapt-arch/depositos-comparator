@@ -1,0 +1,17 @@
+{
+  "_nota": "Novo Banco, DP Não Mobilizável 2 Anos. A entrada tinha 2,10% e mínimo de 100.000€, citando a FIN versão 8051/2 de 08/2026. A FIN que está hoje no link do próprio ficheiro é a versão 8051/2 de 09/2026 e diz TANB 2,75%, mínimo de constituição 500€ e sem máximo. O cartão do site concorda com a FIN. Lido a 2026-12-01.",
+  "taxas": [
+    {"id": "novobanco-nao-mobilizavel-2a", "prazo": "24", "de": 2.1, "para": 2.75}
+  ],
+  "campos": [
+    {"id": "novobanco-nao-mobilizavel-2a", "campo": "min", "de": 100000, "para": 500}
+  ],
+  "notas_sub": [
+    {"id": "novobanco-nao-mobilizavel-2a",
+     "antigo": "Para qualquer cliente particular. Mínimo de 100.000€, sem máximo.",
+     "novo": "Para qualquer cliente particular. Mínimo de 500€, sem máximo."},
+    {"id": "novobanco-nao-mobilizavel-2a",
+     "antigo": "TANB de 2,10% a 24 meses confirmada a 2026-11-16 na FIN do Novo Banco, versão 8051/2 de 08/2026.",
+     "novo": "TANB de 2,75% a 24 meses confirmada a 2026-12-01 na FIN do Novo Banco, versão 8051/2 de 09/2026, e no cartão do produto em novobanco.pt. A ronda de 2026-11-16 tinha 2,10% e mínimo de 100.000€, que não constam de nenhuma das duas fontes."}
+  ]
+}
