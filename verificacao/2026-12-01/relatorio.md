@@ -75,3 +75,10 @@ Nenhuma entrada tem `a_confirmar` a true e nenhuma nota diz "A CONFIRMAR". A reg
 ## Próximo passo
 
 Aprovas ou corriges o que está em "Mudou" e em "Novo", e só depois é que se escrevem os patches em `verificacao/2026-12-01/` e se dispara o `aplicar-alteracoes.yml` com o caminho do `ronda.json`. Nada no `data/depositos.json` foi tocado.
+## Acrescento das 17:00 UTC (execução de teste)
+
+Leitura da API das GitHub Actions (GET /repos/franklinsilvapt-arch/REPO/actions/workflows): funcionou nos três repos, sem erro. O `aplicar-alteracoes.yml` aparece e está ativo em depositos-comparator, corretoras-comparator e savings-comparator. Não disparei nenhum workflow.
+
+As rondas foram aplicadas às 16:51 e 16:52 UTC, antes de o `complemento.md` desta pasta ter sido publicado. O resultado da reverificação das entradas que faltavam está nesse ficheiro.
+- O patch do Novo Banco DP Não Mobilizável 2 Anos já está em produção a 2,75%, com mínimo de 500€. A FIN fin_dp_nao_mobilizavel_2_anos.pdf (8051/2, 08/2026) lida às 16:50 ainda dizia 2,10%, com mínimo de 100.000€. Os 2,75% vêm do cartão da listagem. Convém confirmar à vista qual FIN está em vigor.
+- As 14 mudanças e os 9 depósitos novos do complemento não entraram. Por exemplo, a entrada ActivoBank Novos Clientes continua a 3,00% a 3 meses, e a página diz 3,50% a 180 dias.
