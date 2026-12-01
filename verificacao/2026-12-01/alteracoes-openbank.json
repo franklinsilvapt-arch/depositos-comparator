@@ -1,0 +1,17 @@
+{
+  "_nota": "Openbank. A página openbank.pt/depositos-bancarios mostra hoje três depósitos: Depósito Open 6 Meses e Depósito Open 12 Meses, ambos a 1,90% e sem restrição de novos clientes, e o Depósito Open 6 Meses Novos Clientes Tri a 2,50%. A nossa entrada é a dos novos clientes e tinha três prazos, 3 meses a 2,30%, 6 meses a 2,50% e 12 meses a 2,30%. Os prazos de 3 e 12 meses já não existem neste produto. Lido a 2026-12-01.",
+  "campos": [
+    {"id": "openbank-tri", "campo": "prazos",
+     "de": {"3": {"tanb": 2.3}, "6": {"tanb": 2.5}, "12": {"tanb": 2.3}},
+     "para": {"6": {"tanb": 2.5}}}
+  ],
+  "notas_sub": [
+    {"id": "openbank-tri",
+     "antigo": "Três prazos: 3 meses a 2,30%, 6 meses a 2,50% e 12 meses a 2,30%. Mobilização antecipada remunerada a 0,20% TANB pelo período decorrido.",
+     "novo": "Um prazo só: 6 meses a 2,50%, com juros pagos trimestralmente, a meio do prazo e no fim. Mobilização antecipada remunerada a 0,20% TANB pelo período decorrido."}
+  ],
+  "notas_add": [
+    {"id": "openbank-tri",
+     "texto": "Confirmado a 2026-12-01 em openbank.pt/depositos-a-prazo-juros-6-meses. O produto passou a ter um prazo único de 6 meses a 2,50% TANB, a partir de 1€ e sem montante máximo, com código promocional DEPWELCOMEPT e abertura de uma Conta à Ordem Open. Os prazos de 3 e 12 meses a 2,30% deixaram de constar. O Depósito Open 6 Meses e o Depósito Open 12 Meses, ambos a 1,90% e abertos a qualquer cliente, não estão neste comparador."}
+  ]
+}
