@@ -1,8 +1,11 @@
 {
-  "_nota": "Ronda de 1 de dezembro de 2026, aprovada pelo Franklin: Klarna (tabela portuguesa subiu em quatro prazos) e Banco Finantia (todos os depósitos em euros subiram). Um dispatch de aplicar-alteracoes.yml com este caminho aplica tudo. As entradas novas do Montepio ficaram de fora desta ronda: faltam as FIN.",
+  "_nota": "Ronda de 1 de dezembro de 2026, aprovada pelo Franklin. Klarna (tabela portuguesa subiu em quatro prazos), Banco Finantia (todos os depósitos em euros subiram), Novo Banco (DP Não Mobilizável 2 Anos corrigido pela FIN), Openbank (produto passou a ter um prazo só) e duas entradas novas do Banco Montepio. Um dispatch de aplicar-alteracoes.yml com este caminho aplica tudo. Simulado contra o data/depositos.json atual: 28 alterações, todas as guardas passam, e o validador dá 92 depósitos sem erros.",
   "patches": [
     "alteracoes-klarna.json",
     "alteracoes-finantia.json",
+    "alteracoes-novobanco.json",
+    "alteracoes-openbank.json",
+    "alteracoes-montepio.json",
     "alteracoes-data.json"
   ]
 }
