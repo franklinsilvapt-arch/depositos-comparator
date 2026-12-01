@@ -1,6 +1,6 @@
 {
   "meta": {
-    "data_verificacao": "2026-11-16",
+    "data_verificacao": "2026-12-01",
     "fonte_principal": "https://www.literaciafinanceira.pt/artigos/melhores-depositos-a-prazo",
     "nota": "Fonte de verdade da lista. Editar só depois de aprovar o relatório mensal.",
     "cadencia": "quinzenal: dias 1 e 16",
@@ -500,13 +500,13 @@
       "produto": "Conta poupança a prazo fixo",
       "prazos": {
         "3": {
-          "tanb": 2.29
+          "tanb": 3.3
         },
         "6": {
-          "tanb": 2.42
+          "tanb": 3.4
         },
         "12": {
-          "tanb": 2.95
+          "tanb": 3.57
         },
         "24": {
           "tanb": 3.15
@@ -526,11 +526,12 @@
       "notas": [
         "Banco sueco: garantia do fundo de depósitos da Suécia até 1.050.000 SEK (cerca de 100.000€).",
         "Sem retenção na fonte: recebes os juros brutos e declaras no anexo J do IRS.",
-        "Sem mínimo nem máximo. Prazos de 3 a 48 meses (TANB entre 2,29% e 3,24%): 3m 2,29%, 6m 2,42%, 9m 2,54%, 12m 2,95%, 18m 3,11%, 24m 3,15%, 36m 3,19% e 48m 3,24%. Levantamento antecipado só nos 14 dias após a adesão. Não renova.",
+        "Sem mínimo nem máximo. Prazos de 3 a 48 meses (TANB entre 2,54% e 3,70%): 3m 3,30%, 6m 3,40%, 9m 2,54%, 12m 3,57%, 18m 3,70%, 24m 3,15%, 36m 3,19% e 48m 3,24%. Levantamento antecipado só nos 14 dias após a adesão. Não renova.",
         "Abertura pela app. Transferências gratuitas.",
         "Tabela dos oito prazos confirmada a 2026-10-02 em klarna.com/pt/conta-poupanca/, a página portuguesa da Klarna. O domínio bloqueia leitura automática, a confirmação foi feita à vista. A página alemã publica outra tabela, com cinco prazos e taxas diferentes, por isso só serve a portuguesa.",
         "Taxas confirmadas a 2026-10-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-10-09, os 6 meses desceram de 2,59% para 2,15% e os 12 meses de 3,00% para 2,95%.",
-        "Taxas confirmadas a 2026-11-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-10-16, os 3 meses subiram de 1,84% para 2,29%, os 6 meses de 2,15% para 2,42% e os 9 meses de 2,46% para 2,54%. De 12 meses para cima não mudou."
+        "Taxas confirmadas a 2026-11-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-10-16, os 3 meses subiram de 1,84% para 2,29%, os 6 meses de 2,15% para 2,42% e os 9 meses de 2,46% para 2,54%. De 12 meses para cima não mudou.",
+        "Taxas confirmadas a 2026-12-01 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-11-16, os 3 meses subiram de 2,29% para 3,30%, os 6 meses de 2,42% para 3,40%, os 12 meses de 2,95% para 3,57% e os 18 meses de 3,11% para 3,70%. Os 9, 24, 36 e 48 meses não mudaram. A página contradiz-se quanto ao intervalo de taxas e quanto ao levantamento antecipado: a tabela do produto foi a fonte usada."
       ],
       "a_confirmar": false
     },
@@ -580,10 +581,10 @@
       "produto": "DP Jump",
       "prazos": {
         "6": {
-          "tanb": 3.0
+          "tanb": 3.1
         },
         "12": {
-          "tanb": 3.1
+          "tanb": 3.3
         }
       },
       "min": 50000,
@@ -603,7 +604,8 @@
         "Transferências para fora do banco custam 0,50€.",
         "Montante de investimento de 50.000€ a 500.000€, segundo a página do banco.",
         "A página do banco já não usa o nome comercial: o 6 e o 12 meses aparecem como Depósitos em Destaque e o 24 meses como Mobilização Antecipada e Mobilização Semestral. O nome mantém-se nos ficheiros FIN.",
-        "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta."
+        "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta.",
+        "Taxas confirmadas a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 6 meses subiram de 3,00% para 3,10% e os 12 meses de 3,10% para 3,30%."
       ],
       "a_confirmar": false
     },
@@ -613,7 +615,7 @@
       "produto": "DP Visão",
       "prazos": {
         "24": {
-          "tanb": 3.15
+          "tanb": 3.35
         }
       },
       "min": 50000,
@@ -634,7 +636,8 @@
         "Montante de investimento de 50.000€ a 500.000€, segundo a página do banco.",
         "A página do banco já não usa o nome comercial: o 6 e o 12 meses aparecem como Depósitos em Destaque e o 24 meses como Mobilização Antecipada e Mobilização Semestral. O nome mantém-se nos ficheiros FIN.",
         "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta.",
-        "O banco publica duas variantes a 24 meses, ambas a 3,15% e ambas de 50.000€ a 500.000€. A de Mobilização Antecipada paga juros no vencimento e permite resgate a qualquer momento com penalização. A de Mobilização Semestral paga juros semestrais e só permite resgate nas datas de juros, com aviso de sete dias. Confirmado a 2026-11-01."
+        "O banco publica duas variantes a 24 meses, ambas a 3,15% e ambas de 50.000€ a 500.000€. A de Mobilização Antecipada paga juros no vencimento e permite resgate a qualquer momento com penalização. A de Mobilização Semestral paga juros semestrais e só permite resgate nas datas de juros, com aviso de sete dias. Confirmado a 2026-11-01.",
+        "Taxa confirmada a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 24 meses subiram de 3,15% para 3,35%. A página mostra duas variantes a 3,35%, Mobilização Antecipada e Mobilização Semestral."
       ],
       "a_confirmar": false
     },
@@ -672,14 +675,8 @@
       "banco": "Openbank",
       "produto": "DP Novos Clientes Tri",
       "prazos": {
-        "3": {
-          "tanb": 2.3
-        },
         "6": {
           "tanb": 2.5
-        },
-        "12": {
-          "tanb": 2.3
         }
       },
       "min": 1,
@@ -699,7 +696,8 @@
         "Mobilizável: se levantares antes do fim, recebes 0,20% TANB sobre o período.",
         "Sucursal do Santander em Espanha: garantia do fundo espanhol, com retenção de IRS em Portugal.",
         "Conta sem custos e transferências gratuitas.",
-        "Três prazos: 3 meses a 2,30%, 6 meses a 2,50% e 12 meses a 2,30%. Mobilização antecipada remunerada a 0,20% TANB pelo período decorrido."
+        "Um prazo só: 6 meses a 2,50%, com juros pagos trimestralmente, a meio do prazo e no fim. Mobilização antecipada remunerada a 0,20% TANB pelo período decorrido.",
+        "Confirmado a 2026-12-01 em openbank.pt/depositos-a-prazo-juros-6-meses. O produto passou a ter um prazo único de 6 meses a 2,50% TANB, a partir de 1€ e sem montante máximo, com código promocional DEPWELCOMEPT e abertura de uma Conta à Ordem Open. Os prazos de 3 e 12 meses a 2,30% deixaram de constar. O Depósito Open 6 Meses e o Depósito Open 12 Meses, ambos a 1,90% e abertos a qualquer cliente, não estão neste comparador."
       ],
       "a_confirmar": false
     },
@@ -911,13 +909,13 @@
       "produto": "Depósito Não Mobilizável",
       "prazos": {
         "6": {
-          "tanb": 2.8
-        },
-        "12": {
           "tanb": 2.9
         },
+        "12": {
+          "tanb": 3.1
+        },
         "24": {
-          "tanb": 2.95
+          "tanb": 3.15
         }
       },
       "min": 50000,
@@ -929,7 +927,8 @@
         "Não permite mobilização antecipada.",
         "Transferências para fora do banco custam 0,50€.",
         "Montante de investimento de 50.000€ a 500.000€, segundo a página do banco.",
-        "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta."
+        "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta.",
+        "Taxas confirmadas a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 6 meses subiram de 2,80% para 2,90%, os 12 meses de 2,90% para 3,10% e os 24 meses de 2,95% para 3,15%."
       ],
       "a_confirmar": false
     },
@@ -946,13 +945,13 @@
       "produto": "Depósito Mobilizável",
       "prazos": {
         "6": {
-          "tanb": 2.55
-        },
-        "12": {
           "tanb": 2.65
         },
+        "12": {
+          "tanb": 2.85
+        },
         "24": {
-          "tanb": 2.7
+          "tanb": 2.9
         }
       },
       "min": 50000,
@@ -965,7 +964,8 @@
         "Mobilização sem penalização nas datas de pagamento de juros. Noutro momento, penalização dos juros do período.",
         "Transferências para fora do banco custam 0,50€.",
         "Montante de investimento de 50.000€ a 500.000€, segundo a página do banco.",
-        "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta."
+        "TANB confirmadas a 2026-10-16 em finantia.com. Montantes de 50.000€ a 500.000€ em toda a oferta.",
+        "Taxas confirmadas a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 6 meses subiram de 2,55% para 2,65%, os 12 meses de 2,65% para 2,85% e os 24 meses de 2,70% para 2,90%."
       ],
       "a_confirmar": false
     },
@@ -2506,7 +2506,7 @@
       "canal": "Digital",
       "custo_conta": null,
       "url": "https://www.bancocarregosa.com/nextgen/pt/depositos-a-prazo/",
-      "url_fin": null,
+      "url_fin": "https://www.bancocarregosa.com/nextgen/pt/repositorio/next-move.pdf",
       "a_confirmar": false,
       "idade_max": 30,
       "novos": null,
@@ -2526,7 +2526,8 @@
         "Exclusivo para clientes do canal NextGen com todos os titulares até aos 30 anos. Mínimo de 1.000€. O máximo é o dobro do que tiveres colocado no Welcome Boost.",
         "Mobilização antecipada com penalização de 80% dos juros. Não renova.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 2,25% a 3 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2."
+        "TANB de 2,25% a 3 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2.",
+        "TANB de 2,25% a 3 meses confirmada a 2026-12-01 na FIN Mod0741V01_BC_PT_06-26. A FIN acrescenta que o máximo é o dobro do montante aplicado no Welcome Boost e que o depósito tem de ser constituído no mês seguinte ao vencimento desse, por homebanking, com o capital e juros do Welcome Boost mais novos montantes."
       ]
     },
     {
@@ -2536,7 +2537,7 @@
       "canal": "Digital",
       "custo_conta": null,
       "url": "https://www.bancocarregosa.com/nextgen/pt/depositos-a-prazo/",
-      "url_fin": null,
+      "url_fin": "https://www.bancocarregosa.com/nextgen/pt/repositorio/quick-win.pdf",
       "a_confirmar": false,
       "idade_max": 30,
       "novos": null,
@@ -2559,7 +2560,8 @@
         "Exclusivo para clientes do canal NextGen com todos os titulares até aos 30 anos. A partir de 1.000€, que é um mínimo muito mais baixo do que os 25.000€ do Depósito a Prazo normal com as mesmas taxas.",
         "Mobilização antecipada com penalização de 80% dos juros. Não renova.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2. O banco publica os dois prazos como produtos separados."
+        "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2. O banco publica os dois prazos como produtos separados.",
+        "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-12-01 na FIN Mod0745V01_BC_PT_09-26. A FIN dá o prazo como mínimo de 1 dia e máximo de 180 dias, e a penalização por mobilização antecipada em escada: até 25% do prazo decorrido perde 100% dos juros, de 25% a 75% perde 75% e acima de 75% perde 50%."
       ]
     },
     {
@@ -2781,10 +2783,10 @@
       "produto": "DP Não Mobilizável 2 Anos",
       "prazos": {
         "24": {
-          "tanb": 2.1
+          "tanb": 2.75
         }
       },
-      "min": 100000,
+      "min": 500,
       "max": null,
       "novos": null,
       "mobilizacao": "nao",
@@ -2797,9 +2799,130 @@
       "url": "https://www.novobanco.pt/particulares/poupancas/depositos-a-prazo",
       "url_fin": "https://www.novobanco.pt/content/dam/novobancopublicsites/docs/pdfs/depositos-e-poupancas/fin_dp_nao_mobilizavel_2_anos.pdf.coredownload.inline.pdf",
       "notas": [
-        "Para qualquer cliente particular. Mínimo de 100.000€, sem máximo.",
+        "Para qualquer cliente particular. Mínimo de 500€, sem máximo.",
         "Não permite mobilização antecipada, nem total nem parcial. Não renova e não permite reforços. Juros pagos anualmente.",
-        "TANB de 2,10% a 24 meses confirmada a 2026-11-16 na FIN do Novo Banco, versão 8051/2 de 08/2026."
+        "TANB de 2,75% a 24 meses confirmada a 2026-12-01 na FIN do Novo Banco, versão 8051/2 de 09/2026, e no cartão do produto em novobanco.pt. A ronda de 2026-11-16 tinha 2,10% e mínimo de 100.000€, que não constam de nenhuma das duas fontes."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "montepio-especial-6m-novos-capitais",
+      "banco": "Banco Montepio",
+      "produto": "Depósito Especial 6 Meses Novos Capitais",
+      "prazos": {
+        "6": {
+          "tanb": 2.5
+        }
+      },
+      "min": 1500,
+      "max": 150000,
+      "novos": "montantes",
+      "mobilizacao": "parcial",
+      "mobil_nota": "Permite, com penalização total dos juros. Mínimo de 500€ e em múltiplos de 50€",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo/deposito-especial-6-meses-novos-capitais",
+      "url_fin": null,
+      "notas": [
+        "Exclusivo para Novos Capitais, ou seja montantes que entraram no banco nos 15 dias de calendário anteriores à constituição, sem contar com dinheiro de contas já existentes nem com resgates de aplicações no grupo Montepio.",
+        "TANB de 2,500%. Há uma TANB preferencial de 3,500% para quem subscrever o PPR Garantia de Futuro no montante mínimo de 1.500€ durante o prazo do depósito. A taxa que está no comparador é a standard, que é a que se obtém sem subscrever nada.",
+        "Prazo de 6 meses, não renovável, sem reforços, de 1.500€ a 150.000€. Depósito disponível para subscrição até 31/12/2026.",
+        "Mobilização antecipada permitida, com penalização total dos juros, por um mínimo de 500€ e em múltiplos de 50€.",
+        "Disponível no Montepio24 (Web e App) e nos balcões. Juros no vencimento e com retenção de IRS na fonte: o simulador do banco mostra 5.045,00€ no fim para 5.000€ aplicados, o que corresponde a 62,50€ de juros brutos menos 28% de retenção.",
+        "Confirmado a 2026-12-01 na listagem de depósitos a prazo e na página do produto em bancomontepio.pt."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "montepio-especial-6m",
+      "banco": "Banco Montepio",
+      "produto": "Depósito Especial 6 Meses",
+      "prazos": {
+        "6": {
+          "tanb": 2.25
+        }
+      },
+      "min": 1500,
+      "max": 150000,
+      "novos": null,
+      "mobilizacao": "parcial",
+      "mobil_nota": "Permite",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo",
+      "url_fin": null,
+      "notas": [
+        "Aberto a qualquer cliente particular, sem exigência de novos capitais nem de domiciliação de ordenado.",
+        "TANB de 2,250%. Há uma TANB preferencial de 3,000% para quem subscrever o PPR Garantia de Futuro no montante mínimo de 1.500€ durante o prazo do depósito. A taxa que está no comparador é a standard.",
+        "Prazo de 6 meses, não renovável, sem reforços, de 1.500€ a 150.000€. Depósito disponível para subscrição até 31/12/2026.",
+        "Disponível no Montepio24 (Web e App) e nos balcões. Juros no vencimento e com retenção de IRS na fonte: o simulador do banco mostra 5.040,50€ no fim para 5.000€ aplicados, o que corresponde a 56,25€ de juros brutos menos 28% de retenção.",
+        "Confirmado a 2026-12-01 na listagem de depósitos a prazo em bancomontepio.pt. O folheto de taxas de juro em vigor desde 16-nov-2026 tem uma linha de fora de comercialização neste bloco, mas o produto continua na listagem do site com botão de subscrição ativo, por isso entra."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "big-especial-natal",
+      "banco": "Banco BiG",
+      "produto": "Depósito Especial Natal",
+      "prazos": {
+        "3": {
+          "tanb": 3.0
+        }
+      },
+      "min": 5000,
+      "max": 100000,
+      "novos": "montantes",
+      "mobilizacao": "total",
+      "mobil_nota": "Permite pelo montante total, com penalização de 100% dos juros",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.big.pt/TaxasDepositos/DepositosPrazo/",
+      "url_fin": "https://www.big.pt/TaxasDepositos/DepositosPrazo/FIN?DepositCode=PTDP2026NATAL1",
+      "notas": [
+        "Exclusivo a novos recursos entrados no banco nos 90 dias anteriores ao pedido, que se traduzam num aumento face à posição no início do período. Não contam vencimentos ou mobilizações de outras aplicações no BiG nem depósitos em numerário.",
+        "TANB de 3,00% a 3 meses. Mínimo de 5.000€ e máximo de 100.000€ por conta. Não renovável e sem reforços.",
+        "Mobilização antecipada possível pelo montante total, com penalização de 100% dos juros. Juros creditados na conta à ordem no vencimento, com retenção de IRS na fonte a 28%.",
+        "Constituição válida até 31/12/2026 às 15H.",
+        "Confirmado a 2026-12-01 na FIN do BiG, referência PTDP2026NATAL1, com condições válidas desde 01-12-2026."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "big-go",
+      "banco": "Banco BiG",
+      "produto": "Depósito GO",
+      "prazos": {
+        "6": {
+          "tanb": 2.75
+        }
+      },
+      "min": 5000,
+      "max": 250000,
+      "novos": "montantes",
+      "mobilizacao": "total",
+      "mobil_nota": "Permite pelo montante total, com penalização de 100% dos juros",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.big.pt/TaxasDepositos/DepositosPrazo/",
+      "url_fin": "https://www.big.pt/TaxasDepositos/DepositosPrazo/FIN?DepositCode=PTDP2026GO3",
+      "notas": [
+        "Exclusivo a novos recursos entrados no banco nos 90 dias anteriores ao pedido, que se traduzam num aumento face à posição no início do período. Não contam vencimentos ou mobilizações de outras aplicações no BiG nem depósitos em numerário.",
+        "TANB de 2,75% a 6 meses. Mínimo de 5.000€ e máximo de 250.000€ por conta. Não renovável e sem reforços.",
+        "Mobilização antecipada possível pelo montante total, com penalização de 100% dos juros. Juros creditados na conta à ordem no vencimento, com retenção de IRS na fonte a 28%.",
+        "Constituição válida até 29/01/2027 às 15H.",
+        "Confirmado a 2026-12-01 na FIN do BiG, referência PTDP2026GO3, com condições válidas desde 01-12-2026."
       ],
       "a_confirmar": false
     }
