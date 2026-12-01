@@ -1,0 +1,20 @@
+{
+  "_nota": "Banco Finantia, todos os depósitos em euros subiram. Lido a 2026-12-01 em finantia.com/pt/banca-privada/depositos-a-prazo (canónico finantia.com/private-banking/depositos-a-prazo-em-euros). Mínimo de 50.000€ e máximo de 500.000€ sem alteração.",
+  "taxas": [
+    {"id": "finantia-jump", "prazo": "6", "de": 3.0, "para": 3.1},
+    {"id": "finantia-jump", "prazo": "12", "de": 3.1, "para": 3.3},
+    {"id": "finantia-visao", "prazo": "24", "de": 3.15, "para": 3.35},
+    {"id": "finantia-naomob", "prazo": "6", "de": 2.8, "para": 2.9},
+    {"id": "finantia-naomob", "prazo": "12", "de": 2.9, "para": 3.1},
+    {"id": "finantia-naomob", "prazo": "24", "de": 2.95, "para": 3.15},
+    {"id": "finantia-mob", "prazo": "6", "de": 2.55, "para": 2.65},
+    {"id": "finantia-mob", "prazo": "12", "de": 2.65, "para": 2.85},
+    {"id": "finantia-mob", "prazo": "24", "de": 2.7, "para": 2.9}
+  ],
+  "notas_add": [
+    {"id": "finantia-jump", "texto": "Taxas confirmadas a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 6 meses subiram de 3,00% para 3,10% e os 12 meses de 3,10% para 3,30%."},
+    {"id": "finantia-visao", "texto": "Taxa confirmada a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 24 meses subiram de 3,15% para 3,35%. A página mostra duas variantes a 3,35%, Mobilização Antecipada e Mobilização Semestral."},
+    {"id": "finantia-naomob", "texto": "Taxas confirmadas a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 6 meses subiram de 2,80% para 2,90%, os 12 meses de 2,90% para 3,10% e os 24 meses de 2,95% para 3,15%."},
+    {"id": "finantia-mob", "texto": "Taxas confirmadas a 2026-12-01 na página de depósitos a prazo do Banco Finantia. Face a 2026-11-16, os 6 meses subiram de 2,55% para 2,65%, os 12 meses de 2,65% para 2,85% e os 24 meses de 2,70% para 2,90%."}
+  ]
+}
