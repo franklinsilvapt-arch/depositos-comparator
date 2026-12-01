@@ -1,0 +1,58 @@
+{
+  "_nota": "Banco Montepio, duas entradas novas. Confirmadas a 2026-12-01 na listagem de bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo e, no caso do Novos Capitais, também na página do produto. O preçário (folheto de taxas de juro, secção 17, entrada em vigor 16-nov-2026) confirma a condição do PPR e não tem domiciliação de ordenado em lado nenhum. O url_fin fica a null: o botão Documentação da página gera o PDF no browser, por blob, e não tem endereço público estável.",
+  "novos": [
+    {
+      "id": "montepio-especial-6m-novos-capitais",
+      "banco": "Banco Montepio",
+      "produto": "Depósito Especial 6 Meses Novos Capitais",
+      "prazos": {"6": {"tanb": 2.5}},
+      "min": 1500,
+      "max": 150000,
+      "novos": "montantes",
+      "mobilizacao": "parcial",
+      "mobil_nota": "Permite, com penalização total dos juros. Mínimo de 500€ e em múltiplos de 50€",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo/deposito-especial-6-meses-novos-capitais",
+      "url_fin": null,
+      "notas": [
+        "Exclusivo para Novos Capitais, ou seja montantes que entraram no banco nos 15 dias de calendário anteriores à constituição, sem contar com dinheiro de contas já existentes nem com resgates de aplicações no grupo Montepio.",
+        "TANB de 2,500%. Há uma TANB preferencial de 3,500% para quem subscrever o PPR Garantia de Futuro no montante mínimo de 1.500€ durante o prazo do depósito. A taxa que está no comparador é a standard, que é a que se obtém sem subscrever nada.",
+        "Prazo de 6 meses, não renovável, sem reforços, de 1.500€ a 150.000€. Depósito disponível para subscrição até 31/12/2026.",
+        "Mobilização antecipada permitida, com penalização total dos juros, por um mínimo de 500€ e em múltiplos de 50€.",
+        "Disponível no Montepio24 (Web e App) e nos balcões. Juros no vencimento e com retenção de IRS na fonte: o simulador do banco mostra 5.045,00€ no fim para 5.000€ aplicados, o que corresponde a 62,50€ de juros brutos menos 28% de retenção.",
+        "Confirmado a 2026-12-01 na listagem de depósitos a prazo e na página do produto em bancomontepio.pt."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "montepio-especial-6m",
+      "banco": "Banco Montepio",
+      "produto": "Depósito Especial 6 Meses",
+      "prazos": {"6": {"tanb": 2.25}},
+      "min": 1500,
+      "max": 150000,
+      "novos": null,
+      "mobilizacao": "parcial",
+      "mobil_nota": "Permite",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo",
+      "url_fin": null,
+      "notas": [
+        "Aberto a qualquer cliente particular, sem exigência de novos capitais nem de domiciliação de ordenado.",
+        "TANB de 2,250%. Há uma TANB preferencial de 3,000% para quem subscrever o PPR Garantia de Futuro no montante mínimo de 1.500€ durante o prazo do depósito. A taxa que está no comparador é a standard.",
+        "Prazo de 6 meses, não renovável, sem reforços, de 1.500€ a 150.000€. Depósito disponível para subscrição até 31/12/2026.",
+        "Disponível no Montepio24 (Web e App) e nos balcões. Juros no vencimento e com retenção de IRS na fonte: o simulador do banco mostra 5.040,50€ no fim para 5.000€ aplicados, o que corresponde a 56,25€ de juros brutos menos 28% de retenção.",
+        "Confirmado a 2026-12-01 na listagem de depósitos a prazo em bancomontepio.pt. O folheto de taxas de juro em vigor desde 16-nov-2026 tem uma linha de fora de comercialização neste bloco, mas o produto continua na listagem do site com botão de subscrição ativo, por isso entra."
+      ],
+      "a_confirmar": false
+    }
+  ]
+}
