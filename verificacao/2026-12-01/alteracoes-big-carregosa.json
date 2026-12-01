@@ -1,0 +1,69 @@
+{
+  "_nota": "Banco BiG, duas entradas novas, ambas confirmadas na Ficha de Informação Normalizada do próprio banco, lidas a 2026-12-01: FIN PTDP2026NATAL1 (Depósito Especial Natal) e FIN PTDP2026GO3 (Depósito GO). As duas FIN dizem 'Condições válidas desde 01-12-2026'. Mais os links das FIN do Next Move e do Quick Win do Carregosa NextGen, que estavam a null e foram confirmados a abrir, com as taxas a baterem certo com o que já tínhamos.",
+  "campos": [
+    {"id": "carregosa-next-move", "campo": "url_fin", "de": null,
+     "para": "https://www.bancocarregosa.com/nextgen/pt/repositorio/next-move.pdf"},
+    {"id": "carregosa-quick-win", "campo": "url_fin", "de": null,
+     "para": "https://www.bancocarregosa.com/nextgen/pt/repositorio/quick-win.pdf"}
+  ],
+  "notas_add": [
+    {"id": "carregosa-next-move",
+     "texto": "TANB de 2,25% a 3 meses confirmada a 2026-12-01 na FIN Mod0741V01_BC_PT_06-26. A FIN acrescenta que o máximo é o dobro do montante aplicado no Welcome Boost e que o depósito tem de ser constituído no mês seguinte ao vencimento desse, por homebanking, com o capital e juros do Welcome Boost mais novos montantes."},
+    {"id": "carregosa-quick-win",
+     "texto": "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-12-01 na FIN Mod0745V01_BC_PT_09-26. A FIN dá o prazo como mínimo de 1 dia e máximo de 180 dias, e a penalização por mobilização antecipada em escada: até 25% do prazo decorrido perde 100% dos juros, de 25% a 75% perde 75% e acima de 75% perde 50%."}
+  ],
+  "novos": [
+    {
+      "id": "big-especial-natal",
+      "banco": "Banco BiG",
+      "produto": "Depósito Especial Natal",
+      "prazos": {"3": {"tanb": 3.0}},
+      "min": 5000,
+      "max": 100000,
+      "novos": "montantes",
+      "mobilizacao": "total",
+      "mobil_nota": "Permite pelo montante total, com penalização de 100% dos juros",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.big.pt/TaxasDepositos/DepositosPrazo/",
+      "url_fin": "https://www.big.pt/TaxasDepositos/DepositosPrazo/FIN?DepositCode=PTDP2026NATAL1",
+      "notas": [
+        "Exclusivo a novos recursos entrados no banco nos 90 dias anteriores ao pedido, que se traduzam num aumento face à posição no início do período. Não contam vencimentos ou mobilizações de outras aplicações no BiG nem depósitos em numerário.",
+        "TANB de 3,00% a 3 meses. Mínimo de 5.000€ e máximo de 100.000€ por conta. Não renovável e sem reforços.",
+        "Mobilização antecipada possível pelo montante total, com penalização de 100% dos juros. Juros creditados na conta à ordem no vencimento, com retenção de IRS na fonte a 28%.",
+        "Constituição válida até 31/12/2026 às 15H.",
+        "Confirmado a 2026-12-01 na FIN do BiG, referência PTDP2026NATAL1, com condições válidas desde 01-12-2026."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "big-go",
+      "banco": "Banco BiG",
+      "produto": "Depósito GO",
+      "prazos": {"6": {"tanb": 2.75}},
+      "min": 5000,
+      "max": 250000,
+      "novos": "montantes",
+      "mobilizacao": "total",
+      "mobil_nota": "Permite pelo montante total, com penalização de 100% dos juros",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.big.pt/TaxasDepositos/DepositosPrazo/",
+      "url_fin": "https://www.big.pt/TaxasDepositos/DepositosPrazo/FIN?DepositCode=PTDP2026GO3",
+      "notas": [
+        "Exclusivo a novos recursos entrados no banco nos 90 dias anteriores ao pedido, que se traduzam num aumento face à posição no início do período. Não contam vencimentos ou mobilizações de outras aplicações no BiG nem depósitos em numerário.",
+        "TANB de 2,75% a 6 meses. Mínimo de 5.000€ e máximo de 250.000€ por conta. Não renovável e sem reforços.",
+        "Mobilização antecipada possível pelo montante total, com penalização de 100% dos juros. Juros creditados na conta à ordem no vencimento, com retenção de IRS na fonte a 28%.",
+        "Constituição válida até 29/01/2027 às 15H.",
+        "Confirmado a 2026-12-01 na FIN do BiG, referência PTDP2026GO3, com condições válidas desde 01-12-2026."
+      ],
+      "a_confirmar": false
+    }
+  ]
+}
