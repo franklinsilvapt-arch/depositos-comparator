@@ -1,0 +1,17 @@
+{
+  "_nota": "Klarna, tabela portuguesa. Lida a 2026-12-01 em klarna.com/pt/conta-poupanca/. A tabela do produto dá 3m 3,30%, 6m 3,40%, 9m 2,54%, 12m 3,57%, 18m 3,70%, 24m 3,15%, 36m 3,19% e 48m 3,24%, e o título diz 'Até 3,70%'. A página contradiz-se: a nota de rodapé 2 fala em 1,84% a 3,24% e a caixa de resumo em '3,30% - 3,24%'. Seguimos a tabela do produto, que é a fonte mais específica.",
+  "taxas": [
+    {"id": "klarna-fixo", "prazo": "3", "de": 2.29, "para": 3.3},
+    {"id": "klarna-fixo", "prazo": "6", "de": 2.42, "para": 3.4},
+    {"id": "klarna-fixo", "prazo": "12", "de": 2.95, "para": 3.57}
+  ],
+  "notas_sub": [
+    {"id": "klarna-fixo",
+     "antigo": "Sem mínimo nem máximo. Prazos de 3 a 48 meses (TANB entre 2,29% e 3,24%): 3m 2,29%, 6m 2,42%, 9m 2,54%, 12m 2,95%, 18m 3,11%, 24m 3,15%, 36m 3,19% e 48m 3,24%. Levantamento antecipado só nos 14 dias após a adesão. Não renova.",
+     "novo": "Sem mínimo nem máximo. Prazos de 3 a 48 meses (TANB entre 2,54% e 3,70%): 3m 3,30%, 6m 3,40%, 9m 2,54%, 12m 3,57%, 18m 3,70%, 24m 3,15%, 36m 3,19% e 48m 3,24%. Levantamento antecipado só nos 14 dias após a adesão. Não renova."}
+  ],
+  "notas_add": [
+    {"id": "klarna-fixo",
+     "texto": "Taxas confirmadas a 2026-12-01 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-11-16, os 3 meses subiram de 2,29% para 3,30%, os 6 meses de 2,42% para 3,40%, os 12 meses de 2,95% para 3,57% e os 18 meses de 3,11% para 3,70%. Os 9, 24, 36 e 48 meses não mudaram. A página contradiz-se quanto ao intervalo de taxas e quanto ao levantamento antecipado: a tabela do produto foi a fonte usada."}
+  ]
+}
