@@ -1,0 +1,17 @@
+{
+  "_nota": "Gerado por scripts/verificar_precarios.py a 2026-12-02. Só taxas de produtos existentes, cada uma com guarda no valor antigo. Rever antes de aplicar.",
+  "taxas": [
+    {
+      "id": "big-renda-mensal",
+      "prazo": "6",
+      "de": 1.85,
+      "para": 2.1
+    },
+    {
+      "id": "activo-dinheiro-novo-plus",
+      "prazo": "6",
+      "de": 2.6,
+      "para": 2.8
+    }
+  ]
+}
