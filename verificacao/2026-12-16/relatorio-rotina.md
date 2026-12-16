@@ -148,3 +148,10 @@ Os dois workflows passaram a gravar a cópia do histórico com a data do dia. Es
 
 - Confirmados com capturas do Franklin, sem mudanças: Santander Aforrador (1,00%), Banco Invest Choice Novos Montantes (2,75%), Invest Mais (2,30%) e Invest Depósito a Prazo (1,90%, 2,10%, 2,25% e 2,25%).
 - Exceção: Bison Rendimento Premium e Bison Growth ficam a 3,00% sem confirmação. O site do banco está em manutenção. Rever a 17 de dezembro.
+
+## Publicações, aprovadas pelo Franklin
+
+- literaciafinanceira.pt: página do índice, publicada às 12:13 UTC.
+- literaciafinanceira.pt: artigo dos melhores depósitos a prazo, com 13 taxas atualizadas, tabelas reordenadas e data de 16 de dezembro de 2026.
+- eupersonalfinance.eu: só os resumos de poupança e de corretoras por país. O resto do site não foi publicado.
+- Bankinter Digital (3 meses, 2,75%) e TOP (6 meses, 3,00%), que estão no artigo e não no comparador: confirmados nas páginas do banco. São só para novos montantes e o artigo não o diz.
