@@ -49,12 +49,12 @@
       "banco": "ActivoBank",
       "produto": "Depósito Novos Clientes AB",
       "prazos": {
-        "3": {
-          "tanb": 3
+        "6": {
+          "tanb": 3.5
         }
       },
       "min": 500,
-      "max": 50000,
+      "max": 100000,
       "novos": "clientes",
       "mobilizacao": "total",
       "juros": "No vencimento",
@@ -62,13 +62,13 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.activobank.pt/depositos-prazo-poupancas",
+      "url": "https://www.activobank.pt/depositos-prazo-novos-clientes",
       "url_fin": null,
       "notas": [
-        "Exclusivo para novos clientes (conta aberta nos 90 dias anteriores), uma constituição por cliente. Prazo de 90 dias. De 500€ a 50.000€.",
+        "Exclusivo para novos clientes (conta aberta nos 90 dias anteriores), uma constituição por cliente. Prazo de 180 dias. De 500€ a 100.000€.",
         "Permite mobilização antecipada com penalização de 100% dos juros. Renova à taxa do Depósito Standard.",
         "Conta à ordem sem custos e transferências gratuitas.",
-        "TANB de 3,00% a 90 dias e mínimo de 500€ reconfirmados a 2026-11-02 no folheto de taxas de juro em vigor a 23-10-2026. Renova à taxa em vigor no Depósito Standard."
+        "TANB de 3,50% a 180 dias, mínimo de 500€ e máximo de 100.000€ confirmados a 2026-12-16 na página do produto em activobank.pt. Não permite reforços."
       ],
       "a_confirmar": false
     },
@@ -647,7 +647,7 @@
       "produto": "DP Global Living",
       "prazos": {
         "6": {
-          "tanb": 2.5
+          "tanb": 2.75
         }
       },
       "min": 2500,
@@ -666,7 +666,7 @@
         "Mobilização antecipada, parcial ou total, com penalização de 100% dos juros do montante mobilizado.",
         "A conta à ordem associada custa 4,99€ por mês. O depósito em si não tem comissões.",
         "Transferências para fora do banco custam 1,50€.",
-        "TANB de 2,500% a 183 dias, mínimo 2.500€ e máximo 100.000€, confirmados a 2026-10-02 na FIN P0112V10|28SET2026 e no preçário em vigor a 4 de setembro de 2026."
+        "TANB de 2,750% a 183 dias, mínimo 2.500€ e máximo 100.000€, confirmados a 2026-12-16 no preçário do banco em vigor a 5 de dezembro de 2026."
       ],
       "a_confirmar": false
     },
@@ -1343,7 +1343,7 @@
       "produto": "Depósito Especial BPI 2 Anos",
       "prazos": {
         "24": {
-          "tanb": 1.9
+          "tanb": 2.0
         }
       },
       "min": 250,
@@ -1361,7 +1361,7 @@
       "notas": [
         "Para qualquer cliente, a partir de 250€, sem máximo. Renova automaticamente à taxa em vigor.",
         "Se levantares no 1.º ano não recebes juros sobre esse montante. No 2.º ano recebes metade da taxa.",
-        "TANB de 1,90% em euros, confirmada na FIN do BPI a 2026-10-02. Os 3,10% e 1,60% da mesma FIN são as tranches em USD e em CAD."
+        "TANB de 2,00% em euros, confirmada a 2026-12-16 no preçário do BPI em vigor a 14 de dezembro de 2026."
       ],
       "a_confirmar": false
     },
@@ -2644,7 +2644,7 @@
         }
       },
       "min": 5000,
-      "max": null,
+      "max": 125000,
       "novos": "montantes",
       "mobilizacao": "total",
       "mobil_nota": "Permite, com penalização de 100% dos juros",
@@ -2653,12 +2653,12 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.activobank.pt/pt/particular/poupanca/depositos-a-prazo",
+      "url": "https://www.activobank.pt/depositos-prazo-dinheiro-novo",
       "url_fin": null,
       "notas": [
-        "Só dinheiro novo. Prazo de 90 dias, mínimo de 5.000€, sem máximo publicado. Não são permitidos reforços.",
+        "Só dinheiro novo. Prazo de 90 dias, de 5.000€ a 125.000€. Não são permitidos reforços.",
         "Mobilização antecipada com penalização de 100% dos juros sobre o montante mobilizado. Renova à taxa em vigor no Depósito Standard, que é muito mais baixa.",
-        "TANB de 3,00% a 90 dias confirmada a 2026-11-02 no folheto de taxas de juro do ActivoBank em vigor a 23-10-2026, secção 17.2."
+        "TANB de 3,00% a 90 dias, mínimo de 5.000€ e máximo de 125.000€ confirmados a 2026-12-16 na página do produto em activobank.pt."
       ],
       "a_confirmar": false
     },

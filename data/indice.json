@@ -21,8 +21,8 @@
  },
  "prazos": {
   "3": {
-   "n": 30,
-   "n_campanhas": 11,
+   "n": 29,
+   "n_campanhas": 10,
    "n_sem_condicoes": 19,
    "melhor": {
     "tanb": 4.0,
@@ -38,13 +38,13 @@
     "id": "klarna-fixo",
     "sem_retencao": true
    },
-   "mediana": 2.375,
-   "mediana_campanhas": 3,
+   "mediana": 2.25,
+   "mediana_campanhas": 2.875,
    "mediana_sem_condicoes": 1.9
   },
   "6": {
-   "n": 43,
-   "n_campanhas": 17,
+   "n": 44,
+   "n_campanhas": 18,
    "n_sem_condicoes": 26,
    "melhor": {
     "tanb": 3.5,
@@ -177,6 +177,13 @@
     "depois": 3.57
    },
    {
+    "banco": "Atlântico Europa",
+    "produto": "DP Global Living",
+    "prazo": 6,
+    "antes": 2.5,
+    "depois": 2.75
+   },
+   {
     "banco": "Banco Finantia",
     "produto": "DP Visão",
     "prazo": 24,
@@ -238,6 +245,13 @@
     "prazo": 6,
     "antes": 2.55,
     "depois": 2.65
+   },
+   {
+    "banco": "BPI",
+    "produto": "Depósito Especial BPI 2 Anos",
+    "prazo": 24,
+    "antes": 1.9,
+    "depois": 2.0
    }
   ],
   "descidas": [],
