@@ -73,31 +73,6 @@
       "a_confirmar": false
     },
     {
-      "id": "bpg-save",
-      "banco": "Banco Português de Gestão",
-      "produto": "BPG Save",
-      "prazos": {
-        "12": {
-          "tanb": 2.7
-        }
-      },
-      "min": 5000,
-      "max": null,
-      "novos": null,
-      "mobilizacao": "nao",
-      "juros": "No vencimento",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Balcão e digital",
-      "custo_conta": null,
-      "url": "https://www.bpg.pt/deposito-a-prazo/particulares/bpg-save",
-      "url_fin": null,
-      "notas": [
-        "Não permite mobilização antecipada."
-      ],
-      "a_confirmar": false
-    },
-    {
       "id": "bpg-valor",
       "banco": "Banco Português de Gestão",
       "produto": "BPG Valor",
@@ -435,28 +410,28 @@
       "produto": "Depósito a Prazo Premium EUR",
       "prazos": {
         "12": {
-          "tanb": 2.15
+          "tanb": 3.0
         },
         "24": {
           "tanb": 2.1
         }
       },
       "min": 2500,
-      "max": null,
+      "max": 10000000,
       "novos": null,
       "mobilizacao": "parcial",
-      "mobil_nota": "Permite, com penalização de 50% da taxa de juro",
+      "mobil_nota": "Permite, com penalização de 50% dos juros",
       "juros": "No vencimento",
       "irs_retido": true,
       "pais": "PT",
       "canal": "Balcão e digital",
       "custo_conta": null,
       "url": "https://www.bancobaieuropa.pt/pt/particulares/depositos-a-prazo/deposito-a-prazo-premium/",
-      "url_fin": "FIN Depósito a Prazo Premium (v02.2026)",
+      "url_fin": "https://www.bancobaieuropa.pt/media/tbwmsrvo/fin_dp_particulares_premium_112026.pdf",
       "notas": [
-        "Permite mobilização antecipada com penalização de 50% da taxa de juro.",
+        "Permite mobilização antecipada com penalização de 50% dos juros sobre o montante mobilizado.",
         "A conta à ordem custa 5,20€ por mês, mas fica isenta enquanto tiveres um depósito a prazo.",
-        "TANB de 2,15% a 12 meses e 2,10% a 24 reconfirmadas na FIN de fevereiro de 2026, sem alteração. Máximo 10.000.000€, renovação opcional na constituição, sem reforços, mobilização antecipada parcial ou total com penalização de 50% dos juros."
+        "TANB de 3,00% a 12 meses e 2,10% a 24 confirmadas a 2026-12-16 na FIN de novembro de 2026 (v11.2026). Máximo 10.000.000€, renovação opcional na constituição, sem reforços, mobilização antecipada parcial ou total com penalização de 50% dos juros."
       ],
       "a_confirmar": false
     },

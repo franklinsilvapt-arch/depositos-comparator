@@ -12,11 +12,11 @@
  "montante": 10000,
  "retencao_irs": 0.28,
  "universo": {
-  "depositos": 71,
+  "depositos": 70,
   "bancos": 25
  },
  "comparador": {
-  "depositos": 94,
+  "depositos": 93,
   "bancos": 26
  },
  "prazos": {
@@ -63,9 +63,9 @@
    "mediana_sem_condicoes": 2.1
   },
   "12": {
-   "n": 36,
+   "n": 35,
    "n_campanhas": 8,
-   "n_sem_condicoes": 28,
+   "n_sem_condicoes": 27,
    "melhor": {
     "tanb": 3.75,
     "banco": "BAI Europa",
@@ -78,9 +78,9 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.35,
+   "mediana": 2.45,
    "mediana_campanhas": 3.0,
-   "mediana_sem_condicoes": 2.05
+   "mediana_sem_condicoes": 2.0
   },
   "24": {
    "n": 16,
@@ -136,14 +136,21 @@
   },
   {
    "data": "2026-12-01",
-   "taxa": 2.675,
-   "depositos": 36
+   "taxa": 2.702,
+   "depositos": 35
   }
  ],
  "alteracoes": {
   "desde": "2026-11-16",
   "ate": "2026-12-01",
   "subidas": [
+   {
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Premium EUR",
+    "prazo": 12,
+    "antes": 2.15,
+    "depois": 3.0
+   },
    {
     "banco": "Klarna",
     "produto": "Conta poupança a prazo fixo",
@@ -411,7 +418,9 @@
    "Banco BiG, Depósito Especial Natal",
    "Banco BiG, Depósito GO"
   ],
-  "sairam": []
+  "sairam": [
+   "Banco Português de Gestão, BPG Save"
+  ]
  },
  "edicoes": [
   {
@@ -450,7 +459,7 @@
   {
    "mes": "2026-12",
    "data": "2026-12-01",
-   "mediana_12m": 2.35,
+   "mediana_12m": 2.45,
    "melhor_12m_sem_condicoes": {
     "tanb": 3.75,
     "banco": "BAI Europa",
