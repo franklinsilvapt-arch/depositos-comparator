@@ -1,0 +1,14 @@
+{
+ "_nota": "Terceira passagem de 2026-12-16, com o que o Franklin enviou. BAI Premium pela FIN v11.2026 (PDF enviado por ele). BPG Save retirado com aprovação dele: a página do banco já não mostra o produto.",
+ "taxas": [{"id":"bai-premium","prazo":"12","de":2.15,"para":3.0}],
+ "campos": [
+  {"id":"bai-premium","campo":"max","de":null,"para":10000000},
+  {"id":"bai-premium","campo":"mobil_nota","de":"Permite, com penalização de 50% da taxa de juro","para":"Permite, com penalização de 50% dos juros"},
+  {"id":"bai-premium","campo":"url_fin","de":"FIN Depósito a Prazo Premium (v02.2026)","para":"https://www.bancobaieuropa.pt/media/tbwmsrvo/fin_dp_particulares_premium_112026.pdf"}
+ ],
+ "notas_sub": [
+  {"id":"bai-premium","antigo":"penalização de 50% da taxa de juro.","novo":"penalização de 50% dos juros sobre o montante mobilizado."},
+  {"id":"bai-premium","antigo":"TANB de 2,15% a 12 meses e 2,10% a 24 reconfirmadas na FIN de fevereiro de 2026, sem alteração.","novo":"TANB de 3,00% a 12 meses e 2,10% a 24 confirmadas a 2026-12-16 na FIN de novembro de 2026 (v11.2026)."}
+ ],
+ "remover": [{"id":"bpg-save","porque":"a página do banco já não mostra o produto, confirmado a 2026-12-16"}]
+}
