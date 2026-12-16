@@ -1172,7 +1172,8 @@
       "produto": "Depósito a Prazo JÁ Livre",
       "prazos": {
         "6": {
-          "tanb": 1.55
+          "tanb": 2.75,
+          "max": 100000
         },
         "12": {
           "tanb": 1.75
@@ -1188,13 +1189,13 @@
       "canal": "Balcão",
       "custo_conta": "6€/mês + imposto do selo (conta New Life), isenta no 1.º ano",
       "url": "https://www.abanca.pt/pt/poupancas/deposito-a-prazo-ja-6-meses/",
-      "url_fin": "https://www.abanca.pt/files/documents/fin-dp-prazo-ja-6m-livre-54f134ac.pdf",
+      "url_fin": "https://www.abanca.pt/files/documents/fin-dp-prazo-ja-6m-livre-f44d16a6.pdf",
       "notas": [
-        "Só novos montantes, para clientes atuais ou novos. A partir de 500€, sem máximo. São dois produtos: JÁ 6M Livre (1,55%) e JÁ 12M Livre (1,750%).",
+        "Só novos montantes, para clientes atuais ou novos. A partir de 500€. São dois produtos: JÁ 6M Livre (2,750% até 31 de dezembro de 2026, máximo de 100.000€) e JÁ 12M Livre (1,750%, sem máximo).",
         "Os juros são pagos logo no início, 2 dias após a constituição. Se levantares antes do fim, devolves a totalidade dos juros recebidos.",
         "Subscrição só numa agência. Novos clientes abrem a conta New Life (6€/mês + imposto do selo, isenta no 1.º ano).",
-        "O prazo de 12 meses existe como produto próprio, Depósito a Prazo JÁ 12M Livre, com TANB 1,5000% e mínimo 500€, confirmado a 2026-10-02 em abanca.pt/pt/poupancas/deposito-a-prazo-ja/. O de 6 meses está em deposito-a-prazo-ja-6-meses.",
-        "TANB de 1,750% a 12 meses confirmada a 2026-10-16 em abanca.pt/pt/poupancas/deposito-a-prazo-ja/. Os 6 meses mantêm 1,550%, em .../deposito-a-prazo-ja-6-meses/."
+        "O prazo de 12 meses existe como produto próprio, Depósito a Prazo JÁ 12M Livre, em abanca.pt/pt/poupancas/deposito-a-prazo-ja/. O de 6 meses está em deposito-a-prazo-ja-6-meses.",
+        "Confirmado a 2026-12-16 nas páginas dos dois produtos em abanca.pt."
       ],
       "a_confirmar": false
     },

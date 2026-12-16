@@ -151,6 +151,13 @@
   "ate": "2026-12-16",
   "subidas": [
    {
+    "banco": "ABANCA",
+    "produto": "Depósito a Prazo JÁ Livre",
+    "prazo": 6,
+    "antes": 1.55,
+    "depois": 2.75
+   },
+   {
     "banco": "BAI Europa",
     "produto": "Depósito a Prazo Premium EUR",
     "prazo": 12,
