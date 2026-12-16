@@ -104,3 +104,16 @@ Bankinter e Bison (páginas recusaram), BAI Premium e BAI EUR (cópias de outubr
 - Santander Depósito Jovem: 6 meses a 1,60%, até aos 25 anos, 20€ a 5.000€ (cópia de 27/10).
 - ActivoBank Especial Flexível: 100, 180 ou 360 dias, de 1,80% a 2,35% conforme montante e prazo.
 - Novo Banco DP Aniversário: já tinhas decidido ignorar.
+
+---
+
+# Terceira passagem, com o que o Franklin enviou e aprovou
+
+`alteracoes-auto-3.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49776191050) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49776228667), ambos com success.
+
+- BAI Premium: 12 meses de 2,15% para 3,00%, 24 meses igual a 2,10%, máximo de 10.000.000€ (FIN v11.2026, PDF enviado pelo Franklin).
+- BPG Save: retirado, com aprovação do Franklin.
+
+## Problema no índice, por decidir
+
+O `aplicar-alteracoes.yml` grava a cópia do histórico com a data de `meta.data_verificacao`. Como essa data não mudou, as três aplicações de hoje reescreveram `data/historico/2026-12-01.json`. A página /indice-depositos-a-prazo mostra por isso taxas de 16/12 com a data de 1/12, e 38 subidas sem nenhuma descida. Repondo a cópia de 1/12 (commit 28dda1e) e criando uma de 16/12 passam a ser 25 subidas e 3 descidas, as da Klarna. Não foi feito, porque o índice passaria a dizer "Última verificação 16 de dezembro".
