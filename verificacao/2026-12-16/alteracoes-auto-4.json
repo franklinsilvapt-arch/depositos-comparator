@@ -1,0 +1,49 @@
+{
+ "_nota": "Quarta passagem de 2026-12-16. ABANCA JÁ 6M Livre a 2,750% até 31/12/2026, máximo de 100.000€, lido na página do produto e na listagem do banco. O 12M Livre mantém 1,750% e não tem máximo, por isso o máximo entra só no prazo de 6 meses. Sem data_verificacao.",
+ "campos": [
+  {
+   "id": "abanca-ja-livre",
+   "campo": "prazos",
+   "de": {
+    "6": {
+     "tanb": 1.55
+    },
+    "12": {
+     "tanb": 1.75
+    }
+   },
+   "para": {
+    "6": {
+     "tanb": 2.75,
+     "max": 100000
+    },
+    "12": {
+     "tanb": 1.75
+    }
+   }
+  },
+  {
+   "id": "abanca-ja-livre",
+   "campo": "url_fin",
+   "de": "https://www.abanca.pt/files/documents/fin-dp-prazo-ja-6m-livre-54f134ac.pdf",
+   "para": "https://www.abanca.pt/files/documents/fin-dp-prazo-ja-6m-livre-f44d16a6.pdf"
+  }
+ ],
+ "notas_sub": [
+  {
+   "id": "abanca-ja-livre",
+   "antigo": "A partir de 500€, sem máximo. São dois produtos: JÁ 6M Livre (1,55%) e JÁ 12M Livre (1,750%).",
+   "novo": "A partir de 500€. São dois produtos: JÁ 6M Livre (2,750% até 31 de dezembro de 2026, máximo de 100.000€) e JÁ 12M Livre (1,750%, sem máximo)."
+  },
+  {
+   "id": "abanca-ja-livre",
+   "antigo": "O prazo de 12 meses existe como produto próprio, Depósito a Prazo JÁ 12M Livre, com TANB 1,5000% e mínimo 500€, confirmado a 2026-10-02 em abanca.pt/pt/poupancas/deposito-a-prazo-ja/. O de 6 meses está em deposito-a-prazo-ja-6-meses.",
+   "novo": "O prazo de 12 meses existe como produto próprio, Depósito a Prazo JÁ 12M Livre, em abanca.pt/pt/poupancas/deposito-a-prazo-ja/. O de 6 meses está em deposito-a-prazo-ja-6-meses."
+  },
+  {
+   "id": "abanca-ja-livre",
+   "antigo": "TANB de 1,750% a 12 meses confirmada a 2026-10-16 em abanca.pt/pt/poupancas/deposito-a-prazo-ja/. Os 6 meses mantêm 1,550%, em .../deposito-a-prazo-ja-6-meses/.",
+   "novo": "Confirmado a 2026-12-16 nas páginas dos dois produtos em abanca.pt."
+  }
+ ]
+}
