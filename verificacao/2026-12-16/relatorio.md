@@ -125,3 +125,17 @@ As três passagens de hoje gravaram as taxas novas na cópia `data/historico/202
 Com a aprovação do Franklin, a cópia de 1 de dezembro voltou ao conteúdo original (commit 28dda1e), foi criada `data/historico/2026-12-16.json` e o `data/indice.json` foi gerado de novo. A data do comparador continua em 1 de dezembro. A cópia de dia 16 junta taxas confirmadas hoje com taxas que não foi possível confirmar.
 
 Por resolver: um novo ficheiro de alterações aplicado enquanto `meta.data_verificacao` estiver em 1 de dezembro volta a escrever por cima dessa cópia. O mesmo acontece ao mudar `data/referencias.json`.
+
+---
+
+# Quarta passagem, releitura das entradas que bloqueavam a data
+
+`alteracoes-auto-4.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49786800403) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49786840313), ambos com success.
+
+- ABANCA JÁ 6M Livre: de 1,55% para 2,75%, até 31/12/2026, máximo de 100.000€. O 12M Livre mantém 1,75%. Lido nas páginas dos dois produtos e na listagem do banco. A FIN e o preçário não abrem por robots.txt.
+
+Confirmados sem mudanças: BAI EUR, BiG Standard e Novos Montantes, Carregosa Bem-Vindo, Christmas Greetings e Natal (preçário de 03/12/2026), os quatro NextGen com FIN, Santander Poupança e Poupança Plus, Bankinter Net Boas Vindas (cópia de 15/12).
+
+Por confirmar, seis entradas: Bison Rendimento Premium e Growth (o site não abre para leitura automática), Santander Aforrador (cópia de 27/10), Banco Invest Choice Novos Montantes, Depósito a Prazo e Invest Mais (as FIN de setembro batem certo, mas a tabela da página não carrega).
+
+Os dois workflows passaram a gravar a cópia do histórico com a data do dia. Esta aplicação confirmou-o: só mudou a cópia de 2026-12-16.
