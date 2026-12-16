@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Gera data/indice.json (Índice de depósitos a prazo do Literacia Financeira) a partir das cópias
-datadas em data/historico/AAAA-MM-DD.json. Cada verificação aprovada (dias 1 e 16) guarda uma cópia
-de data/depositos.json em data/historico/ com a data de meta.data_verificacao e corre este script.
+datadas em data/historico/AAAA-MM-DD.json. Sempre que os dados mudam, os workflows
+aplicar-alteracoes.yml e gerar-indice.yml guardam uma cópia de data/depositos.json em data/historico/
+com a data do dia em que correm (hora de Lisboa) e correm este script.
 
 Regras do índice:
 - Universo: depósitos acessíveis a quem aplica 10.000€ (mínimo <= 10.000€ e máximo >= 10.000€, também

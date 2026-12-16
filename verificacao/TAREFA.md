@@ -52,10 +52,11 @@ sem aprovação explícita.
      Basta pôr `data_verificacao` no patch. À mão fica só a data no artigo dos
      melhores depósitos a prazo,
    - registar a verificação no registo de dados vivos do Notion,
-   - guardar o índice: copiar `data/depositos.json` para `data/historico/AAAA-MM-DD.json`
-     (data de `meta.data_verificacao`), correr `python3 scripts/gerar_indice.py` e fazer
-     commit de `data/historico/` e `data/indice.json` (o workflow `gerar-indice.yml` faz
-     isto sozinho quando estiver ativo),
+   - o índice NÃO se guarda à mão: os workflows `aplicar-alteracoes.yml` e `gerar-indice.yml`
+     copiam `data/depositos.json` para `data/historico/AAAA-MM-DD.json` com a data do dia em
+     que correm (hora de Lisboa), só quando os dados mudaram, e geram `data/indice.json`.
+     Nunca usar `meta.data_verificacao` para o nome da cópia: se essa data não mudar,
+     a cópia anterior perde-se,
    - atualizar na página /indice-depositos-a-prazo do Webflow a primeira pergunta do
      glossário (melhor taxa e mediana a 12 meses do mês), que é texto fixo para o Google e as IAs,
    - no dia 1 de cada mês, confirmar no BPstat se o Banco de Portugal publicou uma nova média
