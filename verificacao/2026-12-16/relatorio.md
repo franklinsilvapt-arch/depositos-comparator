@@ -154,4 +154,4 @@ Os dois workflows passaram a gravar a cópia do histórico com a data do dia. Es
 - literaciafinanceira.pt: página do índice, publicada às 12:13 UTC.
 - literaciafinanceira.pt: artigo dos melhores depósitos a prazo, com 13 taxas atualizadas, tabelas reordenadas e data de 16 de dezembro de 2026.
 - eupersonalfinance.eu: só os resumos de poupança e de corretoras por país. O resto do site não foi publicado.
-- Bankinter Digital (3 meses, 2,75%) e TOP (6 meses, 3,00%), que estão no artigo e não no comparador: confirmados nas páginas do banco. São só para novos montantes e o artigo não o diz.
+- Bankinter Digital (3 meses, 2,75%) e TOP (6 meses, 3,00%), que estão no artigo e não no comparador: confirmados nas páginas do banco. São só para novos montantes e o artigo já o diz. As notas das quatro tabelas foram completadas e numeradas por ordem de aparição.
