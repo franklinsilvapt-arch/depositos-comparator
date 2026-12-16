@@ -32,15 +32,14 @@
     "novos": "clientes"
    },
    "melhor_sem_condicoes": {
-    "tanb": 3.3,
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "id": "klarna-fixo",
-    "sem_retencao": true
+    "tanb": 3.05,
+    "banco": "Haitong Bank",
+    "produto": "HB Sem Mobilização",
+    "id": "haitong-sem"
    },
    "mediana": 2.25,
    "mediana_campanhas": 2.875,
-   "mediana_sem_condicoes": 1.9
+   "mediana_sem_condicoes": 2.0
   },
   "6": {
    "n": 44,
@@ -54,36 +53,33 @@
     "novos": "clientes"
    },
    "melhor_sem_condicoes": {
-    "tanb": 3.4,
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "id": "klarna-fixo",
-    "sem_retencao": true
+    "tanb": 3.5,
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "id": "bai-naomob"
    },
    "mediana": 2.5,
    "mediana_campanhas": 2.75,
-   "mediana_sem_condicoes": 1.98
+   "mediana_sem_condicoes": 2.1
   },
   "12": {
    "n": 36,
    "n_campanhas": 8,
    "n_sem_condicoes": 28,
    "melhor": {
-    "tanb": 3.57,
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "id": "klarna-fixo",
-    "sem_retencao": true
+    "tanb": 3.75,
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "id": "bai-naomob"
    },
    "melhor_sem_condicoes": {
-    "tanb": 3.57,
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "id": "klarna-fixo",
-    "sem_retencao": true
+    "tanb": 3.75,
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "id": "bai-naomob"
    },
-   "mediana": 2.2,
-   "mediana_campanhas": 2.75,
+   "mediana": 2.35,
+   "mediana_campanhas": 3.0,
    "mediana_sem_condicoes": 2.05
   },
   "24": {
@@ -102,9 +98,9 @@
     "produto": "HB Sem Mobilização",
     "id": "haitong-sem"
    },
-   "mediana": 2.5,
+   "mediana": 2.63,
    "mediana_campanhas": null,
-   "mediana_sem_condicoes": 2.25
+   "mediana_sem_condicoes": 2.51
   }
  },
  "serie_12m": [
@@ -140,7 +136,7 @@
   },
   {
    "data": "2026-12-01",
-   "taxa": 2.609,
+   "taxa": 2.675,
    "depositos": 36
   }
  ],
@@ -153,14 +149,7 @@
     "produto": "Conta poupança a prazo fixo",
     "prazo": 3,
     "antes": 2.29,
-    "depois": 3.3
-   },
-   {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 6,
-    "antes": 2.42,
-    "depois": 3.4
+    "depois": 3.0
    },
    {
     "banco": "Novo Banco",
@@ -172,9 +161,79 @@
    {
     "banco": "Klarna",
     "produto": "Conta poupança a prazo fixo",
+    "prazo": 6,
+    "antes": 2.42,
+    "depois": 3.05
+   },
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 24,
+    "antes": 1.91,
+    "depois": 2.51
+   },
+   {
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
     "prazo": 12,
-    "antes": 2.95,
-    "depois": 3.57
+    "antes": 3.25,
+    "depois": 3.75
+   },
+   {
+    "banco": "Caixa Geral de Depósitos",
+    "produto": "Depósito Caixa + Valor",
+    "prazo": 12,
+    "antes": 2.5,
+    "depois": 3.0
+   },
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 6,
+    "antes": 1.86,
+    "depois": 2.31
+   },
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 12,
+    "antes": 2.11,
+    "depois": 2.51
+   },
+   {
+    "banco": "BNI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "prazo": 12,
+    "antes": 2.75,
+    "depois": 3.15
+   },
+   {
+    "banco": "BAI Europa",
+    "produto": "Depósito Novos Clientes",
+    "prazo": 6,
+    "antes": 3.15,
+    "depois": 3.5
+   },
+   {
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "prazo": 6,
+    "antes": 3.15,
+    "depois": 3.5
+   },
+   {
+    "banco": "Banco CTT",
+    "produto": "Super DP",
+    "prazo": 24,
+    "antes": 1.8,
+    "depois": 2.1
+   },
+   {
+    "banco": "BNI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "prazo": 6,
+    "antes": 2.7,
+    "depois": 3.0
    },
    {
     "banco": "Atlântico Europa",
@@ -182,6 +241,41 @@
     "prazo": 6,
     "antes": 2.5,
     "depois": 2.75
+   },
+   {
+    "banco": "Banco CTT",
+    "produto": "DP Novos Montantes",
+    "prazo": 12,
+    "antes": 2.75,
+    "depois": 3.0
+   },
+   {
+    "banco": "BPI",
+    "produto": "DP BPI+",
+    "prazo": 12,
+    "antes": 1.1,
+    "depois": 1.35
+   },
+   {
+    "banco": "Banco CTT",
+    "produto": "Super DP",
+    "prazo": 12,
+    "antes": 1.75,
+    "depois": 2.0
+   },
+   {
+    "banco": "ABANCA",
+    "produto": "Depósito a Prazo Especial",
+    "prazo": 12,
+    "antes": 2.75,
+    "depois": 3.0
+   },
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 3,
+    "antes": 1.76,
+    "depois": 2.01
    },
    {
     "banco": "Banco Finantia",
@@ -205,6 +299,20 @@
     "depois": 2.85
    },
    {
+    "banco": "Banco Best",
+    "produto": "Depósito Especial 12M",
+    "prazo": 12,
+    "antes": 1.65,
+    "depois": 1.85
+   },
+   {
+    "banco": "BPI",
+    "produto": "DP BPI+",
+    "prazo": 6,
+    "antes": 1.05,
+    "depois": 1.25
+   },
+   {
     "banco": "Banco Finantia",
     "produto": "DP Jump",
     "prazo": 12,
@@ -224,6 +332,41 @@
     "prazo": 24,
     "antes": 2.7,
     "depois": 2.9
+   },
+   {
+    "banco": "ActivoBank",
+    "produto": "Depósito Dinheiro Novo Plus AB",
+    "prazo": 6,
+    "antes": 2.6,
+    "depois": 2.8
+   },
+   {
+    "banco": "Banco Best",
+    "produto": "Depósito Novos Recursos",
+    "prazo": 12,
+    "antes": 2.85,
+    "depois": 3.0
+   },
+   {
+    "banco": "BPI",
+    "produto": "DP BPI+",
+    "prazo": 3,
+    "antes": 1.0,
+    "depois": 1.15
+   },
+   {
+    "banco": "Banco CTT",
+    "produto": "Super DP",
+    "prazo": 6,
+    "antes": 1.6,
+    "depois": 1.75
+   },
+   {
+    "banco": "Klarna",
+    "produto": "Conta poupança a prazo fixo",
+    "prazo": 12,
+    "antes": 2.95,
+    "depois": 3.07
    },
    {
     "banco": "Banco Finantia",
@@ -252,6 +395,13 @@
     "prazo": 24,
     "antes": 1.9,
     "depois": 2.0
+   },
+   {
+    "banco": "Banco Best",
+    "produto": "Depósito Especial 6M",
+    "prazo": 6,
+    "antes": 1.55,
+    "depois": 1.65
    }
   ],
   "descidas": [],
@@ -300,13 +450,12 @@
   {
    "mes": "2026-12",
    "data": "2026-12-01",
-   "mediana_12m": 2.2,
+   "mediana_12m": 2.35,
    "melhor_12m_sem_condicoes": {
-    "tanb": 3.57,
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "id": "klarna-fixo",
-    "sem_retencao": true
+    "tanb": 3.75,
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "id": "bai-naomob"
    }
   }
  ],
