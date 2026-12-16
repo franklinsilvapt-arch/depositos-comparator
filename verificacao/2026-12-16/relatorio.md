@@ -1,157 +1,239 @@
-# Verificação automática de 16 de dezembro de 2026: depósitos a prazo
+# Verificação dos depósitos a prazo - 2026-12-16
 
-94 entradas. 4 alteradas, 1 confirmada em parte, 89 sem leitura completa. `data_verificacao` fica em 2026-12-01.
+Gerado a 2026-12-16. Base: data/depositos.json verificado a 2026-12-16.
 
-## Porque é que esta ronda ficou curta
+## 1. Economia e Finanças
 
-- 79 páginas oficiais (todas as fontes guardadas nos dados) foram bloqueadas antes de o pedido chegar aos sites. O erro foi `PROVENANCE_REQUIRED`: "The user did not answer an earlier permission request in time". A ferramenta de leitura pediu uma autorização e não havia ninguém para a dar. Não foi falha dos sites.
-- Só abriram páginas devolvidas pela pesquisa. Com isso esgotou-se o limite de 100 chamadas à web por execução: 91 leituras pedidas (79 bloqueadas) e 9 pesquisas.
-- BCE: facilidade de depósito a 2,50% desde 16/09/2026 (https://www.ecb.europa.eu/mopo/implement/sf/html/index.en.html, cópia de 3/11/2026). Próxima decisão a 17/12/2026, amanhã. Se mexer, as taxas variáveis mudam antes da ronda de 1 de janeiro.
+FALHOU: 403 Client Error: Forbidden for url: https://economiafinancas.com/taxas-de-juro-depositos-a-prazo/
+Verificar à mão em https://economiafinancas.com/taxas-de-juro-depositos-a-prazo/
 
-As Actions das 06:37 e 07:00 UTC ainda não tinham corrido às 08:53 UTC. Quando a das 07:00 correr reescreve este `relatorio.md`. Há uma cópia em `relatorio-rotina.md`.
+## 2. Páginas dos bancos
 
-## Aplicado
+- Banco BiG · Super Depósito (url): temos 3m 4.00%, 6m 3.50%; na página perto do nome aparecem 1,50%, 1,75%, 1,85%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- Banco BiG · Super Depósito (url_fin) ⚠️: temos 3m 4.00%, 6m 3.50%; na página perto do nome aparecem nenhuma percentagem
+- ActivoBank · Depósito Novos Clientes AB (url): temos 6m 3.50%; na página perto do nome aparecem 3,50%
+- Banco Português de Gestão · BPG Valor (url) ⚠️: temos 3m 1.50%, 6m 1.50%, 12m 1.65%; na página perto do nome aparecem nenhuma percentagem
+- ❌ Banco Best · Depósito Novos Clientes: não consegui abrir https://www.bancobest.pt/ptg/best_deposito-prazo-novos-clientes (HTTPSConnectionPool(host='www.bancobest.pt', port=443): Max retries exceeded with url: /ptg/best_deposito-prazo-novos-clientes (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bancobest.pt', port=443) at 0x7f1c170a7e00>, 'Connection to www.bancobest.pt timed out. (connect timeout=30)')))
+- ❌ Banco Best · Depósito Novos Clientes: não consegui abrir https://www.bancobest.pt/ptg/bestsite/best_docs/FIN_NovosClientes.pdf (HTTPSConnectionPool(host='www.bancobest.pt', port=443): Max retries exceeded with url: /ptg/bestsite/best_docs/FIN_NovosClientes.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bancobest.pt', port=443) at 0x7f1c170a7680>, 'Connection to www.bancobest.pt timed out. (connect timeout=30)')))
+- ❌ Banco Best · Depósito Novos Recursos: não consegui abrir https://www.bancobest.pt/ptg/depositos (HTTPSConnectionPool(host='www.bancobest.pt', port=443): Max retries exceeded with url: /ptg/depositos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bancobest.pt', port=443) at 0x7f1c170a6cc0>, 'Connection to www.bancobest.pt timed out. (connect timeout=30)')))
+- ❌ Banco Best · Depósito Novos Recursos: não consegui abrir https://www.bancobest.pt/ptg/bestsite/best_docs/FIN_NovosRecursos.pdf (HTTPSConnectionPool(host='www.bancobest.pt', port=443): Max retries exceeded with url: /ptg/bestsite/best_docs/FIN_NovosRecursos.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bancobest.pt', port=443) at 0x7f1c170a64e0>, 'Connection to www.bancobest.pt timed out. (connect timeout=30)')))
+- ❌ Banco Carregosa · Depósito Bem-Vindo: não consegui abrir https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/bem-vindo/ (403 Client Error: Forbidden for url: https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/bem-vindo/)
+- ❌ Banco Carregosa · Depósito Bem-Vindo: não consegui abrir FIN Mod0244V01_BC_PT_09-26 (Failed to parse: Host 'FIN Mod0244V01_BC_PT_09-26' contains invalid character ' ')
+- Banco Carregosa · NextGen Welcome Boost (url) ⚠️: temos 3m 3.00%, 6m 2.80%; na página perto do nome aparecem nenhuma percentagem
+- Banco Carregosa · NextGen Welcome Boost (url_fin) ⚠️: temos 3m 3.00%, 6m 2.80%; na página perto do nome aparecem nenhuma percentagem
+- Haitong Bank · HB Sem Mobilização (url) ⚠️: temos 3m 3.05%, 6m 3.20%, 12m 3.25%, 24m 3.30%; na página perto do nome aparecem 3,25%
+- Haitong Bank · HB Com Mobilização (url) ⚠️: temos 3m 3.00%, 6m 3.15%, 12m 3.20%, 24m 3.25%; na página perto do nome aparecem 3,25%
+- Haitong Bank · Depósito Premium (url) ⚠️: temos 6m 3.25%, 12m 3.30%, 24m 3.35%; na página perto do nome aparecem 3,15%
+- BAI Europa · Depósito Novos Clientes (url): temos 3m 2.60%, 6m 3.50%; na página perto do nome aparecem 2,60%, 3,50%
+- ❌ BAI Europa · Depósito Novos Clientes: não consegui abrir FIN Depósito a Prazo Novos Clientes (v12.2026) (Failed to parse: Host 'FIN Depósito a Prazo Novos Clientes (v12.2026)' contains invalid character ' ')
+- BAI Europa · Depósito a Prazo Não Mobilizável (url): temos 3m 2.60%, 6m 3.50%, 12m 3.75%; na página perto do nome aparecem 2,60%, 3,50%, 3,75%
+- BAI Europa · Depósito a Prazo Premium EUR (url): temos 12m 3.00%, 24m 2.10%; na página perto do nome aparecem 2,10%, 3,00%
+- BAI Europa · Depósito a Prazo Premium EUR (url_fin) ⚠️: temos 12m 3.00%, 24m 2.10%; na página perto do nome aparecem nenhuma percentagem
+- Banco Invest · Choice Novos Montantes (url) ⚠️: temos 3m 2.75%, 6m 2.75%, 12m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Banco Invest · Choice Novos Montantes (url_fin) ⚠️: temos 3m 2.75%, 6m 2.75%, 12m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Klarna · Conta poupança a prazo fixo (url_fin) ⚠️: temos 3m 3.00%, 6m 3.05%, 12m 3.07%, 24m 3.15%; na página perto do nome aparecem nenhuma percentagem
+- Banco Finantia · DP Jump (url) ⚠️: temos 6m 3.10%, 12m 3.30%; na página perto do nome aparecem nenhuma percentagem
+- Banco Finantia · DP Visão (url) ⚠️: temos 24m 3.35%; na página perto do nome aparecem nenhuma percentagem
+- Atlântico Europa · DP Global Living (url) ⚠️: temos 6m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Atlântico Europa · DP Global Living (url_fin) ⚠️: temos 6m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Openbank · DP Novos Clientes Tri (url): temos 6m 2.50%; na página perto do nome aparecem 0,20%, 2,50%
+- Bankinter · Depósito Net Boas Vindas (url): temos 6m 3.00%; na página perto do nome aparecem 0,36%, 0,50%, 2,16%, 3,00%
+- Bankinter · Depósito Net Boas Vindas (url_fin): temos 6m 3.00%; na página perto do nome aparecem 0,36%, 0,50%, 2,16%, 3,00%
+- ❌ BNI Europa · Depósito a Prazo Não Mobilizável: não consegui abrir https://bnieuropa.pt/particulares/depositos-a-prazo/ (HTTPSConnectionPool(host='bnieuropa.pt', port=443): Read timed out. (read timeout=30))
+- BNI Europa · Depósito a Prazo Não Mobilizável (url_fin): temos 6m 3.00%, 12m 3.15%, 24m 3.00%; na página perto do nome aparecem 2,16%, 2,27%, 3,00%, 3,15%
+- BNI Europa · Depósito a Prazo Mobilizável (url_fin): temos 3m 2.55%, 6m 2.55%, 12m 2.65%, 24m 2.75%; na página perto do nome aparecem 1,62%, 1,84%, 1,91%, 1,98%, 2,25%, 2,55%, 2,65%, 2,75%
+- Banco CTT · DP Novos Montantes (url): temos 12m 3.00%; na página perto do nome aparecem 3,00%
+- Banco CTT · DP Novos Montantes (url_fin) ⚠️: temos 12m 3.00%; na página perto do nome aparecem nenhuma percentagem
+- Bison Bank · DP Bison Rendimento Premium (url) ⚠️: temos 3m 3.00%, 6m 3.00%, 12m 3.00%, 24m 3.00%; na página perto do nome aparecem nenhuma percentagem
+- Banco BiG · Novos Montantes 3 Meses (url): temos 3m 2.75%; na página perto do nome aparecem 1,50%, 1,75%, 1,85%, 2,00%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- Banco BiG · Novos Montantes 3 Meses (url_fin) ⚠️: temos 3m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Banco Finantia · Depósito Não Mobilizável (url) ⚠️: temos 6m 2.90%, 12m 3.10%, 24m 3.15%; na página perto do nome aparecem 2,65%, 2,85%, 2,90%, 3,10%, 3,30%
+- Banco Finantia · Depósito Mobilizável (url): temos 6m 2.65%, 12m 2.85%, 24m 2.90%; na página perto do nome aparecem 2,65%, 2,85%, 2,90%, 3,10%, 3,30%
+- BAI Europa · Depósito a Prazo EUR (url): temos 3m 2.00%, 6m 2.10%, 12m 2.00%, 24m 2.00%; na página perto do nome aparecem 1,00%, 2,00%, 2,10%
+- ❌ BAI Europa · Depósito a Prazo EUR: não consegui abrir FIN Depósito a Prazo EUR (v02.2026) (Failed to parse: Host 'FIN Depósito a Prazo EUR (v02.2026)' contains invalid character ' ')
+- Banco Invest · Invest Depósito a Prazo (url) ⚠️: temos 3m 1.90%, 6m 2.10%, 12m 2.25%, 24m 2.25%; na página perto do nome aparecem nenhuma percentagem
+- Banco Invest · Invest Depósito a Prazo (url_fin) ⚠️: temos 3m 1.90%, 6m 2.10%, 12m 2.25%, 24m 2.25%; na página perto do nome aparecem nenhuma percentagem
+- ❌ Banco Carregosa · Depósito a Prazo: não consegui abrir https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/ (403 Client Error: Forbidden for url: https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/)
+- ❌ Banco Carregosa · Depósito a Prazo: não consegui abrir FIN Depósitos a Prazo Mod0063V01_BC_PT_09-26 (Failed to parse: Host 'FIN Depósitos a Prazo Mod0063V01_BC_PT_09-26' contains invalid character ' ')
+- ActivoBank · Depósito Dinheiro Novo Plus AB (url): temos 6m 2.80%; na página perto do nome aparecem 0,05%, 1,01%, 1,04%, 1,08%, 1,40
+%, 1,40%, 1,44%, 1,45%, 1,50%, 1,62%, 1,74%, 1,75%, 1,80%, 2,00
+%, 2,00%, 2,02%, 2,16%, 2,20%, 2,25%, 2,35
+%, 2,35%, 2,42
+%, 2,42%, 2,52%, 2,80
+%, 2,80%, 3,00
+%, 3,00%, 3,50
+%, 3,50%
+- BPI · DP BPI Novos Clientes (url) ⚠️: temos 6m 2.50%; na página perto do nome aparecem nenhuma percentagem
+- ❌ BPI · DP BPI Novos Clientes: não consegui abrir FIN DP BPI Novos Clientes (17-09-2026) (Failed to parse: Host 'FIN DP BPI Novos Clientes (17-09-2026)' contains invalid character ' ')
+- Caixa Geral de Depósitos · Depósito Caixa + Valor (url): temos 12m 3.00%; na página perto do nome aparecem 0,25%, 3,00%
+- Caixa Geral de Depósitos · DP Caixa Novos Recursos (url): temos 6m 2.60%; na página perto do nome aparecem 0,10%, 0,15%, 0,25%, 1,50%, 1,60%, 1,65%, 1,70%, 1,85%, 1,90%, 2,00%, 2,15%, 2,25%, 2,50%, 2,60%, 3,00%
+- ❌ Caixa Geral de Depósitos · DP Caixa Novos Recursos: não consegui abrir FIN DP Caixa Novos Recursos, ref. 401271_EUR_20260904_001 (Failed to parse: Host 'FIN DP Caixa Novos Recursos, ref. 401271_EUR_20260904_001' contains invalid character ' ')
+- ABANCA · Depósito a Prazo JÁ Livre (url) ⚠️: temos 6m 2.75%, 12m 1.75%; na página perto do nome aparecem nenhuma percentagem
+- ABANCA · Depósito a Prazo JÁ Livre (url_fin) ⚠️: temos 6m 2.75%, 12m 1.75%; na página perto do nome aparecem nenhuma percentagem
+- ABANCA · DP Poupança (url) ⚠️: temos 12m 1.00%; na página perto do nome aparecem nenhuma percentagem
+- ABANCA · DP Poupança (url_fin) ⚠️: temos 12m 1.00%; na página perto do nome aparecem nenhuma percentagem
+- ABANCA · DP Grow (crescente) (url) ⚠️: temos 12m 1.12%; na página perto do nome aparecem nenhuma percentagem
+- ❌ ABANCA · DP Grow (crescente): não consegui abrir https://www.abanca.pt/files/documents/fin-dp-crescente-grow-47cb1150.pdf (cryptography>=3.1 is required for AES algorithm)
+- ❌ BBVA · Depósito a Prazo Crescente 1 Ano: não consegui abrir https://www.bbva.pt/pessoas/produtos/depositos-a-prazo/dp-crescente.html (403 Client Error: Forbidden for url: https://www.bbva.pt/pessoas/produtos/depositos-a-prazo/dp-crescente.html)
+- ❌ BBVA · Depósito a Prazo Crescente 1 Ano: não consegui abrir https://www.bbva.pt/es/content/dam/public-web/portugal/documents/pessoas/FIN-Deposito-a-Prazo-Crescente-1-ano.pdf (403 Client Error: Forbidden for url: https://www.bbva.pt/es/content/dam/public-web/portugal/documents/pessoas/FIN-Deposito-a-Prazo-Crescente-1-ano.pdf)
+- BPI · DP BPI+ (url) ⚠️: temos 3m 1.15%, 6m 1.25%, 12m 1.35%; na página perto do nome aparecem nenhuma percentagem
+- BPI · DP BPI+ (url_fin) ⚠️: temos 3m 1.15%, 6m 1.25%, 12m 1.35%; na página perto do nome aparecem nenhuma percentagem
+- BPI · Depósito Especial BPI 2 Anos (url) ⚠️: temos 24m 2.00%; na página perto do nome aparecem nenhuma percentagem
+- BPI · Depósito Especial BPI 2 Anos (url_fin): temos 24m 2.00%; na página perto do nome aparecem 2,00%, 3,35%
+- Caixa Geral de Depósitos · DP Caixa 150 Anos (url): temos 6m 1.60%; na página perto do nome aparecem 0,25%, 1,60%, 1,85%
+- ❌ Caixa Geral de Depósitos · DP Caixa 150 Anos: não consegui abrir https://www.cgd.pt/Precario/Documents/Folheto-Completo-Taxas-Juro.pdf (cryptography>=3.1 is required for AES algorithm)
+- Caixa Geral de Depósitos · Depósito Caixa 24 Meses (url): temos 24m 1.90%; na página perto do nome aparecem 0,10%, 0,15%, 0,25%, 1,50%, 1,60%, 1,65%, 1,70%, 1,85%, 1,90%, 2,00%, 2,15%, 2,25%, 2,50%, 2,60%, 3,00%
+- Caixa Geral de Depósitos · Depósito Caixa +Aforro (url) ⚠️: temos 6m 2.15%, 12m 2.25%; na página perto do nome aparecem 0,25%, 2,25%
+- Banco Montepio · Depósito 6 Meses Novos Capitais (url) ⚠️: temos 6m 2.70%; na página perto do nome aparecem nenhuma percentagem
+- ❌ Banco Montepio · Depósito 6 Meses Novos Capitais: não consegui abrir FIN 150CEUR20260921 (Failed to parse: Host 'FIN 150CEUR20260921' contains invalid character ' ')
+- Banco Montepio · Depósito TOP 12 Meses (url) ⚠️: temos 12m 2.50%; na página perto do nome aparecem nenhuma percentagem
+- Banco Montepio · Depósito TOP 6 Meses (url) ⚠️: temos 6m 2.50%; na página perto do nome aparecem nenhuma percentagem
+- ❌ Banco Montepio · Depósito TOP 6 Meses: não consegui abrir FIN 154BEUR20260921 (Failed to parse: Host 'FIN 154BEUR20260921' contains invalid character ' ')
+- Banco Montepio · Depósito TOP 3 Meses (url) ⚠️: temos 3m 2.25%; na página perto do nome aparecem nenhuma percentagem
+- ❌ Banco Montepio · Depósito TOP 3 Meses: não consegui abrir FIN 153BEUR20260921 (Failed to parse: Host 'FIN 153BEUR20260921' contains invalid character ' ')
+- Banco Montepio · Depósito Super 2 Anos (url) ⚠️: temos 24m 2.20%; na página perto do nome aparecem nenhuma percentagem
+- Banco Montepio · Poupança com Reforço (url) ⚠️: temos 12m 1.40%; na página perto do nome aparecem 0,75%
+- Banco Montepio · Depósito TOP Jovem (url) ⚠️: temos 6m 2.25%; na página perto do nome aparecem nenhuma percentagem
+- Banco Carregosa · Depósito Natal (url): temos 3m 2.50%, 6m 2.75%, 12m 3.00%; na página perto do nome aparecem 1,80%, 1,88%, 1,98%, 2,06%, 2,16%, 2,50%, 2,75%, 3,00%
+- Banco Carregosa · Depósito Natal (url_fin): temos 3m 2.50%, 6m 2.75%, 12m 3.00%; na página perto do nome aparecem 1,80%, 1,88%, 1,98%, 2,06%, 2,16%, 2,50%, 2,75%, 3,00%
+- ❌ Banco Carregosa · Poupança Crescente: não consegui abrir FIN Mod0706_BC_PT_10-26 (Failed to parse: Host 'FIN Mod0706_BC_PT_10-26' contains invalid character ' ')
+- ❌ Banco Carregosa · Rendimento Mensal: não consegui abrir FIN Mod0581V01_BC_PT_09-26 (Failed to parse: Host 'FIN Mod0581V01_BC_PT_09-26' contains invalid character ' ')
+- Banco Carregosa · NextGen Grow On (url) ⚠️: temos 12m 2.45%; na página perto do nome aparecem nenhuma percentagem
+- Banco Carregosa · NextGen Grow On (url_fin) ⚠️: temos 12m 2.45%; na página perto do nome aparecem nenhuma percentagem
+- ❌ Banco Carregosa · NextGen Christmas Greetings: não consegui abrir https://www.bancocarregosa.com/nextgen/pt/depositos-a-prazo/ (403 Client Error: Forbidden for url: https://www.bancocarregosa.com/nextgen/pt/depositos-a-prazo/)
+- ❌ Banco Carregosa · NextGen Christmas Greetings: não consegui abrir FIN Mod0777V01_BC_PT_10-26 (Failed to parse: Host 'FIN Mod0777V01_BC_PT_10-26' contains invalid character ' ')
+- Banco Invest · Invest Mais (url) ⚠️: temos 6m 2.30%; na página perto do nome aparecem nenhuma percentagem
+- Banco Invest · Invest Mais (url_fin) ⚠️: temos 6m 2.30%; na página perto do nome aparecem nenhuma percentagem
+- Banco CTT · Super DP (url): temos 6m 1.75%, 12m 2.00%, 24m 2.10%; na página perto do nome aparecem 1,75%, 2,00%, 2,10%
+- ABANCA · Depósito a Prazo Especial (url): temos 12m 3.00%; na página perto do nome aparecem 2,16%, 3,00%
+- Santander · Depósito Poupança Plus (url): temos 3m 1.30%, 6m 1.30%, 12m 1.30%; na página perto do nome aparecem 0,15%, 0,40%, 1,00%, 1,05%, 1,30%, 1,60%, 1,70%, 2,00%, 2,10%, 2,50%
+- Santander · Depósito Poupança (url): temos 3m 1.05%, 6m 1.05%, 12m 1.05%; na página perto do nome aparecem 0,15%, 0,40%, 1,00%, 1,05%, 1,30%, 1,60%, 1,70%, 2,00%, 2,10%, 2,50%
+- Santander · Depósito Aforrador (url): temos 6m 1.00%; na página perto do nome aparecem 0,15%, 0,40%, 1,00%, 1,05%, 1,30%, 1,60%, 2,50%
+- Millennium BCP · Depósito App (url) ⚠️: temos 3m 1.50%, 6m 1.50%, 12m 1.50%; na página perto do nome aparecem 0,25
+%, 0,25%, 0,50
+%, 0,60%, 0,65%, 0,70
+%, 0,90
+%, 0,90%, 1,60
+%, 1,60%, 2,00
+%, 2,00%, 2.00%
+- Crédito Agrícola · DP Net Super (url) ⚠️: temos 3m 1.75%; na página perto do nome aparecem nenhuma percentagem
+- Caixa Geral de Depósitos · Depósito App 3 Meses (url): temos 3m 2.00%; na página perto do nome aparecem 0,25%, 1,50%, 1,60%, 1,65%, 1,70%, 1,85%, 1,90%, 2,00%, 2,15%, 2,25%, 2,50%, 2,60%, 3,00%
+- Caixa Geral de Depósitos · Depósito Caixa 3 Meses (url): temos 3m 1.70%; na página perto do nome aparecem 0,10%, 0,15%, 0,25%, 1,50%, 1,60%, 1,65%, 1,70%, 1,85%, 1,90%, 2,00%, 2,15%, 2,25%, 2,50%, 2,60%, 3,00%
+- Caixa Geral de Depósitos · Depósito Caixa Especial 12 Meses (url): temos 12m 1.65%; na página perto do nome aparecem 0,10%, 0,15%, 0,25%, 1,50%, 1,60%, 1,65%, 1,70%, 1,85%, 1,90%, 2,00%, 2,15%, 2,25%, 2,50%, 2,60%, 3,00%
+- Bison Bank · Depósito a Prazo Bison Growth (url) ⚠️: temos 12m 3.00%; na página perto do nome aparecem nenhuma percentagem
+- Banco BiG · Depósito a Prazo Standard (url): temos 3m 1.50%, 6m 1.75%, 12m 2.00%; na página perto do nome aparecem 1,50%, 1,75%, 1,85%, 2,00%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- Banco BiG · Depósitos TOP (url) ⚠️: temos 3m 1.75%, 6m 2.00%, 12m 2.25%; na página perto do nome aparecem 1,85%, 2,25%, 3,00%, 4,00%
+- Banco BiG · Depósito a Prazo Renda Mensal (url): temos 6m 1.85%, 12m 2.10%; na página perto do nome aparecem 1,50%, 1,75%, 1,85%, 2,00%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- Banco Carregosa · NextGen Next Move (url_fin): temos 3m 2.25%; na página perto do nome aparecem 1,62%, 2,25%
+- Banco Carregosa · NextGen Quick Win (url_fin) ⚠️: temos 3m 1.75%, 6m 1.85%; na página perto do nome aparecem nenhuma percentagem
+- Haitong Bank · Depósito Premium Não Mobilizável (url) ⚠️: temos 3m 3.15%, 6m 3.30%, 12m 3.35%; na página perto do nome aparecem 3,15%, 3,25%, 3,35%
+- ActivoBank · Depósito Dinheiro Novo AB (url) ⚠️: temos 3m 3.00%; na página perto do nome aparecem 2,52%, 3,50%
+- Novo Banco · DP Novos Clientes 6 Meses (url): temos 6m 3.25%; na página perto do nome aparecem 3,25%
+- Novo Banco · DP Novos Clientes 6 Meses (url_fin) ⚠️: temos 6m 3.25%; na página perto do nome aparecem nenhuma percentagem
+- Novo Banco · DP Novos Recursos 12 Meses (url) ⚠️: temos 12m 3.00%; na página perto do nome aparecem 0,10%, 0,90%, 0.50%, 1,30%, 1,35%, 1,55%, 1.00%, 1.25%, 1.33%, 1.50%, 1.75%, 2,75%, 2.25%, 3,25%
+- Novo Banco · DP Novos Recursos 12 Meses (url_fin) ⚠️: temos 12m 3.00%; na página perto do nome aparecem nenhuma percentagem
+- Novo Banco · DP Novos Recursos 12 Meses II (url): temos 12m 2.75%; na página perto do nome aparecem 0,10%, 0,90%, 0.50%, 1,30%, 1,35%, 1,55%, 1.00%, 1.25%, 1.33%, 1.50%, 1.75%, 2,75%, 2.25%, 3,25%
+- Novo Banco · DP Novos Recursos 12 Meses II (url_fin) ⚠️: temos 12m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Novo Banco · DP Novos Recursos 6 Meses (url): temos 6m 1.30%; na página perto do nome aparecem 0,10%, 0,90%, 0.50%, 1,30%, 1,35%, 1,55%, 1.00%, 1.25%, 1.33%, 1.50%, 1.75%, 2,75%, 2.25%, 3,25%
+- Novo Banco · DP Novos Recursos 6 Meses (url_fin) ⚠️: temos 6m 1.30%; na página perto do nome aparecem 0,10%, 1,55%
+- Novo Banco · DP Não Mobilizável 2 Anos (url): temos 24m 2.75%; na página perto do nome aparecem 0,10%, 0,90%, 1,30%, 1,35%, 2,75%
+- Novo Banco · DP Não Mobilizável 2 Anos (url_fin) ⚠️: temos 24m 2.75%; na página perto do nome aparecem nenhuma percentagem
+- Banco Montepio · Depósito Especial 6 Meses Novos Capitais (url): temos 6m 2.50%; na página perto do nome aparecem 2,50%, 3,50%
+- Banco Montepio · Depósito Especial 6 Meses (url) ⚠️: temos 6m 2.25%; na página perto do nome aparecem nenhuma percentagem
+- Banco BiG · Depósito Especial Natal (url): temos 3m 3.00%; na página perto do nome aparecem 1,50%, 1,75%, 1,85%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- Banco BiG · Depósito Especial Natal (url_fin) ⚠️: temos 3m 3.00%; na página perto do nome aparecem nenhuma percentagem
+- Banco BiG · Depósito GO (url): temos 6m 2.75%; na página perto do nome aparecem 1,50%, 1,75%, 1,85%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- Banco BiG · Depósito GO (url_fin) ⚠️: temos 6m 2.75%; na página perto do nome aparecem nenhuma percentagem
 
-Patch `alteracoes-auto.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49757628145) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49757709579), ambos com success.
+⚠️ = pelo menos uma das nossas taxas não aparece perto do nome do produto: ler o texto guardado em `paginas/` ou a FIN.
 
-- ActivoBank, Novos Clientes AB: 3,00% a 3 meses para 3,50% a 6 meses (180 dias), máximo de 50.000€ para 100.000€ (https://www.activobank.pt/depositos-prazo-novos-clientes, cópia de 16/12). O título da página ainda diz 3,00%, o corpo e a página do Dinheiro Novo dizem 3,50%.
-- ActivoBank, Dinheiro Novo AB: 3,00% confirmado, máximo passa de "sem máximo" para 125.000€ (https://www.activobank.pt/depositos-prazo-dinheiro-novo, cópia de 15/12).
-- Atlântico Europa, DP Global Living: 6 meses de 2,50% para 2,75% (https://www.atlantico.eu/DocsGenerator/Public/DownloadFile?fileName=PrecarioFTJ.pdf, em vigor a 05/12/2026).
-- BPI, Depósito Especial 2 Anos: 1,90% para 2,00% (https://www.bancobpi.pt/contentservice/getContent?documentName=PP_WCS01_UCM01002196, em vigor a 14/12/2026).
+## 2b. Catálogos dos bancos (depósitos novos?)
 
-Nos dois do ActivoBank o link da fonte passou a ser a página do produto. A 6 meses, o ActivoBank fica empatado com o Super Depósito do BiG em 3,50%.
+- Banco BiG: 10 nome(s) que não temos: DEPÓSITOS A PRAZO; Depósito; Depósito Renda Mensal 12 meses; Depósito Renda Mensal 6 meses; Depósito em EUR; Depósito em USD; Depósitos EUR; Depósitos USD · percentagens na página: 1,50%, 1,75%, 1,85%, 2,00%, 2,10%, 2,25%, 2,75%, 3,00%, 3,50%, 4,00%
+- ActivoBank: 11 nome(s) que não temos: Automaticamente renovável à taxa em vigor do Depósito Standard (; Condições Gerais Depósitos a Prazo; Constituir Depósito; Consulte aqui a informação legal geral referente aos Depósitos e Poupanças; Depósito Crescente 3 anos AB; Depósito Especial Flexível; Depósitos a Prazo | Poupanças com até 3,00% de juros; Depósitos e Poupanças · percentagens na página: 0,05%, 1,01%, 1,04%, 1,08%, 1,40
+%, 1,40%, 1,44%, 1,45%, 1,50%, 1,62%, 1,74%, 1,75%
+- Banco Português de Gestão: 1 nome(s) que não temos: Depósitos a Prazo | Banco Português de Gestão | bpg.pt · percentagens na página: nenhuma
+- ❌ Banco Best: não consegui abrir https://www.bancobest.pt/ptg/depositos (HTTPSConnectionPool(host='www.bancobest.pt', port=443): Max retries exceeded with url: /ptg/depositos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bancobest.pt', port=443) at 0x7f1c16934ef0>, 'Connection to www.bancobest.pt timed out. (connect timeout=30)')))
+- ❌ Banco Carregosa: não consegui abrir https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/ (403 Client Error: Forbidden for url: https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/)
+- Haitong Bank: 16 nome(s) que não temos: Abra a sua conta online e faça o seu depósito quando e onde quiser.; CONHEÇA OS DEPÓSITOS A PRAZO DO HAITONG BANK; Condições Gerais dos Depósitos a Prazo NÃO mobilizáveis dO Haitong:; Condições Gerais dos Depósitos a Prazo mobilizáveis do Haitong:; Conhecer Depósitos Premium Haitong; Conhecer e subscrever a nossa oferta de Depósitos da Prazo; Conheça a oferta de Depósitos a Prazo Premium do Haitong Bank; DEPÓSITOS A PRAZO HAITONG BANK · percentagens na página: 3,05 %, 3,15 %, 3,25 %, 3,25%, 3,30 %
+- BAI Europa: 8 nome(s) que não temos: Como funciona o Fundo de Garantia de Depósitos?; Conte com a simplicidade dos nossos depósitos; Depósitos a Prazo; Depósitos a Prazo | BAI EUROPA; Isenção da Comissão de Manutenção de Conta ao constituir um DP; Os nossos Depósitos a Prazo bonificados, para subscritores da DECO PROteste; Produtos financeiros com um montante mínimo de depósito ainda mais acessível; Protegidos pelo Fundo de Garantia de Depósitos até ao valor de 100.000€ · percentagens na página: nenhuma
+- Banco Invest: 1 nome(s) que não temos: O Depósito Estruturado com · percentagens na página: 2,75%
+- Klarna: 0 nome(s) que não temos · percentagens na página: nenhuma
+- Banco Finantia: 36 nome(s) que não temos: (FGD) garante o reembolso da totalidade dos seus depósitos em cada instituição de crédito,; (FID), onde é indicada a proteção do depósito e; , onde constam as principais características do depósito que pretende contratar.; , os depósitos constituídos no Banco Finantia; Antes da comercialização de um depósito, entregamos-lhe uma; Até €100.000 por titular, os depósitos beneficiam da garantia de reembolso prestada pelo; Como saber se uma aplicação é um depósito?; Constitua o seu depósito através do FinantiaNet · percentagens na página: 2,65%, 2,85%, 2,90%, 3,10%, 3,15%, 3,30%, 3,35%
+- Atlântico Europa: 0 nome(s) que não temos · percentagens na página: nenhuma
+- Openbank: 0 nome(s) que não temos · percentagens na página: 0,20%, 2,50%
+- Bankinter: 16 nome(s) que não temos: CONSTITUIR DEPÓSITO; Depósito BK Mini; Depósito Digital; Depósito Especial Moeda Estrangeira; Depósito Net; Depósito Relação Private Banking; Depósito TOP; Depósito TOP Premier · percentagens na página: 0,15%, 0,35%, 0,60%, 1,15%, 1,60%, 1,80%, 2,30%, 2,40%, 2,50%, 2,75%, 3,00%, 3,35%
+- BNI Europa: 14 nome(s) que não temos: As nossas opções de Depósitos a Prazo; Capital garantido e protegido pelo Fundo de Garantia de Depósitos; DP Natal 1 ano; DP Natal 6M; Depósitos Mobilizáveis; Depósitos Não Mobilizáveis; Depósitos a Prazo; Depósitos a Prazo | Particulares Banco BNI Europa · percentagens na página: 2,20%, 2,25%, 2,50%, 2,55%, 2,60%, 2,65%, 2,70%, 2,75%, 2,80%, 2,95%, 3,00%, 3,05%
+- Banco CTT: 0 nome(s) que não temos · percentagens na página: nenhuma
+- Bison Bank: 0 nome(s) que não temos · percentagens na página: nenhuma
+- Caixa Geral de Depósitos: 7 nome(s) que não temos: DP Moeda Estrangeira; Depósito estruturado; Depósitos; Depósitos a Prazo e Contas Poupança; Depósitos a prazo e contas poupança da Caixa; Poupança e Investimento – Descubra os depósitos da Caixa; sobre DP Moeda Estrangeira · percentagens na página: 0,10%, 0,15%, 0,25%, 1,50%, 1,60%, 1,65%, 1,70%, 1,85%, 1,90%, 2,00%, 2,15%, 2,25%
+- BPI: 7 nome(s) que não temos: Depósito Especial BPI 3 Anos; Depósito Especial BPI 5 anos; Depósito Prazo BPI EUR; Depósitos a Prazo; Depósitos a Prazo BPI um investimento de segurança.; Depósitos a Prazo | Poupar e Investir | Banco BPI; Poupança a prazo que, realmente, compensa · percentagens na página: nenhuma
+- Millennium bcp: 1 nome(s) que não temos: Fundo de Garantia de Depósitos · percentagens na página: nenhuma
+- ❌ Santander: não consegui abrir https://www.santander.pt/poupanca-investimento (404 Client Error: Not Found for url: https://www.santander.pt/poupanca-investimento)
+- ❌ Novo Banco: não consegui abrir https://www.novobanco.pt/particulares/poupanca (404 Client Error: Not Found for url: https://www.novobanco.pt/particulares/poupanca)
+- Crédito Agrícola: 0 nome(s) que não temos · percentagens na página: nenhuma
+- Montepio: 7 nome(s) que não temos: Depósito disponível para subscrição até 31/12/2026; Depósitos a Prazo - Particulares | Banco Montepio; Depósitos a prazo; Depósitos estruturados; Fundo de Garantia de Depósitos; Indique o montante inicial a aplicar e veja o valor acumulado no final de cada depósito.; MONTANTE NO FINAL DO DP · percentagens na página: 0,75%
+- EuroBic / Abanca: 0 nome(s) que não temos · percentagens na página: nenhuma
+- ABANCA: 2 nome(s) que não temos: Depósito Multiprazo Base; Depósitos Bancários - Direitos e Deveres · percentagens na página: 2,23%, 2,25%, 3,00%, 3,10%
+- ❌ BBVA: não consegui abrir https://www.bbva.pt/pessoas/produtos/depositos-a-prazo.html (403 Client Error: Forbidden for url: https://www.bbva.pt/pessoas/produtos/depositos-a-prazo.html)
+- Banco Montepio: 7 nome(s) que não temos: Depósito disponível para subscrição até 31/12/2026; Depósitos a Prazo - Particulares | Banco Montepio; Depósitos a prazo; Depósitos estruturados; Fundo de Garantia de Depósitos; Indique o montante inicial a aplicar e veja o valor acumulado no final de cada depósito.; MONTANTE NO FINAL DO DP · percentagens na página: 0,75%
+- bunq: 1 nome(s) que não temos: Depósitos a prazo | Taxa garantida | bunq · percentagens na página: 2,01%, 2,31%, 2,51%
 
-Como a data não mudou, o workflow regravou `data/historico/2026-12-01.json` com os valores de hoje.
+Lista de candidatos, não de novidades confirmadas: abrir a página guardada em `paginas/catalogo-*.txt` para cada nome novo com taxa >= 1,00% e verificar se é um depósito a prazo para particulares.
 
-## Fontes em conflito, não aplicado
+## 3. Fórum do Investidor (JRJordao)
 
-- CGD, Caixa + Valor. Página do produto: 3,00%, máximo de 15.000€, só em agência, para clientes novos desde 05/11/2026 (https://www.cgd.pt/Particulares/Poupanca-Investimento/Depositos-a-Prazo-e-Poupanca/Pages/deposito-caixa-mais-valor12M.aspx). Preçário: 2,500%, máximo de 50.000€ (https://www.cgd.pt/Precario/Documents/17.pdf, em vigor a 01/10/2026, cópia de 27/10). O preçário lido é anterior à campanha, por isso a página deve ser a atual. Temos 2,50% e 50.000€.
+A tabela é uma imagem e o fórum bloqueia pedidos automáticos. Abrir https://forumdoinvestidor.pt/viewtopic.php?p=4319#p4319, ver a data da última atualização e comparar com a tabela acima. Serve de terceira verificação e apanha mudanças que os sites ainda não mostram.
 
-## Lido, mas sem ligação segura entre taxa e prazo ou produto
+## 4. Pendentes no nosso JSON
 
-- BPI, DP BPI+. O preçário de 14/12 tem 1,150%, 1,250% e 1,350%, e 1,500%, 1,600% e 1,700% a partir de 100.000€. Só "184 a 367 dias 1,350%" vem ligado ao prazo. Bate com a FIN lida a 1/12. Temos 1,00%, 1,05% e 1,10%.
-- Banco CTT, Super DP. O preçário tem "730 dias 2,100%", mas os nomes dos produtos saem fora de ordem. Temos 1,60%, 1,75% e 1,80%. A 1/12 a página dizia 1,75%, 2,00% e 2,10% (https://www.bancoctt.pt/application/themes/pdfs/precario.pdf).
-- BPI Novos Clientes: 2,500% e máximo de 100.000€ batem certo. O mínimo não aparece no documento.
+- ActivoBank · Depósito Novos Clientes AB: falta url_fin
+- Banco Português de Gestão · BPG Valor: falta url_fin
+- Haitong Bank · HB Sem Mobilização: falta url_fin
+- Haitong Bank · HB Com Mobilização: falta url_fin
+- Haitong Bank · Depósito Premium: falta url_fin
+- BAI Europa · Depósito a Prazo Não Mobilizável: falta url_fin
+- bunq · Depósito a Prazo: falta url_fin
+- Banco Finantia · DP Jump: falta url_fin
+- Banco Finantia · DP Visão: falta url_fin
+- Openbank · DP Novos Clientes Tri: falta url_fin
+- Bison Bank · DP Bison Rendimento Premium: falta url_fin
+- Banco Finantia · Depósito Não Mobilizável: falta url_fin
+- Banco Finantia · Depósito Mobilizável: falta url_fin
+- ActivoBank · Depósito Dinheiro Novo Plus AB: falta url_fin
+- Caixa Geral de Depósitos · Depósito Caixa + Valor: falta url_fin
+- Banco Montepio · Depósito TOP 12 Meses: falta url_fin
+- Banco Montepio · Depósito Super 2 Anos: falta url_fin
+- Banco Montepio · Poupança com Reforço: falta url_fin
+- Banco Montepio · Depósito TOP Jovem: falta url_fin
+- Banco Best · Depósito Especial 6M: falta url_fin
+- Banco Best · Depósito Especial 12M: falta url_fin
+- Banco Best · Depósito Exclusivo Best App: falta url_fin
+- Banco Best · Conta Poupança Crescente: falta url_fin
+- Banco Best · Depósito a Prazo Fixo: falta url_fin
+- Banco Best · Depósito a Prazo à Medida: falta url_fin
+- Banco CTT · Super DP: falta url_fin
+- ABANCA · Depósito a Prazo Especial: falta url_fin
+- Santander · Depósito Poupança Plus: falta url_fin
+- Santander · Depósito Poupança: falta url_fin
+- Santander · Depósito Aforrador: falta url_fin
+- Millennium BCP · Depósito App: falta url_fin
+- Crédito Agrícola · DP Net Super: falta url_fin
+- Caixa Geral de Depósitos · Depósito App 3 Meses: falta url_fin
+- Caixa Geral de Depósitos · Depósito Caixa 3 Meses: falta url_fin
+- Caixa Geral de Depósitos · Depósito Caixa Especial 12 Meses: falta url_fin
+- Bison Bank · Depósito a Prazo Bison Growth: falta url_fin
+- Banco Carregosa · DP Win-Win: falta url_fin
+- Banco Carregosa · DP Soma e Segue: falta url_fin
+- Banco BiG · Depósito a Prazo Standard: falta url_fin
+- Banco BiG · Depósitos TOP: falta url_fin
+- Banco BiG · Depósito a Prazo Renda Mensal: falta url_fin
+- Haitong Bank · Depósito Premium Não Mobilizável: falta url_fin
+- BNI Europa · DP Juros Mensais: falta url_fin
+- ActivoBank · Depósito Dinheiro Novo AB: falta url_fin
+- Banco Montepio · Depósito Especial 6 Meses Novos Capitais: falta url_fin
+- Banco Montepio · Depósito Especial 6 Meses: falta url_fin
 
-## Por decidir
+## Próximo passo
 
-- Atlântico Europa, DP ATLANTICO (novo). 3,000% a 3 meses (92 dias), 6 meses (183 dias) e 12 meses (360 dias), de 500€ a 500.000€, penalização de 80% dos juros, sem renovação automática. Preçário de 05/12/2026, acima. A leitura dos 6 e 12 meses é provável e bate com a de 1/12. Sem FIN encontrada.
-- Banco CTT, DP XL (novo). 6 meses a 1,850%, 12 meses a 2,000% e 24 meses a 2,200% no preçário lido hoje. A 1/12 a FIN dizia 2,10% a 12 meses. O limite de 100.000€ a 1.000.000€ vem da FIN de 1/12.
-- Os restantes candidatos de 1/12 (Santander Novo Cliente, Banco CTT Depósito a Prazo, CA Rende Já, CA DP Normal, Depósito Prazo BPI EUR, Novo Banco 12 Meses Online) continuam no `complemento.md` de 2026-12-01. Não foram relidos hoje.
-
-## Continua pendente desde 1 e 2 de dezembro, sem releitura hoje
-
-BNI Europa (6 meses 3,00%, 12 meses 3,15%), Banco CTT Novos Montantes (3,00%), BAI Premium (12 meses 3,00%), CGD App 3 Meses (sem máximo), ABANCA JÁ Livre e DP Poupança, Bankinter (mínimo de 10.000€), Dinheiro Novo Plus AB (2,80% no preçário de 01/12 lido pela Action), BPG Save (talvez retirado). O `alteracoes.json` de 2026-12-02 propõe 2,10% a 6 meses no BiG Renda Mensal, quando os 2,10% são a taxa dos 12 meses: não o apliques sem ver o preçário.
-
-## Datas a acabar a 31/12/2026
-
-Montepio Especial 6 Meses e Especial 6 Meses Novos Capitais (subscrição até 31/12/2026).
-
-## Não consegui confirmar
-
-Todas as outras entradas, pelo bloqueio descrito acima: BiG, BPG, Best, Carregosa, Haitong, BAI, Invest, Klarna, bunq, Finantia, Openbank, Bankinter, BNI, CTT, Bison, restantes da CGD, ABANCA, BBVA, Montepio, Santander, Millennium, CA, Novo Banco. Também ficaram por ver o fórum e o BPstat.
-
----
-
-# Segunda passagem, com o Franklin presente (10:00 a 10:25 UTC)
-
-As páginas bloqueadas de manhã foram lidas. Esta secção substitui a primeira onde houver diferença.
-
-## Aplicado
-
-`alteracoes-auto-2.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49772387518) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49772427485), ambos com success.
-
-| entrada | de | para |
-|---|---|---|
-| Klarna a prazo fixo | 3,30% / 3,40% / 3,57% (3, 6, 12 meses) | 3,00% / 3,05% / 3,07% |
-| BAI Não Mobilizável | 6 meses 3,15%, 12 meses 3,25% | 3,50% e 3,75% |
-| BAI Novos Clientes | 6 meses 3,15% | 3,50% |
-| BNI Não Mobilizável | 6 meses 2,70%, 12 meses 2,75% | 3,00% e 3,15% |
-| bunq | 1,76% / 1,86% / 2,11% / 1,91% | 2,01% / 2,31% / 2,51% / 2,51% |
-| Banco CTT Novos Montantes | 2,75% | 3,00% |
-| Banco CTT Super DP | 1,60% / 1,75% / 1,80% | 1,75% / 2,00% / 2,10% |
-| ActivoBank Dinheiro Novo Plus | 2,60% | 2,80% |
-| CGD Caixa + Valor | 2,50%, máx. 50.000€ | 3,00%, máx. 15.000€ |
-| CGD App 3 Meses | máx. 15.000€ | sem máximo |
-| ABANCA Especial | 2,75% | 3,00% |
-| ABANCA DP Poupança | mín. 50€ | mín. 500€ |
-| Best Novos Recursos | 2,85%, mín. 500€ | 3,00%, mín. 2.500€ |
-| Best Especial 6M | 1,55%, mín. 10.000€ | 1,65%, de 1.000€ a 1.000.000€ |
-| Best Especial 12M | 1,65%, mín. 10.000€ | 1,85%, de 1.000€ a 1.000.000€ |
-| BPI DP BPI+ | 1,00% / 1,05% / 1,10% | 1,15% / 1,25% / 1,35% |
-
-Fonte de cada uma: a página do banco ou a FIN que está no campo `url` ou `url_fin`.
-
-Dois casos tinham um documento antigo a dizer outra coisa. No BNI, a FIN que abriu era a versão de 23/09/2026, em cópia de 27/10, e a página foi atualizada a 15/12. Na CGD, o preçário era uma cópia de outubro e duas páginas atuais dizem 3,00%. Valeram as páginas atuais.
-
-A 12 meses, a melhor taxa passa a ser 3,75% do BAI e a mediana das taxas publicadas passa de 2,450% para 2,475%.
-
-## Não aplicado
-
-- BAI Premium. A FIN nova existe (https://www.bancobaieuropa.pt/media/tbwmsrvo/fin_dp_particulares_premium_112026.pdf), mas a leitura foi recusada pelo controlo de segurança da sessão. Temos 2,15% a 12 meses, e a 1/12 a página dizia 3,00%.
-- ABANCA JÁ Livre. O texto da página diz 1,750% e a descrição diz 1,800%, numa cópia de 27/10. Temos 1,55%.
-- BPG Save. A página já não mostra o produto. É candidato a sair.
-- Canal. O Banco CTT diz que os Novos Montantes se subscrevem numa Loja. A página da CGD diz que o Caixa + Valor é em agência e o preçário fala na Caixadirecta. Não mexi no canal.
-
-## Sem confirmação, bloqueiam a data
-
-Bankinter e Bison (páginas recusaram), BAI Premium e BAI EUR (cópias de outubro), ABANCA JÁ Livre, BPG Save, Santander (cópia de outubro), Banco Invest (a FIN e a página eram cópias antigas e o preçário não liga as taxas aos prazos), BiG Standard e Novos Montantes, e alguns NextGen e Bem-Vindo do Carregosa a 6 meses.
-
-## Novos vistos hoje
-
-- Best Step Up VIII: 18 meses, média de 2,20%. Fora da grelha.
-- BNI PPR + DP: 12 meses a 3,40%, com produto associado. FIN não lida.
-- Santander Depósito Jovem: 6 meses a 1,60%, até aos 25 anos, 20€ a 5.000€ (cópia de 27/10).
-- ActivoBank Especial Flexível: 100, 180 ou 360 dias, de 1,80% a 2,35% conforme montante e prazo.
-- Novo Banco DP Aniversário: já tinhas decidido ignorar.
-
----
-
-# Terceira passagem, com o que o Franklin enviou e aprovou
-
-`alteracoes-auto-3.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49776191050) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49776228667), ambos com success.
-
-- BAI Premium: 12 meses de 2,15% para 3,00%, 24 meses igual a 2,10%, máximo de 10.000.000€ (FIN v11.2026, PDF enviado pelo Franklin).
-- BPG Save: retirado, com aprovação do Franklin.
-
-## Problema no índice, por decidir
-
-O `aplicar-alteracoes.yml` grava a cópia do histórico com a data de `meta.data_verificacao`. Como essa data não mudou, as três aplicações de hoje reescreveram `data/historico/2026-12-01.json`. A página /indice-depositos-a-prazo mostra por isso taxas de 16/12 com a data de 1/12, e 38 subidas sem nenhuma descida. Repondo a cópia de 1/12 (commit 28dda1e) e criando uma de 16/12 passam a ser 25 subidas e 3 descidas, as da Klarna. Não foi feito, porque o índice passaria a dizer "Última verificação 16 de dezembro".
-
-## Correção do índice de depósitos
-
-As três passagens de hoje gravaram as taxas novas na cópia `data/historico/2026-12-01.json`, porque os workflows usam a data de `meta.data_verificacao` e essa continua em 1 de dezembro. O índice mostrava por isso taxas de 16 de dezembro com a data de dia 1.
-
-Com a aprovação do Franklin, a cópia de 1 de dezembro voltou ao conteúdo original (commit 28dda1e), foi criada `data/historico/2026-12-16.json` e o `data/indice.json` foi gerado de novo. A data do comparador continua em 1 de dezembro. A cópia de dia 16 junta taxas confirmadas hoje com taxas que não foi possível confirmar.
-
-Por resolver: um novo ficheiro de alterações aplicado enquanto `meta.data_verificacao` estiver em 1 de dezembro volta a escrever por cima dessa cópia. O mesmo acontece ao mudar `data/referencias.json`.
-
----
-
-# Quarta passagem, releitura das entradas que bloqueavam a data
-
-`alteracoes-auto-4.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49786800403) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49786840313), ambos com success.
-
-- ABANCA JÁ 6M Livre: de 1,55% para 2,75%, até 31/12/2026, máximo de 100.000€. O 12M Livre mantém 1,75%. Lido nas páginas dos dois produtos e na listagem do banco. A FIN e o preçário não abrem por robots.txt.
-
-Confirmados sem mudanças: BAI EUR, BiG Standard e Novos Montantes, Carregosa Bem-Vindo, Christmas Greetings e Natal (preçário de 03/12/2026), os quatro NextGen com FIN, Santander Poupança e Poupança Plus, Bankinter Net Boas Vindas (cópia de 15/12).
-
-Por confirmar, seis entradas: Bison Rendimento Premium e Growth (o site não abre para leitura automática), Santander Aforrador (cópia de 27/10), Banco Invest Choice Novos Montantes, Depósito a Prazo e Invest Mais (as FIN de setembro batem certo, mas a tabela da página não carrega).
-
-Os dois workflows passaram a gravar a cópia do histórico com a data do dia. Esta aplicação confirmou-o: só mudou a cópia de 2026-12-16.
-
----
-
-# Data de verificação passa a 16 de dezembro
-
-`alteracoes-data.json`, aprovada pelo Franklin.
-
-- Confirmados com capturas do Franklin, sem mudanças: Santander Aforrador (1,00%), Banco Invest Choice Novos Montantes (2,75%), Invest Mais (2,30%) e Invest Depósito a Prazo (1,90%, 2,10%, 2,25% e 2,25%).
-- Exceção: Bison Rendimento Premium e Bison Growth ficam a 3,00% sem confirmação. O site do banco está em manutenção. Rever a 17 de dezembro.
-
-## Publicações, aprovadas pelo Franklin
-
-- literaciafinanceira.pt: página do índice, publicada às 12:13 UTC.
-- literaciafinanceira.pt: artigo dos melhores depósitos a prazo, com 13 taxas atualizadas, tabelas reordenadas e data de 16 de dezembro de 2026.
-- eupersonalfinance.eu: só os resumos de poupança e de corretoras por país. O resto do site não foi publicado.
-- Bankinter Digital (3 meses, 2,75%) e TOP (6 meses, 3,00%), que estão no artigo e não no comparador: confirmados nas páginas do banco. São só para novos montantes e o artigo já o diz. As notas das quatro tabelas foram completadas e numeradas por ordem de aparição.
+Rever este relatório, confirmar cada diferença na FIN e só depois editar data/depositos.json (campo meta.data_verificacao incluído). O script não altera dados.
