@@ -22,9 +22,16 @@ jobs:
           python-version: "3.12"
       - name: Guardar cópia datada da verificação
         run: |
-          DATA=$(python3 -c "import json;print(json.load(open('data/depositos.json'))['meta']['data_verificacao'])")
+          DATA=$(TZ=Europe/Lisbon date +%F)
           mkdir -p data/historico
-          cp data/depositos.json "data/historico/$DATA.json"
+          # A cópia leva a data do dia. Só se grava se os dados mudaram desde a última,
+          # para uma mudança em referencias.json ou no script não criar uma verificação nova.
+          ULTIMA=$(ls data/historico/????-??-??.json 2>/dev/null | tail -n 1)
+          if [ -n "$ULTIMA" ] && cmp -s data/depositos.json "$ULTIMA"; then
+            echo "Dados iguais a $ULTIMA: não há cópia nova."
+          else
+            cp data/depositos.json "data/historico/$DATA.json"
+          fi
       - run: python3 scripts/gerar_indice.py
       - run: |
           git config user.name "lf-bot"
