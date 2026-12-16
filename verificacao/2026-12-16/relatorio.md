@@ -50,3 +50,57 @@ Montepio Especial 6 Meses e Especial 6 Meses Novos Capitais (subscrição até 3
 ## Não consegui confirmar
 
 Todas as outras entradas, pelo bloqueio descrito acima: BiG, BPG, Best, Carregosa, Haitong, BAI, Invest, Klarna, bunq, Finantia, Openbank, Bankinter, BNI, CTT, Bison, restantes da CGD, ABANCA, BBVA, Montepio, Santander, Millennium, CA, Novo Banco. Também ficaram por ver o fórum e o BPstat.
+
+---
+
+# Segunda passagem, com o Franklin presente (10:00 a 10:25 UTC)
+
+As páginas bloqueadas de manhã foram lidas. Esta secção substitui a primeira onde houver diferença.
+
+## Aplicado
+
+`alteracoes-auto-2.json`. [Dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49772387518) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/49772427485), ambos com success.
+
+| entrada | de | para |
+|---|---|---|
+| Klarna a prazo fixo | 3,30% / 3,40% / 3,57% (3, 6, 12 meses) | 3,00% / 3,05% / 3,07% |
+| BAI Não Mobilizável | 6 meses 3,15%, 12 meses 3,25% | 3,50% e 3,75% |
+| BAI Novos Clientes | 6 meses 3,15% | 3,50% |
+| BNI Não Mobilizável | 6 meses 2,70%, 12 meses 2,75% | 3,00% e 3,15% |
+| bunq | 1,76% / 1,86% / 2,11% / 1,91% | 2,01% / 2,31% / 2,51% / 2,51% |
+| Banco CTT Novos Montantes | 2,75% | 3,00% |
+| Banco CTT Super DP | 1,60% / 1,75% / 1,80% | 1,75% / 2,00% / 2,10% |
+| ActivoBank Dinheiro Novo Plus | 2,60% | 2,80% |
+| CGD Caixa + Valor | 2,50%, máx. 50.000€ | 3,00%, máx. 15.000€ |
+| CGD App 3 Meses | máx. 15.000€ | sem máximo |
+| ABANCA Especial | 2,75% | 3,00% |
+| ABANCA DP Poupança | mín. 50€ | mín. 500€ |
+| Best Novos Recursos | 2,85%, mín. 500€ | 3,00%, mín. 2.500€ |
+| Best Especial 6M | 1,55%, mín. 10.000€ | 1,65%, de 1.000€ a 1.000.000€ |
+| Best Especial 12M | 1,65%, mín. 10.000€ | 1,85%, de 1.000€ a 1.000.000€ |
+| BPI DP BPI+ | 1,00% / 1,05% / 1,10% | 1,15% / 1,25% / 1,35% |
+
+Fonte de cada uma: a página do banco ou a FIN que está no campo `url` ou `url_fin`.
+
+Dois casos tinham um documento antigo a dizer outra coisa. No BNI, a FIN que abriu era a versão de 23/09/2026, em cópia de 27/10, e a página foi atualizada a 15/12. Na CGD, o preçário era uma cópia de outubro e duas páginas atuais dizem 3,00%. Valeram as páginas atuais.
+
+A 12 meses, a melhor taxa passa a ser 3,75% do BAI e a mediana das taxas publicadas passa de 2,450% para 2,475%.
+
+## Não aplicado
+
+- BAI Premium. A FIN nova existe (https://www.bancobaieuropa.pt/media/tbwmsrvo/fin_dp_particulares_premium_112026.pdf), mas a leitura foi recusada pelo controlo de segurança da sessão. Temos 2,15% a 12 meses, e a 1/12 a página dizia 3,00%.
+- ABANCA JÁ Livre. O texto da página diz 1,750% e a descrição diz 1,800%, numa cópia de 27/10. Temos 1,55%.
+- BPG Save. A página já não mostra o produto. É candidato a sair.
+- Canal. O Banco CTT diz que os Novos Montantes se subscrevem numa Loja. A página da CGD diz que o Caixa + Valor é em agência e o preçário fala na Caixadirecta. Não mexi no canal.
+
+## Sem confirmação, bloqueiam a data
+
+Bankinter e Bison (páginas recusaram), BAI Premium e BAI EUR (cópias de outubro), ABANCA JÁ Livre, BPG Save, Santander (cópia de outubro), Banco Invest (a FIN e a página eram cópias antigas e o preçário não liga as taxas aos prazos), BiG Standard e Novos Montantes, e alguns NextGen e Bem-Vindo do Carregosa a 6 meses.
+
+## Novos vistos hoje
+
+- Best Step Up VIII: 18 meses, média de 2,20%. Fora da grelha.
+- BNI PPR + DP: 12 meses a 3,40%, com produto associado. FIN não lida.
+- Santander Depósito Jovem: 6 meses a 1,60%, até aos 25 anos, 20€ a 5.000€ (cópia de 27/10).
+- ActivoBank Especial Flexível: 100, 180 ou 360 dias, de 1,80% a 2,35% conforme montante e prazo.
+- Novo Banco DP Aniversário: já tinhas decidido ignorar.
