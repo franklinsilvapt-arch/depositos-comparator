@@ -139,3 +139,12 @@ Confirmados sem mudanças: BAI EUR, BiG Standard e Novos Montantes, Carregosa Be
 Por confirmar, seis entradas: Bison Rendimento Premium e Growth (o site não abre para leitura automática), Santander Aforrador (cópia de 27/10), Banco Invest Choice Novos Montantes, Depósito a Prazo e Invest Mais (as FIN de setembro batem certo, mas a tabela da página não carrega).
 
 Os dois workflows passaram a gravar a cópia do histórico com a data do dia. Esta aplicação confirmou-o: só mudou a cópia de 2026-12-16.
+
+---
+
+# Data de verificação passa a 16 de dezembro
+
+`alteracoes-data.json`, aprovada pelo Franklin.
+
+- Confirmados com capturas do Franklin, sem mudanças: Santander Aforrador (1,00%), Banco Invest Choice Novos Montantes (2,75%), Invest Mais (2,30%) e Invest Depósito a Prazo (1,90%, 2,10%, 2,25% e 2,25%).
+- Exceção: Bison Rendimento Premium e Bison Growth ficam a 3,00% sem confirmação. O site do banco está em manutenção. Rever a 17 de dezembro.
