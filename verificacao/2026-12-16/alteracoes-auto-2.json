@@ -1,0 +1,355 @@
+{
+ "_nota": "Segunda passagem de 2026-12-16, com as páginas que tinham ficado bloqueadas. Só valores lidos hoje em fonte primária. No BNI e na CGD Caixa + Valor, a FIN e o preçário em conflito eram cópias antigas (setembro e outubro): vale a página atual. Sem data_verificacao.",
+ "taxas": [
+  {
+   "id": "klarna-fixo",
+   "prazo": "3",
+   "de": 3.3,
+   "para": 3.0
+  },
+  {
+   "id": "klarna-fixo",
+   "prazo": "6",
+   "de": 3.4,
+   "para": 3.05
+  },
+  {
+   "id": "klarna-fixo",
+   "prazo": "12",
+   "de": 3.57,
+   "para": 3.07
+  },
+  {
+   "id": "bai-novos",
+   "prazo": "6",
+   "de": 3.15,
+   "para": 3.5
+  },
+  {
+   "id": "bai-naomob",
+   "prazo": "6",
+   "de": 3.15,
+   "para": 3.5
+  },
+  {
+   "id": "bai-naomob",
+   "prazo": "12",
+   "de": 3.25,
+   "para": 3.75
+  },
+  {
+   "id": "bni-naomob",
+   "prazo": "6",
+   "de": 2.7,
+   "para": 3.0
+  },
+  {
+   "id": "bni-naomob",
+   "prazo": "12",
+   "de": 2.75,
+   "para": 3.15
+  },
+  {
+   "id": "bunq-dp",
+   "prazo": "3",
+   "de": 1.76,
+   "para": 2.01
+  },
+  {
+   "id": "bunq-dp",
+   "prazo": "6",
+   "de": 1.86,
+   "para": 2.31
+  },
+  {
+   "id": "bunq-dp",
+   "prazo": "12",
+   "de": 2.11,
+   "para": 2.51
+  },
+  {
+   "id": "bunq-dp",
+   "prazo": "24",
+   "de": 1.91,
+   "para": 2.51
+  },
+  {
+   "id": "ctt-novos",
+   "prazo": "12",
+   "de": 2.75,
+   "para": 3.0
+  },
+  {
+   "id": "ctt-super-dp",
+   "prazo": "6",
+   "de": 1.6,
+   "para": 1.75
+  },
+  {
+   "id": "ctt-super-dp",
+   "prazo": "12",
+   "de": 1.75,
+   "para": 2.0
+  },
+  {
+   "id": "ctt-super-dp",
+   "prazo": "24",
+   "de": 1.8,
+   "para": 2.1
+  },
+  {
+   "id": "activo-dinheiro-novo-plus",
+   "prazo": "6",
+   "de": 2.6,
+   "para": 2.8
+  },
+  {
+   "id": "cgd-mais-valor",
+   "prazo": "12",
+   "de": 2.5,
+   "para": 3.0
+  },
+  {
+   "id": "abanca-especial",
+   "prazo": "12",
+   "de": 2.75,
+   "para": 3.0
+  },
+  {
+   "id": "best-novos-recursos",
+   "prazo": "12",
+   "de": 2.85,
+   "para": 3.0
+  },
+  {
+   "id": "best-especial-6m",
+   "prazo": "6",
+   "de": 1.55,
+   "para": 1.65
+  },
+  {
+   "id": "best-especial-12m",
+   "prazo": "12",
+   "de": 1.65,
+   "para": 1.85
+  },
+  {
+   "id": "bpi-mais",
+   "prazo": "3",
+   "de": 1.0,
+   "para": 1.15
+  },
+  {
+   "id": "bpi-mais",
+   "prazo": "6",
+   "de": 1.05,
+   "para": 1.25
+  },
+  {
+   "id": "bpi-mais",
+   "prazo": "12",
+   "de": 1.1,
+   "para": 1.35
+  }
+ ],
+ "campos": [
+  {
+   "id": "bai-novos",
+   "campo": "url_fin",
+   "de": "FIN Depósito a Prazo Novos Clientes (v09.2026)",
+   "para": "FIN Depósito a Prazo Novos Clientes (v12.2026)"
+  },
+  {
+   "id": "bai-naomob",
+   "campo": "max",
+   "de": null,
+   "para": 10000000
+  },
+  {
+   "id": "cgd-mais-valor",
+   "campo": "max",
+   "de": 50000,
+   "para": 15000
+  },
+  {
+   "id": "cgd-mais-valor",
+   "campo": "url",
+   "de": "https://www.cgd.pt/Particulares/Poupanca-Investimento/Depositos-a-Prazo-e-Poupanca/Pages/Depositos-a-Prazo-e-Contas-Poupanca.aspx",
+   "para": "https://www.cgd.pt/Particulares/Poupanca-Investimento/Depositos-a-Prazo-e-Poupanca/Pages/deposito-caixa-mais-valor12M.aspx"
+  },
+  {
+   "id": "cgd-mais-valor",
+   "campo": "url_fin",
+   "de": "FIN Depósito Caixa + Valor (setembro de 2026)",
+   "para": null
+  },
+  {
+   "id": "cgd-app-3m",
+   "campo": "max",
+   "de": 15000,
+   "para": null
+  },
+  {
+   "id": "abanca-dp-poupanca",
+   "campo": "min",
+   "de": 50,
+   "para": 500
+  },
+  {
+   "id": "best-novos-recursos",
+   "campo": "min",
+   "de": 500,
+   "para": 2500
+  },
+  {
+   "id": "best-especial-6m",
+   "campo": "min",
+   "de": 10000,
+   "para": 1000
+  },
+  {
+   "id": "best-especial-6m",
+   "campo": "max",
+   "de": null,
+   "para": 1000000
+  },
+  {
+   "id": "best-especial-12m",
+   "campo": "min",
+   "de": 10000,
+   "para": 1000
+  },
+  {
+   "id": "best-especial-12m",
+   "campo": "max",
+   "de": null,
+   "para": 1000000
+  }
+ ],
+ "notas_sub": [
+  {
+   "id": "klarna-fixo",
+   "antigo": "(TANB entre 2,54% e 3,70%): 3m 3,30%, 6m 3,40%, 9m 2,54%, 12m 3,57%, 18m 3,70%,",
+   "novo": "(TANB entre 2,54% e 3,24%): 3m 3,00%, 6m 3,05%, 9m 2,54%, 12m 3,07%, 18m 3,20%,"
+  },
+  {
+   "id": "klarna-fixo",
+   "antigo": "1.050.000 SEK",
+   "novo": "1.150.000 SEK"
+  },
+  {
+   "id": "bai-novos",
+   "antigo": "3,15% a 6 meses confirmadas a 2026-11-02",
+   "novo": "3,50% a 6 meses confirmadas a 2026-12-16"
+  },
+  {
+   "id": "bai-naomob",
+   "antigo": "3,15% a 6 e 3,25% a 12 confirmadas na FIN de outubro de 2026 enviada pelo Franklin.",
+   "novo": "3,50% a 6 e 3,75% a 12 confirmadas a 2026-12-16 na página do banco."
+  },
+  {
+   "id": "bni-naomob",
+   "antigo": "TANB de 2,70% a 6 meses, 2,75% a 12 e 3,00% a 24 confirmadas a 2026-11-02",
+   "novo": "TANB de 3,00% a 6 meses, 3,15% a 12 e 3,00% a 24 confirmadas a 2026-12-16"
+  },
+  {
+   "id": "bunq-dp",
+   "antigo": "Taxas confirmadas a 2026-10-12 em bunq.com/pt-pt/personal/features/term-deposits e help.bunq.com.",
+   "novo": "Taxas confirmadas a 2026-12-16 na página de depósitos a prazo de bunq.com."
+  },
+  {
+   "id": "ctt-super-dp",
+   "antigo": "Confirmado a 2026-10-16",
+   "novo": "Confirmado a 2026-12-16"
+  },
+  {
+   "id": "activo-dinheiro-novo-plus",
+   "antigo": "TANB de 2,60% a 180 dias e mínimo de 50.000€ reconfirmados a 2026-11-02 no folheto de taxas de juro em vigor a 23-10-2026.",
+   "novo": "TANB de 2,80% a 180 dias e mínimo de 50.000€ confirmados a 2026-12-16 em activobank.pt."
+  },
+  {
+   "id": "cgd-mais-valor",
+   "antigo": "Exclusivo para novos clientes que abram conta em 2026 e tragam novos montantes. De 250€ a 50.000€ por cliente.",
+   "novo": "Exclusivo para novos clientes que abram conta a partir de 5 de novembro de 2026 e tragam novos montantes. De 250€ a 15.000€ por cliente. TANB de 3,00% confirmada a 2026-12-16 na página do produto."
+  },
+  {
+   "id": "cgd-app-3m",
+   "antigo": "De 250€ a 15.000€.",
+   "novo": "A partir de 250€, sem máximo."
+  },
+  {
+   "id": "cgd-app-3m",
+   "antigo": "Confirmado a 2026-10-16",
+   "novo": "Confirmado a 2026-12-16"
+  },
+  {
+   "id": "abanca-dp-poupanca",
+   "antigo": "Para qualquer cliente, a partir de 50€. Permite reforços",
+   "novo": "Para qualquer cliente, a partir de 500€. Permite reforços a partir de 50€"
+  },
+  {
+   "id": "abanca-dp-poupanca",
+   "antigo": "Mínimo de 50€ confirmado na FIN da ABANCA a 2026-10-02.",
+   "novo": "Mínimo de 500€ confirmado a 2026-12-16 na página do produto."
+  },
+  {
+   "id": "abanca-especial",
+   "antigo": "Confirmado a 2026-10-16",
+   "novo": "Confirmado a 2026-12-16"
+  },
+  {
+   "id": "best-novos-recursos",
+   "antigo": "De 500€ a 500.000€",
+   "novo": "De 2.500€ a 500.000€"
+  },
+  {
+   "id": "best-novos-recursos",
+   "antigo": "Confirmado a 2026-10-09 em bancobest.pt/ptg/depositos.",
+   "novo": "TANB de 3,00% e mínimo de 2.500€ confirmados a 2026-12-16 em bancobest.pt/ptg/depositos."
+  },
+  {
+   "id": "best-especial-6m",
+   "antigo": "a partir de 10.000€.",
+   "novo": "de 1.000€ a 1.000.000€."
+  },
+  {
+   "id": "best-especial-6m",
+   "antigo": "Confirmado a 2026-10-16",
+   "novo": "Confirmado a 2026-12-16"
+  },
+  {
+   "id": "best-especial-12m",
+   "antigo": "a partir de 10.000€.",
+   "novo": "de 1.000€ a 1.000.000€."
+  },
+  {
+   "id": "best-especial-12m",
+   "antigo": "Confirmado a 2026-10-16",
+   "novo": "Confirmado a 2026-12-16"
+  },
+  {
+   "id": "bpi-mais",
+   "antigo": "1,35% (3 meses), 1,40% (6 meses) e 1,45% (1 ano)",
+   "novo": "1,50% (3 meses), 1,60% (6 meses) e 1,70% (1 ano)"
+  },
+  {
+   "id": "atlantico-global",
+   "antigo": "Para novos montantes ou novos clientes.",
+   "novo": "Só para novos montantes, de novos clientes ou de clientes atuais que aumentem o património face a 1 de setembro de 2026."
+  }
+ ],
+ "notas_add": [
+  {
+   "id": "klarna-fixo",
+   "texto": "Taxas confirmadas a 2026-12-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-12-01, os 3 meses desceram de 3,30% para 3,00%, os 6 meses de 3,40% para 3,05%, os 12 meses de 3,57% para 3,07% e os 18 meses de 3,70% para 3,20%. Os 9, 24, 36 e 48 meses não mudaram."
+  },
+  {
+   "id": "ctt-novos",
+   "texto": "TANB de 3,00% a 12 meses, mínimo de 5.000€ e máximo de 1.000.000€ confirmados a 2026-12-16 na página do produto."
+  },
+  {
+   "id": "bpi-mais",
+   "texto": "Taxas confirmadas a 2026-12-16 na FIN do DP BPI+."
+  }
+ ]
+}
