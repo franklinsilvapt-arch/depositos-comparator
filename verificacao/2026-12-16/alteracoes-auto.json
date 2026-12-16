@@ -1,0 +1,22 @@
+{
+  "_nota": "Ronda automática de 2026-12-16. Só valores lidos nesta execução em fonte primária e ligados sem ambiguidade ao produto e ao prazo. Sem data_verificacao, porque a maior parte das entradas não foi confirmada.",
+  "taxas": [
+    {"id": "atlantico-global", "prazo": "6", "de": 2.5, "para": 2.75},
+    {"id": "bpi-especial-2-anos", "prazo": "24", "de": 1.9, "para": 2.0}
+  ],
+  "campos": [
+    {"id": "activo-novos", "campo": "prazos", "de": {"3": {"tanb": 3}}, "para": {"6": {"tanb": 3.5}}},
+    {"id": "activo-novos", "campo": "max", "de": 50000, "para": 100000},
+    {"id": "activo-novos", "campo": "url", "de": "https://www.activobank.pt/depositos-prazo-poupancas", "para": "https://www.activobank.pt/depositos-prazo-novos-clientes"},
+    {"id": "activo-dinheiro-novo", "campo": "max", "de": null, "para": 125000},
+    {"id": "activo-dinheiro-novo", "campo": "url", "de": "https://www.activobank.pt/pt/particular/poupanca/depositos-a-prazo", "para": "https://www.activobank.pt/depositos-prazo-dinheiro-novo"}
+  ],
+  "notas_sub": [
+    {"id": "activo-novos", "antigo": "Prazo de 90 dias. De 500€ a 50.000€.", "novo": "Prazo de 180 dias. De 500€ a 100.000€."},
+    {"id": "activo-novos", "antigo": "TANB de 3,00% a 90 dias e mínimo de 500€ reconfirmados a 2026-11-02 no folheto de taxas de juro em vigor a 23-10-2026. Renova à taxa em vigor no Depósito Standard.", "novo": "TANB de 3,50% a 180 dias, mínimo de 500€ e máximo de 100.000€ confirmados a 2026-12-16 na página do produto em activobank.pt. Não permite reforços."},
+    {"id": "activo-dinheiro-novo", "antigo": "Prazo de 90 dias, mínimo de 5.000€, sem máximo publicado.", "novo": "Prazo de 90 dias, de 5.000€ a 125.000€."},
+    {"id": "activo-dinheiro-novo", "antigo": "TANB de 3,00% a 90 dias confirmada a 2026-11-02 no folheto de taxas de juro do ActivoBank em vigor a 23-10-2026, secção 17.2.", "novo": "TANB de 3,00% a 90 dias, mínimo de 5.000€ e máximo de 125.000€ confirmados a 2026-12-16 na página do produto em activobank.pt."},
+    {"id": "atlantico-global", "antigo": "TANB de 2,500% a 183 dias, mínimo 2.500€ e máximo 100.000€, confirmados a 2026-10-02 na FIN P0112V10|28SET2026 e no preçário em vigor a 4 de setembro de 2026.", "novo": "TANB de 2,750% a 183 dias, mínimo 2.500€ e máximo 100.000€, confirmados a 2026-12-16 no preçário do banco em vigor a 5 de dezembro de 2026."},
+    {"id": "bpi-especial-2-anos", "antigo": "TANB de 1,90% em euros, confirmada na FIN do BPI a 2026-10-02. Os 3,10% e 1,60% da mesma FIN são as tranches em USD e em CAD.", "novo": "TANB de 2,00% em euros, confirmada a 2026-12-16 no preçário do BPI em vigor a 14 de dezembro de 2026."}
+  ]
+}
