@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01",
+ "atualizado": "2026-12-16",
  "verificacoes": [
   "2026-09-17",
   "2026-09-26",
@@ -7,7 +7,8 @@
   "2026-10-16",
   "2026-11-01",
   "2026-11-16",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-16"
  ],
  "montante": 10000,
  "retencao_irs": 0.28,
@@ -136,13 +137,18 @@
   },
   {
    "data": "2026-12-01",
-   "taxa": 2.702,
+   "taxa": 2.609,
+   "depositos": 36
+  },
+  {
+   "data": "2026-12-16",
+   "taxa": 2.701,
    "depositos": 35
   }
  ],
  "alteracoes": {
-  "desde": "2026-11-16",
-  "ate": "2026-12-01",
+  "desde": "2026-12-01",
+  "ate": "2026-12-16",
   "subidas": [
    {
     "banco": "BAI Europa",
@@ -150,27 +156,6 @@
     "prazo": 12,
     "antes": 2.15,
     "depois": 3.0
-   },
-   {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 3,
-    "antes": 2.29,
-    "depois": 3.0
-   },
-   {
-    "banco": "Novo Banco",
-    "produto": "DP Não Mobilizável 2 Anos",
-    "prazo": 24,
-    "antes": 2.1,
-    "depois": 2.75
-   },
-   {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 6,
-    "antes": 2.42,
-    "depois": 3.05
    },
    {
     "banco": "bunq",
@@ -285,27 +270,6 @@
     "depois": 2.01
    },
    {
-    "banco": "Banco Finantia",
-    "produto": "DP Visão",
-    "prazo": 24,
-    "antes": 3.15,
-    "depois": 3.35
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "Depósito Não Mobilizável",
-    "prazo": 12,
-    "antes": 2.9,
-    "depois": 3.1
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "Depósito Mobilizável",
-    "prazo": 12,
-    "antes": 2.65,
-    "depois": 2.85
-   },
-   {
     "banco": "Banco Best",
     "produto": "Depósito Especial 12M",
     "prazo": 12,
@@ -318,27 +282,6 @@
     "prazo": 6,
     "antes": 1.05,
     "depois": 1.25
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "DP Jump",
-    "prazo": 12,
-    "antes": 3.1,
-    "depois": 3.3
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "Depósito Não Mobilizável",
-    "prazo": 24,
-    "antes": 2.95,
-    "depois": 3.15
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "Depósito Mobilizável",
-    "prazo": 24,
-    "antes": 2.7,
-    "depois": 2.9
    },
    {
     "banco": "ActivoBank",
@@ -369,34 +312,6 @@
     "depois": 1.75
    },
    {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 12,
-    "antes": 2.95,
-    "depois": 3.07
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "DP Jump",
-    "prazo": 6,
-    "antes": 3.0,
-    "depois": 3.1
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "Depósito Não Mobilizável",
-    "prazo": 6,
-    "antes": 2.8,
-    "depois": 2.9
-   },
-   {
-    "banco": "Banco Finantia",
-    "produto": "Depósito Mobilizável",
-    "prazo": 6,
-    "antes": 2.55,
-    "depois": 2.65
-   },
-   {
     "banco": "BPI",
     "produto": "Depósito Especial BPI 2 Anos",
     "prazo": 24,
@@ -411,13 +326,30 @@
     "depois": 1.65
    }
   ],
-  "descidas": [],
-  "entraram": [
-   "Banco Montepio, Depósito Especial 6 Meses Novos Capitais",
-   "Banco Montepio, Depósito Especial 6 Meses",
-   "Banco BiG, Depósito Especial Natal",
-   "Banco BiG, Depósito GO"
+  "descidas": [
+   {
+    "banco": "Klarna",
+    "produto": "Conta poupança a prazo fixo",
+    "prazo": 12,
+    "antes": 3.57,
+    "depois": 3.07
+   },
+   {
+    "banco": "Klarna",
+    "produto": "Conta poupança a prazo fixo",
+    "prazo": 6,
+    "antes": 3.4,
+    "depois": 3.05
+   },
+   {
+    "banco": "Klarna",
+    "produto": "Conta poupança a prazo fixo",
+    "prazo": 3,
+    "antes": 3.3,
+    "depois": 3.0
+   }
   ],
+  "entraram": [],
   "sairam": [
    "Banco Português de Gestão, BPG Save"
   ]
@@ -459,12 +391,13 @@
   {
    "mes": "2026-12",
    "data": "2026-12-01",
-   "mediana_12m": 2.45,
+   "mediana_12m": 2.2,
    "melhor_12m_sem_condicoes": {
-    "tanb": 3.75,
-    "banco": "BAI Europa",
-    "produto": "Depósito a Prazo Não Mobilizável",
-    "id": "bai-naomob"
+    "tanb": 3.57,
+    "banco": "Klarna",
+    "produto": "Conta poupança a prazo fixo",
+    "id": "klarna-fixo",
+    "sem_retencao": true
    }
   }
  ],

@@ -49,12 +49,12 @@
       "banco": "ActivoBank",
       "produto": "Depósito Novos Clientes AB",
       "prazos": {
-        "6": {
-          "tanb": 3.5
+        "3": {
+          "tanb": 3
         }
       },
       "min": 500,
-      "max": 100000,
+      "max": 50000,
       "novos": "clientes",
       "mobilizacao": "total",
       "juros": "No vencimento",
@@ -62,13 +62,38 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.activobank.pt/depositos-prazo-novos-clientes",
+      "url": "https://www.activobank.pt/depositos-prazo-poupancas",
       "url_fin": null,
       "notas": [
-        "Exclusivo para novos clientes (conta aberta nos 90 dias anteriores), uma constituição por cliente. Prazo de 180 dias. De 500€ a 100.000€.",
+        "Exclusivo para novos clientes (conta aberta nos 90 dias anteriores), uma constituição por cliente. Prazo de 90 dias. De 500€ a 50.000€.",
         "Permite mobilização antecipada com penalização de 100% dos juros. Renova à taxa do Depósito Standard.",
         "Conta à ordem sem custos e transferências gratuitas.",
-        "TANB de 3,50% a 180 dias, mínimo de 500€ e máximo de 100.000€ confirmados a 2026-12-16 na página do produto em activobank.pt. Não permite reforços."
+        "TANB de 3,00% a 90 dias e mínimo de 500€ reconfirmados a 2026-11-02 no folheto de taxas de juro em vigor a 23-10-2026. Renova à taxa em vigor no Depósito Standard."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "bpg-save",
+      "banco": "Banco Português de Gestão",
+      "produto": "BPG Save",
+      "prazos": {
+        "12": {
+          "tanb": 2.7
+        }
+      },
+      "min": 5000,
+      "max": null,
+      "novos": null,
+      "mobilizacao": "nao",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.bpg.pt/deposito-a-prazo/particulares/bpg-save",
+      "url_fin": null,
+      "notas": [
+        "Não permite mobilização antecipada."
       ],
       "a_confirmar": false
     },
@@ -140,10 +165,10 @@
       "produto": "Depósito Novos Recursos",
       "prazos": {
         "12": {
-          "tanb": 3.0
+          "tanb": 2.85
         }
       },
-      "min": 2500,
+      "min": 500,
       "max": 500000,
       "novos": "montantes",
       "mobilizacao": "total",
@@ -155,10 +180,10 @@
       "url": "https://www.bancobest.pt/ptg/depositos",
       "url_fin": "https://www.bancobest.pt/ptg/bestsite/best_docs/FIN_NovosRecursos.pdf",
       "notas": [
-        "Só novos recursos: dinheiro entrado no Best nos 30 dias anteriores que aumente o património no banco. Prazo de 365 dias. De 2.500€ a 500.000€.",
+        "Só novos recursos: dinheiro entrado no Best nos 30 dias anteriores que aumente o património no banco. Prazo de 365 dias. De 500€ a 500.000€.",
         "Mobilização antecipada com penalização total dos juros. Renova uma vez automaticamente, pelo mesmo prazo, a 0,10%.",
         "Transferências gratuitas.",
-        "TANB de 3,00% e mínimo de 2.500€ confirmados a 2026-12-16 em bancobest.pt/ptg/depositos.",
+        "Confirmado a 2026-10-09 em bancobest.pt/ptg/depositos.",
         "Renova uma vez pelo mesmo prazo, mas à taxa de 0,10%. Confirmado a 2026-11-01 em bancobest.pt/ptg/depositos."
       ],
       "a_confirmar": false
@@ -348,7 +373,7 @@
           "tanb": 2.6
         },
         "6": {
-          "tanb": 3.5
+          "tanb": 3.15
         }
       },
       "min": 2500,
@@ -361,12 +386,12 @@
       "canal": "Balcão e digital",
       "custo_conta": null,
       "url": "https://www.bancobaieuropa.pt/pt/particulares/depositos-a-prazo/deposito-a-prazo-novos-clientes/",
-      "url_fin": "FIN Depósito a Prazo Novos Clientes (v12.2026)",
+      "url_fin": "FIN Depósito a Prazo Novos Clientes (v09.2026)",
       "notas": [
         "Exclusivo para novos clientes: conta aberta há menos de 90 dias, um depósito por cliente. Mínimo 2.500€.",
         "Não mobilizável e não renovável.",
         "A conta à ordem custa 5,20€ por mês, mas fica isenta enquanto tiveres um depósito a prazo.",
-        "TANB de 2,60% a 3 meses e 3,50% a 6 meses confirmadas a 2026-12-16 na página do banco. Mínimo 2.500€ e máximo 10.000.000€. Novo cliente é quem abriu conta à ordem pela primeira vez, como 1.º ou único titular, até 90 dias antes da constituição. Não renovável, sem mobilização antecipada e sem reforços."
+        "TANB de 2,60% a 3 meses e 3,15% a 6 meses confirmadas a 2026-11-02 na página do banco. Mínimo 2.500€ e máximo 10.000.000€. Novo cliente é quem abriu conta à ordem pela primeira vez, como 1.º ou único titular, até 90 dias antes da constituição. Não renovável, sem mobilização antecipada e sem reforços."
       ],
       "a_confirmar": false
     },
@@ -379,14 +404,14 @@
           "tanb": 2.6
         },
         "6": {
-          "tanb": 3.5
+          "tanb": 3.15
         },
         "12": {
-          "tanb": 3.75
+          "tanb": 3.25
         }
       },
       "min": 1000,
-      "max": 10000000,
+      "max": null,
       "novos": null,
       "mobilizacao": "nao",
       "juros": "No vencimento",
@@ -400,7 +425,7 @@
         "Não permite mobilização antecipada.",
         "A conta à ordem custa 5,20€ por mês, mas fica isenta enquanto tiveres um depósito a prazo.",
         "Transferências gratuitas.",
-        "TANB de 2,60% a 3 meses, 3,50% a 6 e 3,75% a 12 confirmadas a 2026-12-16 na página do banco. Mínimo 1.000€, máximo 10.000.000€, não renovável, sem reforços, juros no vencimento."
+        "TANB de 2,60% a 3 meses, 3,15% a 6 e 3,25% a 12 confirmadas na FIN de outubro de 2026 enviada pelo Franklin. Mínimo 1.000€, máximo 10.000.000€, não renovável, sem reforços, juros no vencimento."
       ],
       "a_confirmar": false
     },
@@ -410,28 +435,28 @@
       "produto": "Depósito a Prazo Premium EUR",
       "prazos": {
         "12": {
-          "tanb": 3.0
+          "tanb": 2.15
         },
         "24": {
           "tanb": 2.1
         }
       },
       "min": 2500,
-      "max": 10000000,
+      "max": null,
       "novos": null,
       "mobilizacao": "parcial",
-      "mobil_nota": "Permite, com penalização de 50% dos juros",
+      "mobil_nota": "Permite, com penalização de 50% da taxa de juro",
       "juros": "No vencimento",
       "irs_retido": true,
       "pais": "PT",
       "canal": "Balcão e digital",
       "custo_conta": null,
       "url": "https://www.bancobaieuropa.pt/pt/particulares/depositos-a-prazo/deposito-a-prazo-premium/",
-      "url_fin": "https://www.bancobaieuropa.pt/media/tbwmsrvo/fin_dp_particulares_premium_112026.pdf",
+      "url_fin": "FIN Depósito a Prazo Premium (v02.2026)",
       "notas": [
-        "Permite mobilização antecipada com penalização de 50% dos juros sobre o montante mobilizado.",
+        "Permite mobilização antecipada com penalização de 50% da taxa de juro.",
         "A conta à ordem custa 5,20€ por mês, mas fica isenta enquanto tiveres um depósito a prazo.",
-        "TANB de 3,00% a 12 meses e 2,10% a 24 confirmadas a 2026-12-16 na FIN de novembro de 2026 (v11.2026). Máximo 10.000.000€, renovação opcional na constituição, sem reforços, mobilização antecipada parcial ou total com penalização de 50% dos juros."
+        "TANB de 2,15% a 12 meses e 2,10% a 24 reconfirmadas na FIN de fevereiro de 2026, sem alteração. Máximo 10.000.000€, renovação opcional na constituição, sem reforços, mobilização antecipada parcial ou total com penalização de 50% dos juros."
       ],
       "a_confirmar": false
     },
@@ -475,13 +500,13 @@
       "produto": "Conta poupança a prazo fixo",
       "prazos": {
         "3": {
-          "tanb": 3.0
+          "tanb": 3.3
         },
         "6": {
-          "tanb": 3.05
+          "tanb": 3.4
         },
         "12": {
-          "tanb": 3.07
+          "tanb": 3.57
         },
         "24": {
           "tanb": 3.15
@@ -499,15 +524,14 @@
       "url": "https://www.literaciafinanceira.pt/visita/klarnafixo",
       "url_fin": "https://www.klarna.com/pt/conta-poupanca/",
       "notas": [
-        "Banco sueco: garantia do fundo de depósitos da Suécia até 1.150.000 SEK (cerca de 100.000€).",
+        "Banco sueco: garantia do fundo de depósitos da Suécia até 1.050.000 SEK (cerca de 100.000€).",
         "Sem retenção na fonte: recebes os juros brutos e declaras no anexo J do IRS.",
-        "Sem mínimo nem máximo. Prazos de 3 a 48 meses (TANB entre 2,54% e 3,24%): 3m 3,00%, 6m 3,05%, 9m 2,54%, 12m 3,07%, 18m 3,20%, 24m 3,15%, 36m 3,19% e 48m 3,24%. Levantamento antecipado só nos 14 dias após a adesão. Não renova.",
+        "Sem mínimo nem máximo. Prazos de 3 a 48 meses (TANB entre 2,54% e 3,70%): 3m 3,30%, 6m 3,40%, 9m 2,54%, 12m 3,57%, 18m 3,70%, 24m 3,15%, 36m 3,19% e 48m 3,24%. Levantamento antecipado só nos 14 dias após a adesão. Não renova.",
         "Abertura pela app. Transferências gratuitas.",
         "Tabela dos oito prazos confirmada a 2026-10-02 em klarna.com/pt/conta-poupanca/, a página portuguesa da Klarna. O domínio bloqueia leitura automática, a confirmação foi feita à vista. A página alemã publica outra tabela, com cinco prazos e taxas diferentes, por isso só serve a portuguesa.",
         "Taxas confirmadas a 2026-10-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-10-09, os 6 meses desceram de 2,59% para 2,15% e os 12 meses de 3,00% para 2,95%.",
         "Taxas confirmadas a 2026-11-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-10-16, os 3 meses subiram de 1,84% para 2,29%, os 6 meses de 2,15% para 2,42% e os 9 meses de 2,46% para 2,54%. De 12 meses para cima não mudou.",
-        "Taxas confirmadas a 2026-12-01 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-11-16, os 3 meses subiram de 2,29% para 3,30%, os 6 meses de 2,42% para 3,40%, os 12 meses de 2,95% para 3,57% e os 18 meses de 3,11% para 3,70%. Os 9, 24, 36 e 48 meses não mudaram. A página contradiz-se quanto ao intervalo de taxas e quanto ao levantamento antecipado: a tabela do produto foi a fonte usada.",
-        "Taxas confirmadas a 2026-12-16 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-12-01, os 3 meses desceram de 3,30% para 3,00%, os 6 meses de 3,40% para 3,05%, os 12 meses de 3,57% para 3,07% e os 18 meses de 3,70% para 3,20%. Os 9, 24, 36 e 48 meses não mudaram."
+        "Taxas confirmadas a 2026-12-01 na tabela de klarna.com/pt/conta-poupanca/. Face a 2026-11-16, os 3 meses subiram de 2,29% para 3,30%, os 6 meses de 2,42% para 3,40%, os 12 meses de 2,95% para 3,57% e os 18 meses de 3,11% para 3,70%. Os 9, 24, 36 e 48 meses não mudaram. A página contradiz-se quanto ao intervalo de taxas e quanto ao levantamento antecipado: a tabela do produto foi a fonte usada."
       ],
       "a_confirmar": false
     },
@@ -517,16 +541,16 @@
       "produto": "Depósito a Prazo",
       "prazos": {
         "3": {
-          "tanb": 2.01
+          "tanb": 1.76
         },
         "6": {
-          "tanb": 2.31
+          "tanb": 1.86
         },
         "12": {
-          "tanb": 2.51
+          "tanb": 2.11
         },
         "24": {
-          "tanb": 2.51
+          "tanb": 1.91
         }
       },
       "min": 1000,
@@ -547,7 +571,7 @@
         "Mínimo de 1.000€ e máximo de 100.000€ por pessoa. Disponível em todos os planos, incluindo o bunq Free (sem mensalidade). Exige 18 anos.",
         "Mobilização antecipada só pelo montante total: perdes os juros e pagas 1% do montante por cada ano que falta, com os anos incompletos a contar como completos (no máximo 6%).",
         "Abertura pela app. Conta com IBAN neerlandês (NL).",
-        "Taxas confirmadas a 2026-12-16 na página de depósitos a prazo de bunq.com."
+        "Taxas confirmadas a 2026-10-12 em bunq.com/pt-pt/personal/features/term-deposits e help.bunq.com."
       ],
       "a_confirmar": false
     },
@@ -623,7 +647,7 @@
       "produto": "DP Global Living",
       "prazos": {
         "6": {
-          "tanb": 2.75
+          "tanb": 2.5
         }
       },
       "min": 2500,
@@ -638,11 +662,11 @@
       "url": "https://www.atlantico.eu/particulares/poupanca/prazo-fixo",
       "url_fin": "https://www.atlantico.eu/DocsGenerator/Public/DownloadFile?fileName=DPATLM1EUR360.pdf",
       "notas": [
-        "Só para novos montantes, de novos clientes ou de clientes atuais que aumentem o património face a 1 de setembro de 2026. De 2.500€ a 100.000€.",
+        "Para novos montantes ou novos clientes. De 2.500€ a 100.000€.",
         "Mobilização antecipada, parcial ou total, com penalização de 100% dos juros do montante mobilizado.",
         "A conta à ordem associada custa 4,99€ por mês. O depósito em si não tem comissões.",
         "Transferências para fora do banco custam 1,50€.",
-        "TANB de 2,750% a 183 dias, mínimo 2.500€ e máximo 100.000€, confirmados a 2026-12-16 no preçário do banco em vigor a 5 de dezembro de 2026."
+        "TANB de 2,500% a 183 dias, mínimo 2.500€ e máximo 100.000€, confirmados a 2026-10-02 na FIN P0112V10|28SET2026 e no preçário em vigor a 4 de setembro de 2026."
       ],
       "a_confirmar": false
     },
@@ -711,10 +735,10 @@
       "produto": "Depósito a Prazo Não Mobilizável",
       "prazos": {
         "6": {
-          "tanb": 3.0
+          "tanb": 2.7
         },
         "12": {
-          "tanb": 3.15
+          "tanb": 2.75
         },
         "24": {
           "tanb": 3.0
@@ -735,7 +759,7 @@
         "Manutenção de conta de 2,50€ por mês se tiveres menos de 5.000€ aplicados.",
         "Não permite mobilização antecipada.",
         "Transferências para fora do banco custam 1,50€.",
-        "TANB de 3,00% a 6 meses, 3,15% a 12 e 3,00% a 24 confirmadas a 2026-12-16 na tabela Depósitos Não Mobilizáveis, linha Não Renováveis, em bnieuropa.pt. Mínimo 2.500€."
+        "TANB de 2,70% a 6 meses, 2,75% a 12 e 3,00% a 24 confirmadas a 2026-11-02 na tabela Depósitos Não Mobilizáveis, linha Não Renováveis, em bnieuropa.pt. Mínimo 2.500€."
       ],
       "a_confirmar": false
     },
@@ -782,7 +806,7 @@
       "produto": "DP Novos Montantes",
       "prazos": {
         "12": {
-          "tanb": 3.0
+          "tanb": 2.75
         }
       },
       "min": 5000,
@@ -800,8 +824,7 @@
         "Só novos montantes: dinheiro entrado no banco nos 30 dias anteriores. De 5.000€ a 1.000.000€.",
         "Mobilização antecipada, total ou parcial, com penalização total dos juros sobre o montante mobilizado.",
         "Conta à ordem sem custo se tiveres 5.000€ ou mais aplicados. Transferências gratuitas.",
-        "Na 1.ª renovação e seguintes a taxa cai para 0,5000% (TANL 0,3600%). O depósito renova automaticamente por períodos iguais e o banco avisa das novas condições com pelo menos 30 dias. Confirmado a 2026-11-01 na FIN BCTTPOU97002.",
-        "TANB de 3,00% a 12 meses, mínimo de 5.000€ e máximo de 1.000.000€ confirmados a 2026-12-16 na página do produto."
+        "Na 1.ª renovação e seguintes a taxa cai para 0,5000% (TANL 0,3600%). O depósito renova automaticamente por períodos iguais e o banco avisa das novas condições com pelo menos 30 dias. Confirmado a 2026-11-01 na FIN BCTTPOU97002."
       ],
       "a_confirmar": false
     },
@@ -1072,7 +1095,7 @@
       "produto": "Depósito Dinheiro Novo Plus AB",
       "prazos": {
         "6": {
-          "tanb": 2.8
+          "tanb": 2.6
         }
       },
       "min": 50000,
@@ -1085,7 +1108,7 @@
         "Só novos montantes acima de 50.000€, verificados nos 30 dias antes da constituição. Prazo de 180 dias, sem máximo.",
         "Permite mobilização antecipada com penalização de 100% dos juros.",
         "Conta à ordem sem custos e transferências gratuitas.",
-        "TANB de 2,80% a 180 dias e mínimo de 50.000€ confirmados a 2026-12-16 em activobank.pt. Renova à taxa em vigor no Depósito Standard."
+        "TANB de 2,60% a 180 dias e mínimo de 50.000€ reconfirmados a 2026-11-02 no folheto de taxas de juro em vigor a 23-10-2026. Renova à taxa em vigor no Depósito Standard."
       ]
     },
     {
@@ -1126,17 +1149,17 @@
       "produto": "Depósito Caixa + Valor",
       "prazos": {
         "12": {
-          "tanb": 3.0
+          "tanb": 2.5
         }
       },
       "min": 250,
-      "max": 15000,
+      "max": 50000,
       "novos": "clientes",
       "mobilizacao": "total",
-      "url": "https://www.cgd.pt/Particulares/Poupanca-Investimento/Depositos-a-Prazo-e-Poupanca/Pages/deposito-caixa-mais-valor12M.aspx",
-      "url_fin": null,
+      "url": "https://www.cgd.pt/Particulares/Poupanca-Investimento/Depositos-a-Prazo-e-Poupanca/Pages/Depositos-a-Prazo-e-Contas-Poupanca.aspx",
+      "url_fin": "FIN Depósito Caixa + Valor (setembro de 2026)",
       "notas": [
-        "Exclusivo para novos clientes que abram conta a partir de 5 de novembro de 2026 e tragam novos montantes. De 250€ a 15.000€ por cliente. TANB de 3,00% confirmada a 2026-12-16 na página do produto.",
+        "Exclusivo para novos clientes que abram conta em 2026 e tragam novos montantes. De 250€ a 50.000€ por cliente.",
         "Permite mobilização antecipada, total ou parcial, com perda total dos juros do montante mobilizado. Renova automaticamente a 0,25%."
       ]
     },
@@ -1207,7 +1230,7 @@
           "tanb": 1.0
         }
       },
-      "min": 500,
+      "min": 50,
       "max": null,
       "novos": null,
       "mobilizacao": "total",
@@ -1219,10 +1242,10 @@
       "url": "https://www.abanca.pt/pt/poupancas/deposito-prazo-dp-poupanca/",
       "url_fin": "https://www.abanca.pt/files/documents/fin-dp-poupanca-23b6f891.pdf",
       "notas": [
-        "Para qualquer cliente, a partir de 500€. Permite reforços a partir de 50€ e renova automaticamente.",
+        "Para qualquer cliente, a partir de 50€. Permite reforços e renova automaticamente.",
         "Mobilização antecipada, parcial ou total, com perda dos juros.",
         "Subscrição só numa agência. Novos clientes abrem a conta New Life (6€/mês + imposto do selo, isenta no 1.º ano).",
-        "Mínimo de 500€ confirmado a 2026-12-16 na página do produto."
+        "Mínimo de 50€ confirmado na FIN da ABANCA a 2026-10-02."
       ],
       "a_confirmar": false
     },
@@ -1288,13 +1311,13 @@
       "produto": "DP BPI+",
       "prazos": {
         "3": {
-          "tanb": 1.15
+          "tanb": 1.0
         },
         "6": {
-          "tanb": 1.25
+          "tanb": 1.05
         },
         "12": {
-          "tanb": 1.35
+          "tanb": 1.1
         }
       },
       "min": 250,
@@ -1309,9 +1332,8 @@
       "url": "https://www.bancobpi.pt/particulares/poupar-investir/depositos-a-prazo",
       "url_fin": "https://www.bancobpi.pt/particulares/poupar-investir/depositos-a-prazo/fin-dp-bpi-mais",
       "notas": [
-        "Para qualquer cliente. A partir de 100.000€ as taxas sobem para 1,50% (3 meses), 1,60% (6 meses) e 1,70% (1 ano). Máximo de 500.000€ por depósito.",
-        "Mobilização antecipada, total ou parcial, com perda de 100% dos juros do montante levantado.",
-        "Taxas confirmadas a 2026-12-16 na FIN do DP BPI+."
+        "Para qualquer cliente. A partir de 100.000€ as taxas sobem para 1,35% (3 meses), 1,40% (6 meses) e 1,45% (1 ano). Máximo de 500.000€ por depósito.",
+        "Mobilização antecipada, total ou parcial, com perda de 100% dos juros do montante levantado."
       ],
       "a_confirmar": false
     },
@@ -1321,7 +1343,7 @@
       "produto": "Depósito Especial BPI 2 Anos",
       "prazos": {
         "24": {
-          "tanb": 2.0
+          "tanb": 1.9
         }
       },
       "min": 250,
@@ -1339,7 +1361,7 @@
       "notas": [
         "Para qualquer cliente, a partir de 250€, sem máximo. Renova automaticamente à taxa em vigor.",
         "Se levantares no 1.º ano não recebes juros sobre esse montante. No 2.º ano recebes metade da taxa.",
-        "TANB de 2,00% em euros, confirmada a 2026-12-16 no preçário do BPI em vigor a 14 de dezembro de 2026."
+        "TANB de 1,90% em euros, confirmada na FIN do BPI a 2026-10-02. Os 3,10% e 1,60% da mesma FIN são as tranches em USD e em CAD."
       ],
       "a_confirmar": false
     },
@@ -1782,11 +1804,11 @@
       "produto": "Depósito Especial 6M",
       "prazos": {
         "6": {
-          "tanb": 1.65
+          "tanb": 1.55
         }
       },
-      "min": 1000,
-      "max": 1000000,
+      "min": 10000,
+      "max": null,
       "novos": null,
       "mobilizacao": "total",
       "juros": "No vencimento",
@@ -1797,9 +1819,9 @@
       "url": "https://www.bancobest.pt/ptg/depositos",
       "url_fin": null,
       "notas": [
-        "Prazo de 180 dias, de 1.000€ a 1.000.000€.",
+        "Prazo de 180 dias, a partir de 10.000€.",
         "Mobilização antecipada com penalização total dos juros não pagos.",
-        "Confirmado a 2026-12-16 na página do próprio banco."
+        "Confirmado a 2026-10-16 na página do próprio banco."
       ],
       "a_confirmar": false
     },
@@ -1809,11 +1831,11 @@
       "produto": "Depósito Especial 12M",
       "prazos": {
         "12": {
-          "tanb": 1.85
+          "tanb": 1.65
         }
       },
-      "min": 1000,
-      "max": 1000000,
+      "min": 10000,
+      "max": null,
       "novos": null,
       "mobilizacao": "total",
       "juros": "No vencimento",
@@ -1824,9 +1846,9 @@
       "url": "https://www.bancobest.pt/ptg/depositos",
       "url_fin": null,
       "notas": [
-        "Prazo de 365 dias, de 1.000€ a 1.000.000€.",
+        "Prazo de 365 dias, a partir de 10.000€.",
         "Mobilização antecipada com penalização total dos juros não pagos.",
-        "Confirmado a 2026-12-16 na página do próprio banco."
+        "Confirmado a 2026-10-16 na página do próprio banco."
       ],
       "a_confirmar": false
     },
@@ -1991,13 +2013,13 @@
       "produto": "Super DP",
       "prazos": {
         "6": {
-          "tanb": 1.75
+          "tanb": 1.6
         },
         "12": {
-          "tanb": 2.0
+          "tanb": 1.75
         },
         "24": {
-          "tanb": 2.1
+          "tanb": 1.8
         }
       },
       "min": 1000,
@@ -2014,7 +2036,7 @@
       "notas": [
         "De 1.000€ a 100.000€, nos prazos de 6, 12 e 24 meses.",
         "Mobilização antecipada, total ou parcial, com penalização total de juros sobre o montante mobilizado.",
-        "Confirmado a 2026-12-16 na página do próprio banco."
+        "Confirmado a 2026-10-16 na página do próprio banco."
       ],
       "a_confirmar": false
     },
@@ -2024,7 +2046,7 @@
       "produto": "Depósito a Prazo Especial",
       "prazos": {
         "12": {
-          "tanb": 3.0
+          "tanb": 2.75
         }
       },
       "min": 15000,
@@ -2042,7 +2064,7 @@
         "De 15.000€ a 100.000€. Exclusivo a Novos Recursos ABANCA: saldo global superior ao dos 60 dias anteriores.",
         "Só se subscreve numa agência ABANCA. Não há canal digital para este produto.",
         "Mobilização parcial ou total a qualquer momento, com penalização total dos juros do montante mobilizado.",
-        "Confirmado a 2026-12-16 na página do próprio banco."
+        "Confirmado a 2026-10-16 na página do próprio banco."
       ],
       "a_confirmar": false
     },
@@ -2214,7 +2236,7 @@
         }
       },
       "min": 250,
-      "max": null,
+      "max": 15000,
       "novos": null,
       "mobilizacao": "total",
       "juros": "No vencimento",
@@ -2225,9 +2247,9 @@
       "url": "https://www.cgd.pt/Particulares/Poupanca-Investimento/Depositos-a-Prazo-e-Poupanca/Pages/Depositos-a-Prazo-e-Contas-Poupanca.aspx",
       "url_fin": null,
       "notas": [
-        "A partir de 250€, sem máximo. Subscrição exclusiva na app Caixadirecta.",
+        "De 250€ a 15.000€. Subscrição exclusiva na app Caixadirecta.",
         "Mobilização antecipada com perda total dos juros sobre o capital mobilizado.",
-        "Confirmado a 2026-12-16 na página do próprio banco."
+        "Confirmado a 2026-10-16 na página do próprio banco."
       ],
       "a_confirmar": false
     },
@@ -2622,7 +2644,7 @@
         }
       },
       "min": 5000,
-      "max": 125000,
+      "max": null,
       "novos": "montantes",
       "mobilizacao": "total",
       "mobil_nota": "Permite, com penalização de 100% dos juros",
@@ -2631,12 +2653,12 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.activobank.pt/depositos-prazo-dinheiro-novo",
+      "url": "https://www.activobank.pt/pt/particular/poupanca/depositos-a-prazo",
       "url_fin": null,
       "notas": [
-        "Só dinheiro novo. Prazo de 90 dias, de 5.000€ a 125.000€. Não são permitidos reforços.",
+        "Só dinheiro novo. Prazo de 90 dias, mínimo de 5.000€, sem máximo publicado. Não são permitidos reforços.",
         "Mobilização antecipada com penalização de 100% dos juros sobre o montante mobilizado. Renova à taxa em vigor no Depósito Standard, que é muito mais baixa.",
-        "TANB de 3,00% a 90 dias, mínimo de 5.000€ e máximo de 125.000€ confirmados a 2026-12-16 na página do produto em activobank.pt."
+        "TANB de 3,00% a 90 dias confirmada a 2026-11-02 no folheto de taxas de juro do ActivoBank em vigor a 23-10-2026, secção 17.2."
       ],
       "a_confirmar": false
     },

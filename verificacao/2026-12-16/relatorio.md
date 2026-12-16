@@ -117,3 +117,11 @@ Bankinter e Bison (páginas recusaram), BAI Premium e BAI EUR (cópias de outubr
 ## Problema no índice, por decidir
 
 O `aplicar-alteracoes.yml` grava a cópia do histórico com a data de `meta.data_verificacao`. Como essa data não mudou, as três aplicações de hoje reescreveram `data/historico/2026-12-01.json`. A página /indice-depositos-a-prazo mostra por isso taxas de 16/12 com a data de 1/12, e 38 subidas sem nenhuma descida. Repondo a cópia de 1/12 (commit 28dda1e) e criando uma de 16/12 passam a ser 25 subidas e 3 descidas, as da Klarna. Não foi feito, porque o índice passaria a dizer "Última verificação 16 de dezembro".
+
+## Correção do índice de depósitos
+
+As três passagens de hoje gravaram as taxas novas na cópia `data/historico/2026-12-01.json`, porque os workflows usam a data de `meta.data_verificacao` e essa continua em 1 de dezembro. O índice mostrava por isso taxas de 16 de dezembro com a data de dia 1.
+
+Com a aprovação do Franklin, a cópia de 1 de dezembro voltou ao conteúdo original (commit 28dda1e), foi criada `data/historico/2026-12-16.json` e o `data/indice.json` foi gerado de novo. A data do comparador continua em 1 de dezembro. A cópia de dia 16 junta taxas confirmadas hoje com taxas que não foi possível confirmar.
+
+Por resolver: um novo ficheiro de alterações aplicado enquanto `meta.data_verificacao` estiver em 1 de dezembro volta a escrever por cima dessa cópia. O mesmo acontece ao mudar `data/referencias.json`.
