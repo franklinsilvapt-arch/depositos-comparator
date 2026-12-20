@@ -1,5 +1,5 @@
 {
- "execucao": "2026-12-19T15:35:24+00:00",
+ "execucao": "2026-12-20T15:48:22+00:00",
  "contactos": 47,
  "por_tipo": {
   "dm": 37,
@@ -9,13 +9,11 @@
   "co": 1
  },
  "a_avisar": {
-  "dm": 2,
+  "dm": 0,
   "dp": 0,
   "el": 0,
   "eu": 0,
   "co": 0
  },
- "campanhas": {
-  "dm": "e90e1e648c"
- }
+ "campanhas": {}
 }
