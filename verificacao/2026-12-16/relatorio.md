@@ -237,3 +237,8 @@ A tabela é uma imagem e o fórum bloqueia pedidos automáticos. Abrir https://f
 ## Próximo passo
 
 Rever este relatório, confirmar cada diferença na FIN e só depois editar data/depositos.json (campo meta.data_verificacao incluído). O script não altera dados.
+---
+
+# Bison Bank, 21 de dezembro
+
+`alteracoes-bison.json`. Rendimento Premium (3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€) e Growth (3,00% a 12 meses, de 25.000€ a 500.000€, novos recursos) confirmados com capturas do Franklin. Sem mudanças de taxa. O link do Growth passa para a página do produto. As 93 entradas da ronda de 16 de dezembro ficam todas confirmadas.

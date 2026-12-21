@@ -1,0 +1,10 @@
+{
+ "_nota": "Bison Bank confirmado a 2026-12-21 com capturas do Franklin das páginas do banco. Taxas, mínimos e máximos sem mudanças. Muda só o link do Growth, que passou para a página do produto. Sem data_verificacao.",
+ "campos": [
+  {"id": "bison-growth", "campo": "url", "de": "https://www.bisonbank.com/pt/depositos-a-prazo/", "para": "https://bisonbank.com/pt-pt/servicos-de-private-banking/depositos-a-prazo-growth-bison-bank/"}
+ ],
+ "notas_add": [
+  {"id": "bison-premium", "texto": "TANB de 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€, confirmada a 2026-12-21 no site do banco."},
+  {"id": "bison-growth", "texto": "TANB de 3,00% a 12 meses, de 25.000€ a 500.000€, só novos recursos, mobilização antecipada com penalização de 100% dos juros, confirmada a 2026-12-21 na página do produto."}
+ ]
+}
