@@ -89,16 +89,7 @@ jobs:
       - name: Atualizar o índice
         if: ${{ !inputs.dry_run }}
         run: |
-          DATA=$(TZ=Europe/Lisbon date +%F)
-          mkdir -p data/historico
-          # A cópia leva a data do dia. Só se grava se os dados mudaram desde a última,
-          # para uma mudança em referencias.json ou no script não criar uma verificação nova.
-          ULTIMA=$(ls data/historico/????-??-??.json 2>/dev/null | tail -n 1)
-          if [ -n "$ULTIMA" ] && cmp -s data/depositos.json "$ULTIMA"; then
-            echo "Dados iguais a $ULTIMA: não há cópia nova."
-          else
-            cp data/depositos.json "data/historico/$DATA.json"
-          fi
+          python3 scripts/guardar_historico.py
           python3 scripts/gerar_indice.py
 
       - name: Gravar

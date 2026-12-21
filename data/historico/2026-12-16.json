@@ -544,7 +544,7 @@
       "notas": [
         "Banco neerlandês: garantia do sistema de garantia de depósitos dos Países Baixos até 100.000€.",
         "Sem retenção na fonte: recebes os juros brutos e declaras no anexo J do IRS.",
-        "Mínimo de 1.000€ e máximo de 100.000€ por pessoa. Disponível em todos os planos, incluindo o bunq Free (sem mensalidade). Exige 18 anos.",
+        "Mínimo de 1.000€ e máximo de 100.000€ por pessoa. Disponível em todos os planos, incluindo o bunq Savings (sem mensalidade). Exige 18 anos.",
         "Mobilização antecipada só pelo montante total: perdes os juros e pagas 1% do montante por cada ano que falta, com os anos incompletos a contar como completos (no máximo 6%).",
         "Abertura pela app. Conta com IBAN neerlandês (NL).",
         "Taxas confirmadas a 2026-12-16 na página de depósitos a prazo de bunq.com."
@@ -839,7 +839,8 @@
         "Mobilização antecipada, parcial ou total, com penalização de 100% dos juros sobre o montante mobilizado.",
         "Adesão 100% digital. Renova à taxa do Depósito a Prazo Standard do preçário.",
         "A conta só permite constituir depósitos a prazo e transferências de manutenção, sem custos.",
-        "Conta de um só titular, exclusivo a cidadãos portugueses com Cartão de Cidadão válido e residentes no EEE. Renovação automática à taxa Standard. Confirmado a 2026-11-01 no site do banco."
+        "Conta de um só titular, exclusivo a cidadãos portugueses com Cartão de Cidadão válido e residentes no EEE. Renovação automática à taxa Standard. Confirmado a 2026-11-01 no site do banco.",
+        "TANB de 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€, confirmada a 2026-12-21 no site do banco."
       ],
       "a_confirmar": false
     },
@@ -2308,13 +2309,14 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.bisonbank.com/pt/depositos-a-prazo/",
+      "url": "https://bisonbank.com/pt-pt/servicos-de-private-banking/depositos-a-prazo-growth-bison-bank/",
       "url_fin": null,
       "notas": [
         "Só novos recursos. De 25.000€ a 500.000€. O banco só publica o prazo de 12 meses.",
         "Mobilização antecipada com penalização de 100% dos juros.",
         "Coberto pelo Fundo de Garantia de Depósitos até 100.000€ por titular.",
-        "TANB de 3,00% a 12 meses confirmada a 2026-11-01 em bisonbank.com."
+        "TANB de 3,00% a 12 meses confirmada a 2026-11-01 em bisonbank.com.",
+        "TANB de 3,00% a 12 meses, de 25.000€ a 500.000€, só novos recursos, mobilização antecipada com penalização de 100% dos juros, confirmada a 2026-12-21 na página do produto."
       ],
       "a_confirmar": false
     },

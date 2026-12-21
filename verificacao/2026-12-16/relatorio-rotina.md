@@ -161,3 +161,5 @@ Os dois workflows passaram a gravar a cópia do histórico com a data do dia. Es
 # Bison Bank, 21 de dezembro
 
 `alteracoes-bison.json`. Rendimento Premium (3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€) e Growth (3,00% a 12 meses, de 25.000€ a 500.000€, novos recursos) confirmados com capturas do Franklin. Sem mudanças de taxa. O link do Growth passa para a página do produto. As 93 entradas da ronda de 16 de dezembro ficam todas confirmadas.
+
+Efeito não previsto: a mudança de nota e de link criou uma verificação de 21 de dezembro no índice, sem mudanças de taxa. Com aprovação do Franklin, a cópia de 21 saiu, as notas e o link passaram para a de 16 e o índice voltou a 16 de dezembro. Os workflows passam a usar `scripts/guardar_historico.py`: cópia nova só quando mudam taxas, montantes, condições de acesso ou entradas.

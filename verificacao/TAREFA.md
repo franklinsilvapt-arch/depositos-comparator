@@ -53,10 +53,9 @@ sem aprovação explícita.
      melhores depósitos a prazo,
    - registar a verificação no registo de dados vivos do Notion,
    - o índice NÃO se guarda à mão: os workflows `aplicar-alteracoes.yml` e `gerar-indice.yml`
-     copiam `data/depositos.json` para `data/historico/AAAA-MM-DD.json` com a data do dia em
-     que correm (hora de Lisboa), só quando os dados mudaram, e geram `data/indice.json`.
-     Nunca usar `meta.data_verificacao` para o nome da cópia: se essa data não mudar,
-     a cópia anterior perde-se,
+     correm `scripts/guardar_historico.py` e `scripts/gerar_indice.py`. Só há cópia nova em
+     `data/historico/AAAA-MM-DD.json`, com a data do dia em Lisboa, quando mudam taxas, montantes,
+     condições de acesso ou entradas. Notas, links e textos atualizam a cópia mais recente,
    - atualizar na página /indice-depositos-a-prazo do Webflow a primeira pergunta do
      glossário (melhor taxa e mediana a 12 meses do mês), que é texto fixo para o Google e as IAs,
    - no dia 1 de cada mês, confirmar no BPstat se o Banco de Portugal publicou uma nova média
