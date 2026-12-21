@@ -1,0 +1,39 @@
+{
+ "_nota": "Entrada nova aprovada pelo Franklin a 2026-12-21. Taxas lidas na página do produto. Sem data_verificacao.",
+ "novos": [
+  {
+   "id": "ctt-dp-xl",
+   "banco": "Banco CTT",
+   "produto": "DP XL",
+   "prazos": {
+    "6": {
+     "tanb": 1.85
+    },
+    "12": {
+     "tanb": 2.1
+    },
+    "24": {
+     "tanb": 2.2
+    }
+   },
+   "min": 100000,
+   "max": 1000000,
+   "novos": null,
+   "mobilizacao": "total",
+   "juros": "No vencimento",
+   "irs_retido": true,
+   "pais": "PT",
+   "canal": "Balcão e digital",
+   "custo_conta": null,
+   "url": "https://www.bancoctt.pt/as-suas-poupancas/dp-xl",
+   "url_fin": null,
+   "notas": [
+    "De 100.000€ a 1.000.000€, nos prazos de 6, 12 e 24 meses. O prazo de 6 meses é só para residentes em Portugal.",
+    "Mobilização antecipada, total ou parcial, com penalização total de juros sobre o montante mobilizado, nos canais digitais e na loja.",
+    "Renova automaticamente pelo mesmo prazo, à taxa do preçário na data da renovação. Não permite reforços.",
+    "TANB de 1,85%, 2,10% e 2,20% confirmadas a 2026-12-21 na página do produto (capturas do Franklin). A FIN do prazo de 12 meses indica 1,85%, igual à de 6 meses, e o preçário 2,000%: vale a página do banco."
+   ],
+   "a_confirmar": false
+  }
+ ]
+}

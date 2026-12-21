@@ -169,3 +169,11 @@ Efeito não previsto: a mudança de nota e de link criou uma verificação de 21
 # Média do Banco de Portugal, 21 de dezembro
 
 `data/referencias.json` passa para outubro de 2026: novos depósitos a prazo de particulares a 2,00% em Portugal e 2,53% na zona euro, lidos numa captura do Franklin da nota do BPstat (noticias/3229). Data de publicação 2 de dezembro de 2026, tirada do calendário do BPstat (linha "Taxas de juro - mensal", out. 2026).
+
+---
+
+# DP XL do Banco CTT, 21 de dezembro
+
+`alteracoes-ctt-xl.json`, entrada nova aprovada pelo Franklin: 6 meses a 1,85% (só residentes), 12 meses a 2,10% e 24 meses a 2,20%, de 100.000€ a 1.000.000€. Taxas da página do produto, em capturas do Franklin. A FIN de 12 meses diz 1,85% e o preçário 2,000%.
+
+DP ATLANTICO, por decidir: a captura do Franklin do preçário de 05/12/2026 (secção 17.2) mostra em euros 1,750% (92 dias), 1,850% (183), 2,000% (360) e 2,250% (540). Os 3,000% são da tabela em dólares. A leitura de 1/12 (complemento) e o relatório de dia 16 trocaram as moedas.
