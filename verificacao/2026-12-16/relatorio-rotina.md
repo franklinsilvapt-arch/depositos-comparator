@@ -177,3 +177,5 @@ Efeito não previsto: a mudança de nota e de link criou uma verificação de 21
 `alteracoes-ctt-xl.json`, entrada nova aprovada pelo Franklin: 6 meses a 1,85% (só residentes), 12 meses a 2,10% e 24 meses a 2,20%, de 100.000€ a 1.000.000€. Taxas da página do produto, em capturas do Franklin. A FIN de 12 meses diz 1,85% e o preçário 2,000%.
 
 DP ATLANTICO, por decidir: a captura do Franklin do preçário de 05/12/2026 (secção 17.2) mostra em euros 1,750% (92 dias), 1,850% (183), 2,000% (360) e 2,250% (540). Os 3,000% são da tabela em dólares. A leitura de 1/12 (complemento) e o relatório de dia 16 trocaram as moedas.
+
+DP ATLANTICO: não entra, por decisão do Franklin a 2026-12-21. Faltam o canal de subscrição e a confirmação de que exige a conta à ordem (4,80€/mês + selo no folheto de comissões). Não marcar "a confirmar". Rever só com esses dois dados lidos numa fonte do banco.
