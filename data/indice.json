@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-21",
  "verificacoes": [
   "2026-09-17",
   "2026-09-26",
@@ -8,7 +8,8 @@
   "2026-11-01",
   "2026-11-16",
   "2026-12-01",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-21"
  ],
  "montante": 10000,
  "retencao_irs": 0.28,
@@ -17,7 +18,7 @@
   "bancos": 25
  },
  "comparador": {
-  "depositos": 93,
+  "depositos": 94,
   "bancos": 26
  },
  "prazos": {
@@ -144,222 +145,22 @@
    "data": "2026-12-16",
    "taxa": 2.701,
    "depositos": 35
+  },
+  {
+   "data": "2026-12-21",
+   "taxa": 2.701,
+   "depositos": 35
   }
  ],
  "alteracoes": {
-  "desde": "2026-12-01",
-  "ate": "2026-12-16",
-  "subidas": [
-   {
-    "banco": "ABANCA",
-    "produto": "Depósito a Prazo JÁ Livre",
-    "prazo": 6,
-    "antes": 1.55,
-    "depois": 2.75
-   },
-   {
-    "banco": "BAI Europa",
-    "produto": "Depósito a Prazo Premium EUR",
-    "prazo": 12,
-    "antes": 2.15,
-    "depois": 3.0
-   },
-   {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
-    "prazo": 24,
-    "antes": 1.91,
-    "depois": 2.51
-   },
-   {
-    "banco": "BAI Europa",
-    "produto": "Depósito a Prazo Não Mobilizável",
-    "prazo": 12,
-    "antes": 3.25,
-    "depois": 3.75
-   },
-   {
-    "banco": "Caixa Geral de Depósitos",
-    "produto": "Depósito Caixa + Valor",
-    "prazo": 12,
-    "antes": 2.5,
-    "depois": 3.0
-   },
-   {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
-    "prazo": 6,
-    "antes": 1.86,
-    "depois": 2.31
-   },
-   {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
-    "prazo": 12,
-    "antes": 2.11,
-    "depois": 2.51
-   },
-   {
-    "banco": "BNI Europa",
-    "produto": "Depósito a Prazo Não Mobilizável",
-    "prazo": 12,
-    "antes": 2.75,
-    "depois": 3.15
-   },
-   {
-    "banco": "BAI Europa",
-    "produto": "Depósito Novos Clientes",
-    "prazo": 6,
-    "antes": 3.15,
-    "depois": 3.5
-   },
-   {
-    "banco": "BAI Europa",
-    "produto": "Depósito a Prazo Não Mobilizável",
-    "prazo": 6,
-    "antes": 3.15,
-    "depois": 3.5
-   },
-   {
-    "banco": "Banco CTT",
-    "produto": "Super DP",
-    "prazo": 24,
-    "antes": 1.8,
-    "depois": 2.1
-   },
-   {
-    "banco": "BNI Europa",
-    "produto": "Depósito a Prazo Não Mobilizável",
-    "prazo": 6,
-    "antes": 2.7,
-    "depois": 3.0
-   },
-   {
-    "banco": "Atlântico Europa",
-    "produto": "DP Global Living",
-    "prazo": 6,
-    "antes": 2.5,
-    "depois": 2.75
-   },
-   {
-    "banco": "Banco CTT",
-    "produto": "DP Novos Montantes",
-    "prazo": 12,
-    "antes": 2.75,
-    "depois": 3.0
-   },
-   {
-    "banco": "BPI",
-    "produto": "DP BPI+",
-    "prazo": 12,
-    "antes": 1.1,
-    "depois": 1.35
-   },
-   {
-    "banco": "Banco CTT",
-    "produto": "Super DP",
-    "prazo": 12,
-    "antes": 1.75,
-    "depois": 2.0
-   },
-   {
-    "banco": "ABANCA",
-    "produto": "Depósito a Prazo Especial",
-    "prazo": 12,
-    "antes": 2.75,
-    "depois": 3.0
-   },
-   {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
-    "prazo": 3,
-    "antes": 1.76,
-    "depois": 2.01
-   },
-   {
-    "banco": "Banco Best",
-    "produto": "Depósito Especial 12M",
-    "prazo": 12,
-    "antes": 1.65,
-    "depois": 1.85
-   },
-   {
-    "banco": "BPI",
-    "produto": "DP BPI+",
-    "prazo": 6,
-    "antes": 1.05,
-    "depois": 1.25
-   },
-   {
-    "banco": "ActivoBank",
-    "produto": "Depósito Dinheiro Novo Plus AB",
-    "prazo": 6,
-    "antes": 2.6,
-    "depois": 2.8
-   },
-   {
-    "banco": "Banco Best",
-    "produto": "Depósito Novos Recursos",
-    "prazo": 12,
-    "antes": 2.85,
-    "depois": 3.0
-   },
-   {
-    "banco": "BPI",
-    "produto": "DP BPI+",
-    "prazo": 3,
-    "antes": 1.0,
-    "depois": 1.15
-   },
-   {
-    "banco": "Banco CTT",
-    "produto": "Super DP",
-    "prazo": 6,
-    "antes": 1.6,
-    "depois": 1.75
-   },
-   {
-    "banco": "BPI",
-    "produto": "Depósito Especial BPI 2 Anos",
-    "prazo": 24,
-    "antes": 1.9,
-    "depois": 2.0
-   },
-   {
-    "banco": "Banco Best",
-    "produto": "Depósito Especial 6M",
-    "prazo": 6,
-    "antes": 1.55,
-    "depois": 1.65
-   }
+  "desde": "2026-12-16",
+  "ate": "2026-12-21",
+  "subidas": [],
+  "descidas": [],
+  "entraram": [
+   "Banco CTT, DP XL"
   ],
-  "descidas": [
-   {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 12,
-    "antes": 3.57,
-    "depois": 3.07
-   },
-   {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 6,
-    "antes": 3.4,
-    "depois": 3.05
-   },
-   {
-    "banco": "Klarna",
-    "produto": "Conta poupança a prazo fixo",
-    "prazo": 3,
-    "antes": 3.3,
-    "depois": 3.0
-   }
-  ],
-  "entraram": [],
-  "sairam": [
-   "Banco Português de Gestão, BPG Save"
-  ]
+  "sairam": []
  },
  "edicoes": [
   {
