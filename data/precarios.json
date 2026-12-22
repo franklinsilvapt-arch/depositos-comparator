@@ -67,7 +67,7 @@
         {"id": "carregosa-quick-win", "titulo": "Depósito a Prazo Carregosa NextGen Quick Win 3 meses"},
         {"id": "carregosa-quick-win", "titulo": "Depósito a Prazo Carregosa NextGen Quick Win 6 meses"}
       ],
-      "ignorar_titulos": ["Depósito a Prazo Banco Carregosa USD", "Depósito a Prazo Liquidez", "Depósito a Prazo Rendimento Mensal 36M", "Depósito a Prazo Rendimento Mensal 60M"]
+      "ignorar_titulos": ["Depósito a Prazo Banco Carregosa USD", "Depósito a Prazo Liquidez", "Depósito a Prazo Rendimento Mensal 36M", "Depósito a Prazo Rendimento Mensal 60M", "Depósito a Prazo Banco Carregosa Win-Win", "Depósito a Prazo Carregosa NextGen Christmas Greetings"]
     },
     {
       "banco": "Banco Montepio",
