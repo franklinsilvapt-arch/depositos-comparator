@@ -5,6 +5,7 @@ name: Enviar alertas por email
 # depois da atualização da Euribor (9:00 UTC) e das ofertas de eletricidade (6:17 UTC).
 on:
   push:
+    branches: [main]
     paths:
       - "data/depositos.json"
   schedule:
