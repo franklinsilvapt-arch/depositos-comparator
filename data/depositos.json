@@ -1029,23 +1029,23 @@
       "pais": "PT",
       "canal": "Balcão e digital",
       "custo_conta": null,
-      "url_fin": "FIN Depósitos a Prazo Mod0063V01_BC_PT_09-26",
+      "url_fin": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-3-meses.pdf",
       "max": 1000000,
       "id": "carregosa-dp",
       "banco": "Banco Carregosa",
       "produto": "Depósito a Prazo",
       "prazos": {
         "3": {
-          "tanb": 1.75
+          "tanb": 2.0
         },
         "6": {
-          "tanb": 1.85
+          "tanb": 2.2
         },
         "12": {
-          "tanb": 1.9
+          "tanb": 2.25
         },
         "24": {
-          "tanb": 2.1
+          "tanb": 2.3
         }
       },
       "min": 25000,
@@ -1057,7 +1057,7 @@
         "Para qualquer cliente. De 25.000€ a 1.000.000€ online.",
         "Mobilização antecipada com penalização de 100% dos juros até 25% do prazo, 75% até 75% do prazo e 50% depois.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 1,75% a 3 meses, 1,85% a 6 meses, 1,90% a 12 meses e 2,10% a 24 meses reconfirmadas a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2, com mínimo de 25.000€ e máximo de 1.000.000€ no canal online."
+        "TANB de 2,00% a 3 meses, 2,20% a 6 meses, 2,25% a 12 meses e 2,30% a 24 meses confirmadas a 2026-12-22 na FIN Mod0063V01_BC_PT_12-26."
       ],
       "a_confirmar": false
     },
@@ -1687,10 +1687,10 @@
       "produto": "Rendimento Mensal",
       "prazos": {
         "12": {
-          "tanb": 2.0
+          "tanb": 2.35
         },
         "24": {
-          "tanb": 2.2
+          "tanb": 2.4
         }
       },
       "min": 25000,
@@ -1703,13 +1703,13 @@
       "canal": "Balcão e digital",
       "custo_conta": null,
       "url": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/",
-      "url_fin": "FIN Mod0581V01_BC_PT_09-26",
+      "url_fin": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-rendimento-mensal-12m.pdf",
       "notas": [
-        "Para qualquer cliente. De 25.000€ a 1.000.000€ online. Juros pagos todos os meses. Existe também a 36 meses (2,20%).",
+        "Para qualquer cliente. De 25.000€ a 1.000.000€ online. Juros pagos todos os meses. Existem versões a 12 e a 24 meses.",
         "Não permite mobilização antecipada nem reforços. Não renova.",
         "Transferências para fora do banco custam 1,00€.",
         "Confirmado a 2026-10-09 na FIN Mod0581V01_BC_PT_09-26 enviada pelo banco.",
-        "TANB de 2,00% a 12 meses e 2,20% a 24 meses reconfirmadas a 2026-11-01 no preçário em vigor a 15-10-2026. São dois produtos distintos, Rendimento Mensal 12M e 24M, e existe ainda o 36M a 2,20%. O 60M está a 0,00%. Não confundir com o DP Liquidez, que tem mínimo de 100.000€ e está a 0,00% nos dois prazos."
+        "TANB de 2,35% a 12 meses e 2,40% a 24 meses confirmadas a 2026-12-22 na FIN Mod0581V01_BC_PT_12-26."
       ],
       "a_confirmar": false
     },
@@ -1738,42 +1738,6 @@
         "Mobilização antecipada, total ou parcial, com penalização total dos juros. Não renova.",
         "Transferências para fora do banco custam 1,00€.",
         "Confirmado a 2026-10-08 na FIN Mod0743_BC_PT_10-26."
-      ],
-      "a_confirmar": false,
-      "idade_max": 30
-    },
-    {
-      "id": "carregosa-christmas-greetings",
-      "banco": "Banco Carregosa",
-      "produto": "NextGen Christmas Greetings",
-      "prazos": {
-        "3": {
-          "tanb": 2.5
-        },
-        "6": {
-          "tanb": 2.75
-        },
-        "12": {
-          "tanb": 3.0
-        }
-      },
-      "min": 1000,
-      "max": 150000,
-      "novos": "montantes",
-      "mobilizacao": "nao",
-      "juros": "No início (dia útil seguinte à constituição)",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Digital",
-      "custo_conta": null,
-      "url": "https://www.bancocarregosa.com/nextgen/pt/depositos-a-prazo/",
-      "url_fin": "FIN Mod0777V01_BC_PT_10-26",
-      "notas": [
-        "Exclusivo para clientes do canal NextGen com todos os titulares até aos 30 anos. Só novos montantes: dinheiro transferido de outro banco nos 30 dias anteriores e ainda não usado. De 1.000€ a 150.000€.",
-        "Os juros entram na conta à ordem até ao dia útil seguinte à constituição, não no vencimento.",
-        "Não permite mobilização antecipada nem reforços. Não renova. Só pelo homebanking.",
-        "Transferências para fora do banco custam 1,00€.",
-        "Confirmado a 2026-10-09 na FIN Mod0777V01_BC_PT_10-26 enviada pelo banco."
       ],
       "a_confirmar": false,
       "idade_max": 30
@@ -2326,12 +2290,12 @@
       "produto": "DP Win-Win",
       "prazos": {
         "6": {
-          "tanb": 2.5
+          "tanb": 2.8
         }
       },
       "min": 5000,
       "max": 100000,
-      "novos": null,
+      "novos": "montantes",
       "mobilizacao": "parcial",
       "mobil_nota": "Permite, com penalização de 80% dos juros",
       "juros": "No vencimento",
@@ -2339,13 +2303,13 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/",
-      "url_fin": null,
+      "url": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/dp-win-win/",
+      "url_fin": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/deposito-a-prazo-banco-carregosa-win-win.pdf",
       "notas": [
-        "Para qualquer cliente. De 5.000€ a 100.000€. Não renova.",
+        "Só por recomendação: para clientes que recomendem um novo cliente e para o novo cliente recomendado, com dinheiro transferido de outro banco nos 30 dias anteriores. Não acumula com o Depósito Bem-Vindo. De 5.000€ a 100.000€, uma vez por conta. Não renova.",
         "Mobilização antecipada com penalização de 80% dos juros.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 2,50% a 6 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2."
+        "TANB de 2,80% a 6 meses confirmada a 2026-12-22 na FIN Mod0663V01_BC_PT_12-26."
       ],
       "a_confirmar": false
     },
@@ -2355,7 +2319,7 @@
       "produto": "DP Soma e Segue",
       "prazos": {
         "3": {
-          "tanb": 2.25
+          "tanb": 2.5
         }
       },
       "min": 5000,
@@ -2368,13 +2332,13 @@
       "pais": "PT",
       "canal": "Digital",
       "custo_conta": null,
-      "url": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/",
-      "url_fin": null,
+      "url": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/dp-soma-e-segue/",
+      "url_fin": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-soma-e-segue.pdf",
       "notas": [
-        "Mínimo de 5.000€. O máximo é o dobro do que tiveres colocado no Depósito Bem-vindo, por isso varia de cliente para cliente.",
+        "Só para quem já fez o Depósito Bem-Vindo, no mês seguinte ao vencimento e uma única vez. Mínimo de 5.000€. O máximo é o dobro do que tiveres colocado no Bem-Vindo, por isso varia de cliente para cliente.",
         "Mobilização antecipada com penalização de 80% dos juros. Constituição pelo site do banco.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 2,25% a 3 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2."
+        "TANB de 2,50% a 3 meses confirmada a 2026-12-22 na FIN Mod0309V01_BC_PT_12-26."
       ],
       "a_confirmar": false
     },
@@ -2498,7 +2462,7 @@
       "produto": "NextGen Next Move",
       "prazos": {
         "3": {
-          "tanb": 2.25
+          "tanb": 2.5
         }
       },
       "min": 1000,
@@ -2507,8 +2471,8 @@
         "Exclusivo para clientes do canal NextGen com todos os titulares até aos 30 anos. Mínimo de 1.000€. O máximo é o dobro do que tiveres colocado no Welcome Boost.",
         "Mobilização antecipada com penalização de 80% dos juros. Não renova.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 2,25% a 3 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2.",
-        "TANB de 2,25% a 3 meses confirmada a 2026-12-01 na FIN Mod0741V01_BC_PT_06-26. A FIN acrescenta que o máximo é o dobro do montante aplicado no Welcome Boost e que o depósito tem de ser constituído no mês seguinte ao vencimento desse, por homebanking, com o capital e juros do Welcome Boost mais novos montantes."
+        "TANB de 2,50% a 3 meses confirmada a 2026-12-22 na FIN Mod0741V01_BC_PT_12-26.",
+        "Só para quem já fez o Welcome Boost: constitui-se no mês seguinte ao vencimento desse depósito, por homebanking, com o capital e juros recebidos e novos montantes."
       ]
     },
     {
@@ -2523,26 +2487,26 @@
       "idade_max": 30,
       "novos": null,
       "mobilizacao": "parcial",
-      "mobil_nota": "Permite, com penalização de 80% dos juros",
+      "mobil_nota": "Permite. Penalização de 100% dos juros até 1/4 do prazo, 75% até 3/4 e 50% depois",
       "juros": "No vencimento",
       "id": "carregosa-quick-win",
       "produto": "NextGen Quick Win",
       "prazos": {
         "3": {
-          "tanb": 1.75
+          "tanb": 2.5
         },
         "6": {
-          "tanb": 1.85
+          "tanb": 2.8
         }
       },
       "min": 1000,
       "max": 1000000,
       "notas": [
-        "Exclusivo para clientes do canal NextGen com todos os titulares até aos 30 anos. A partir de 1.000€, que é um mínimo muito mais baixo do que os 25.000€ do Depósito a Prazo normal com as mesmas taxas.",
-        "Mobilização antecipada com penalização de 80% dos juros. Não renova.",
+        "Exclusivo para clientes do canal NextGen com todos os titulares até aos 30 anos. A partir de 1.000€, que é um mínimo muito mais baixo do que os 25.000€ do Depósito a Prazo normal.",
+        "Mobilização antecipada com penalização de 100% dos juros até 25% do prazo, 75% até 75% do prazo e 50% depois. Não renova.",
         "Transferências para fora do banco custam 1,00€.",
-        "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2. O banco publica os dois prazos como produtos separados.",
-        "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-12-01 na FIN Mod0745V01_BC_PT_09-26. A FIN dá o prazo como mínimo de 1 dia e máximo de 180 dias, e a penalização por mobilização antecipada em escada: até 25% do prazo decorrido perde 100% dos juros, de 25% a 75% perde 75% e acima de 75% perde 50%."
+        "TANB de 2,50% a 3 meses e 2,80% a 6 meses confirmadas a 2026-12-22 na FIN Mod0745V01_BC_PT_12-26.",
+        "O banco publica os dois prazos como produtos separados."
       ]
     },
     {
