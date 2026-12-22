@@ -55,7 +55,6 @@
         {"id": "carregosa-dp", "titulo": "Depósito a Prazo 24 meses"},
         {"id": "carregosa-bemvindo", "titulo": "Depósito a Prazo Banco Carregosa Bem-vindo"},
         {"id": "carregosa-soma-e-segue", "titulo": "Depósito a Prazo Banco Carregosa Soma e Segue"},
-        {"id": "carregosa-winwin", "titulo": "Depósito a Prazo Banco Carregosa Win-Win"},
         {"id": "carregosa-poupanca-crescente", "titulo": "Depósito a Prazo Banco Carregosa Poupança Crescente"},
         {"id": "carregosa-natal", "titulo": "Depósito a Prazo Natal 3 meses"},
         {"id": "carregosa-natal", "titulo": "Depósito a Prazo Natal 6 meses"},
@@ -66,10 +65,7 @@
         {"id": "carregosa-next-move", "titulo": "Depósito a Prazo Carregosa NextGen Next Move"},
         {"id": "carregosa-grow-on", "titulo": "Depósito a Prazo Carregosa NextGen Grow On"},
         {"id": "carregosa-quick-win", "titulo": "Depósito a Prazo Carregosa NextGen Quick Win 3 meses"},
-        {"id": "carregosa-quick-win", "titulo": "Depósito a Prazo Carregosa NextGen Quick Win 6 meses"},
-        {"id": "carregosa-christmas-greetings", "titulo": "Depósito a Prazo Carregosa NextGen Christmas Greetings 3 meses"},
-        {"id": "carregosa-christmas-greetings", "titulo": "Depósito a Prazo Carregosa NextGen Christmas Greetings 6 meses"},
-        {"id": "carregosa-christmas-greetings", "titulo": "Depósito a Prazo Carregosa NextGen Christmas Greetings 12 meses"}
+        {"id": "carregosa-quick-win", "titulo": "Depósito a Prazo Carregosa NextGen Quick Win 6 meses"}
       ],
       "ignorar_titulos": ["Depósito a Prazo Banco Carregosa USD", "Depósito a Prazo Liquidez", "Depósito a Prazo Rendimento Mensal 36M", "Depósito a Prazo Rendimento Mensal 60M"]
     },
