@@ -2285,35 +2285,6 @@
       "a_confirmar": false
     },
     {
-      "id": "carregosa-winwin",
-      "banco": "Banco Carregosa",
-      "produto": "DP Win-Win",
-      "prazos": {
-        "6": {
-          "tanb": 2.8
-        }
-      },
-      "min": 5000,
-      "max": 100000,
-      "novos": "montantes",
-      "mobilizacao": "parcial",
-      "mobil_nota": "Permite, com penalização de 80% dos juros",
-      "juros": "No vencimento",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Digital",
-      "custo_conta": null,
-      "url": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/dp-win-win/",
-      "url_fin": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/deposito-a-prazo-banco-carregosa-win-win.pdf",
-      "notas": [
-        "Só por recomendação: para clientes que recomendem um novo cliente e para o novo cliente recomendado, com dinheiro transferido de outro banco nos 30 dias anteriores. Não acumula com o Depósito Bem-Vindo. De 5.000€ a 100.000€, uma vez por conta. Não renova.",
-        "Mobilização antecipada com penalização de 80% dos juros.",
-        "Transferências para fora do banco custam 1,00€.",
-        "TANB de 2,80% a 6 meses confirmada a 2026-12-22 na FIN Mod0663V01_BC_PT_12-26."
-      ],
-      "a_confirmar": false
-    },
-    {
       "id": "carregosa-soma-e-segue",
       "banco": "Banco Carregosa",
       "produto": "DP Soma e Segue",

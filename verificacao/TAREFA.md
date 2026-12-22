@@ -82,6 +82,8 @@ sem aprovação explícita.
 - Depósitos com limite de idade entram com a etiqueta "Até X anos" (campo `idade_max`),
   não ficam de fora. Só os que são exclusivos de menores é que ficam de fora.
 - Depósitos que exigem domiciliação de ordenado ficam de fora.
+- Depósitos só por recomendação ficam de fora, como o Win-Win do Banco Carregosa (decisão
+  do Franklin, set e dez 2026). Não voltar a propor, mesmo que apareçam no preçário.
 - A grelha de prazos é 3, 6, 12 e 24 meses. É a grelha do seletor de prazo e é com
   ela que se decide a taxa em destaque e a ordenação do comparador.
 - **Prazos acima dos 24 meses entram no JSON e aparecem na tabela "Taxas por prazo" do
