@@ -1,0 +1,194 @@
+{
+ "_nota": "Banco Carregosa: subida de taxas comunicada pelo banco por email a 2026-12-22 e confirmada no mesmo dia no site e nas FIN de dezembro (Mod ..._12-26). A imagem NextGen do email trazia ainda as taxas antigas do Next Move e do Quick Win: valem as FIN. Sem data_verificacao, porque só foi visto este banco.",
+ "taxas": [
+  {
+   "id": "carregosa-dp",
+   "prazo": "3",
+   "de": 1.75,
+   "para": 2.0
+  },
+  {
+   "id": "carregosa-dp",
+   "prazo": "6",
+   "de": 1.85,
+   "para": 2.2
+  },
+  {
+   "id": "carregosa-dp",
+   "prazo": "12",
+   "de": 1.9,
+   "para": 2.25
+  },
+  {
+   "id": "carregosa-dp",
+   "prazo": "24",
+   "de": 2.1,
+   "para": 2.3
+  },
+  {
+   "id": "carregosa-rendimento-mensal",
+   "prazo": "12",
+   "de": 2.0,
+   "para": 2.35
+  },
+  {
+   "id": "carregosa-rendimento-mensal",
+   "prazo": "24",
+   "de": 2.2,
+   "para": 2.4
+  },
+  {
+   "id": "carregosa-winwin",
+   "prazo": "6",
+   "de": 2.5,
+   "para": 2.8
+  },
+  {
+   "id": "carregosa-soma-e-segue",
+   "prazo": "3",
+   "de": 2.25,
+   "para": 2.5
+  },
+  {
+   "id": "carregosa-next-move",
+   "prazo": "3",
+   "de": 2.25,
+   "para": 2.5
+  },
+  {
+   "id": "carregosa-quick-win",
+   "prazo": "3",
+   "de": 1.75,
+   "para": 2.5
+  },
+  {
+   "id": "carregosa-quick-win",
+   "prazo": "6",
+   "de": 1.85,
+   "para": 2.8
+  }
+ ],
+ "campos": [
+  {
+   "id": "carregosa-dp",
+   "campo": "url_fin",
+   "de": "FIN Depósitos a Prazo Mod0063V01_BC_PT_09-26",
+   "para": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-3-meses.pdf"
+  },
+  {
+   "id": "carregosa-rendimento-mensal",
+   "campo": "url_fin",
+   "de": "FIN Mod0581V01_BC_PT_09-26",
+   "para": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-rendimento-mensal-12m.pdf"
+  },
+  {
+   "id": "carregosa-winwin",
+   "campo": "url_fin",
+   "de": null,
+   "para": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/deposito-a-prazo-banco-carregosa-win-win.pdf"
+  },
+  {
+   "id": "carregosa-winwin",
+   "campo": "url",
+   "de": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/",
+   "para": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/dp-win-win/"
+  },
+  {
+   "id": "carregosa-winwin",
+   "campo": "novos",
+   "de": null,
+   "para": "montantes"
+  },
+  {
+   "id": "carregosa-soma-e-segue",
+   "campo": "url_fin",
+   "de": null,
+   "para": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-soma-e-segue.pdf"
+  },
+  {
+   "id": "carregosa-soma-e-segue",
+   "campo": "url",
+   "de": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/",
+   "para": "https://www.bancocarregosa.com/pt/solucoes-de-poupanca-e-investimento/depositos-a-prazo/dp-soma-e-segue/"
+  },
+  {
+   "id": "carregosa-quick-win",
+   "campo": "mobil_nota",
+   "de": "Permite, com penalização de 80% dos juros",
+   "para": "Permite. Penalização de 100% dos juros até 1/4 do prazo, 75% até 3/4 e 50% depois"
+  }
+ ],
+ "notas_sub": [
+  {
+   "id": "carregosa-dp",
+   "antigo": "TANB de 1,75% a 3 meses, 1,85% a 6 meses, 1,90% a 12 meses e 2,10% a 24 meses reconfirmadas a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2, com mínimo de 25.000€ e máximo de 1.000.000€ no canal online.",
+   "novo": "TANB de 2,00% a 3 meses, 2,20% a 6 meses, 2,25% a 12 meses e 2,30% a 24 meses confirmadas a 2026-12-22 na FIN Mod0063V01_BC_PT_12-26."
+  },
+  {
+   "id": "carregosa-rendimento-mensal",
+   "antigo": "Existe também a 36 meses (2,20%).",
+   "novo": "Existem versões a 12 e a 24 meses."
+  },
+  {
+   "id": "carregosa-rendimento-mensal",
+   "antigo": "TANB de 2,00% a 12 meses e 2,20% a 24 meses reconfirmadas a 2026-11-01 no preçário em vigor a 15-10-2026. São dois produtos distintos, Rendimento Mensal 12M e 24M, e existe ainda o 36M a 2,20%. O 60M está a 0,00%. Não confundir com o DP Liquidez, que tem mínimo de 100.000€ e está a 0,00% nos dois prazos.",
+   "novo": "TANB de 2,35% a 12 meses e 2,40% a 24 meses confirmadas a 2026-12-22 na FIN Mod0581V01_BC_PT_12-26."
+  },
+  {
+   "id": "carregosa-winwin",
+   "antigo": "Para qualquer cliente. De 5.000€ a 100.000€. Não renova.",
+   "novo": "Só por recomendação: para clientes que recomendem um novo cliente e para o novo cliente recomendado, com dinheiro transferido de outro banco nos 30 dias anteriores. Não acumula com o Depósito Bem-Vindo. De 5.000€ a 100.000€, uma vez por conta. Não renova."
+  },
+  {
+   "id": "carregosa-winwin",
+   "antigo": "TANB de 2,50% a 6 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2.",
+   "novo": "TANB de 2,80% a 6 meses confirmada a 2026-12-22 na FIN Mod0663V01_BC_PT_12-26."
+  },
+  {
+   "id": "carregosa-soma-e-segue",
+   "antigo": "Mínimo de 5.000€. O máximo é o dobro do que tiveres colocado no Depósito Bem-vindo, por isso varia de cliente para cliente.",
+   "novo": "Só para quem já fez o Depósito Bem-Vindo, no mês seguinte ao vencimento e uma única vez. Mínimo de 5.000€. O máximo é o dobro do que tiveres colocado no Bem-Vindo, por isso varia de cliente para cliente."
+  },
+  {
+   "id": "carregosa-soma-e-segue",
+   "antigo": "TANB de 2,25% a 3 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2.",
+   "novo": "TANB de 2,50% a 3 meses confirmada a 2026-12-22 na FIN Mod0309V01_BC_PT_12-26."
+  },
+  {
+   "id": "carregosa-next-move",
+   "antigo": "TANB de 2,25% a 3 meses confirmada a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2.",
+   "novo": "TANB de 2,50% a 3 meses confirmada a 2026-12-22 na FIN Mod0741V01_BC_PT_12-26."
+  },
+  {
+   "id": "carregosa-next-move",
+   "antigo": "TANB de 2,25% a 3 meses confirmada a 2026-12-01 na FIN Mod0741V01_BC_PT_06-26. A FIN acrescenta que o máximo é o dobro do montante aplicado no Welcome Boost e que o depósito tem de ser constituído no mês seguinte ao vencimento desse, por homebanking, com o capital e juros do Welcome Boost mais novos montantes.",
+   "novo": "Só para quem já fez o Welcome Boost: constitui-se no mês seguinte ao vencimento desse depósito, por homebanking, com o capital e juros recebidos e novos montantes."
+  },
+  {
+   "id": "carregosa-quick-win",
+   "antigo": " com as mesmas taxas.",
+   "novo": "."
+  },
+  {
+   "id": "carregosa-quick-win",
+   "antigo": "Mobilização antecipada com penalização de 80% dos juros. Não renova.",
+   "novo": "Mobilização antecipada com penalização de 100% dos juros até 25% do prazo, 75% até 75% do prazo e 50% depois. Não renova."
+  },
+  {
+   "id": "carregosa-quick-win",
+   "antigo": "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-11-01 no preçário em vigor a 15-10-2026, secção 17.2. O banco publica os dois prazos como produtos separados.",
+   "novo": "TANB de 2,50% a 3 meses e 2,80% a 6 meses confirmadas a 2026-12-22 na FIN Mod0745V01_BC_PT_12-26."
+  },
+  {
+   "id": "carregosa-quick-win",
+   "antigo": "TANB de 1,75% a 3 meses e 1,85% a 6 meses confirmadas a 2026-12-01 na FIN Mod0745V01_BC_PT_09-26. A FIN dá o prazo como mínimo de 1 dia e máximo de 180 dias, e a penalização por mobilização antecipada em escada: até 25% do prazo decorrido perde 100% dos juros, de 25% a 75% perde 75% e acima de 75% perde 50%.",
+   "novo": "O banco publica os dois prazos como produtos separados."
+  }
+ ],
+ "remover": [
+  {
+   "id": "carregosa-christmas-greetings",
+   "porque": "último dia a 2026-12-22 segundo o email do banco; já não está na página NextGen"
+  }
+ ]
+}
