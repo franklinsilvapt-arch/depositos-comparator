@@ -15,11 +15,11 @@
  "montante": 10000,
  "retencao_irs": 0.28,
  "universo": {
-  "depositos": 70,
+  "depositos": 69,
   "bancos": 25
  },
  "comparador": {
-  "depositos": 93,
+  "depositos": 92,
   "bancos": 26
  },
  "prazos": {
@@ -45,8 +45,8 @@
    "mediana_sem_condicoes": 2.0
   },
   "6": {
-   "n": 44,
-   "n_campanhas": 19,
+   "n": 43,
+   "n_campanhas": 18,
    "n_sem_condicoes": 25,
    "melhor": {
     "tanb": 3.5,
@@ -61,7 +61,7 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.525,
+   "mediana": 2.5,
    "mediana_campanhas": 2.75,
    "mediana_sem_condicoes": 2.1
   },
@@ -199,13 +199,6 @@
    },
    {
     "banco": "Banco Carregosa",
-    "produto": "DP Win-Win",
-    "prazo": 6,
-    "antes": 2.5,
-    "depois": 2.8
-   },
-   {
-    "banco": "Banco Carregosa",
     "produto": "Depósito a Prazo",
     "prazo": 3,
     "antes": 1.75,
@@ -243,7 +236,8 @@
   "descidas": [],
   "entraram": [],
   "sairam": [
-   "Banco Carregosa, NextGen Christmas Greetings"
+   "Banco Carregosa, NextGen Christmas Greetings",
+   "Banco Carregosa, DP Win-Win"
   ]
  },
  "edicoes": [
