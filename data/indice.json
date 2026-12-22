@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "verificacoes": [
   "2026-09-17",
   "2026-09-26",
@@ -9,7 +9,8 @@
   "2026-11-16",
   "2026-12-01",
   "2026-12-16",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "montante": 10000,
  "retencao_irs": 0.28,
@@ -18,7 +19,7 @@
   "bancos": 25
  },
  "comparador": {
-  "depositos": 94,
+  "depositos": 93,
   "bancos": 26
  },
  "prazos": {
@@ -39,14 +40,14 @@
     "produto": "HB Sem Mobilização",
     "id": "haitong-sem"
    },
-   "mediana": 2.25,
+   "mediana": 2.5,
    "mediana_campanhas": 2.875,
    "mediana_sem_condicoes": 2.0
   },
   "6": {
    "n": 44,
-   "n_campanhas": 18,
-   "n_sem_condicoes": 26,
+   "n_campanhas": 19,
+   "n_sem_condicoes": 25,
    "melhor": {
     "tanb": 3.5,
     "banco": "Banco BiG",
@@ -60,7 +61,7 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.5,
+   "mediana": 2.525,
    "mediana_campanhas": 2.75,
    "mediana_sem_condicoes": 2.1
   },
@@ -150,17 +151,100 @@
    "data": "2026-12-21",
    "taxa": 2.701,
    "depositos": 35
+  },
+  {
+   "data": "2026-12-22",
+   "taxa": 2.701,
+   "depositos": 35
   }
  ],
  "alteracoes": {
-  "desde": "2026-12-16",
-  "ate": "2026-12-21",
-  "subidas": [],
-  "descidas": [],
-  "entraram": [
-   "Banco CTT, DP XL"
+  "desde": "2026-12-21",
+  "ate": "2026-12-22",
+  "subidas": [
+   {
+    "banco": "Banco Carregosa",
+    "produto": "NextGen Quick Win",
+    "prazo": 6,
+    "antes": 1.85,
+    "depois": 2.8
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "NextGen Quick Win",
+    "prazo": 3,
+    "antes": 1.75,
+    "depois": 2.5
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "Depósito a Prazo",
+    "prazo": 6,
+    "antes": 1.85,
+    "depois": 2.2
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "Depósito a Prazo",
+    "prazo": 12,
+    "antes": 1.9,
+    "depois": 2.25
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "Rendimento Mensal",
+    "prazo": 12,
+    "antes": 2.0,
+    "depois": 2.35
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "DP Win-Win",
+    "prazo": 6,
+    "antes": 2.5,
+    "depois": 2.8
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "Depósito a Prazo",
+    "prazo": 3,
+    "antes": 1.75,
+    "depois": 2.0
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "DP Soma e Segue",
+    "prazo": 3,
+    "antes": 2.25,
+    "depois": 2.5
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "NextGen Next Move",
+    "prazo": 3,
+    "antes": 2.25,
+    "depois": 2.5
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "Depósito a Prazo",
+    "prazo": 24,
+    "antes": 2.1,
+    "depois": 2.3
+   },
+   {
+    "banco": "Banco Carregosa",
+    "produto": "Rendimento Mensal",
+    "prazo": 24,
+    "antes": 2.2,
+    "depois": 2.4
+   }
   ],
-  "sairam": []
+  "descidas": [],
+  "entraram": [],
+  "sairam": [
+   "Banco Carregosa, NextGen Christmas Greetings"
+  ]
  },
  "edicoes": [
   {
