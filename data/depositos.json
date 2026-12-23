@@ -520,13 +520,13 @@
           "tanb": 2.01
         },
         "6": {
-          "tanb": 2.31
+          "tanb": 2.51
         },
         "12": {
-          "tanb": 2.51
+          "tanb": 3.16
         },
         "24": {
-          "tanb": 2.51
+          "tanb": 2.71
         }
       },
       "min": 1000,
@@ -547,7 +547,7 @@
         "Mínimo de 1.000€ e máximo de 100.000€ por pessoa. Disponível em todos os planos, incluindo o bunq Savings (sem mensalidade). Exige 18 anos.",
         "Mobilização antecipada só pelo montante total: perdes os juros e pagas 1% do montante por cada ano que falta, com os anos incompletos a contar como completos (no máximo 6%).",
         "Abertura pela app. Conta com IBAN neerlandês (NL).",
-        "Taxas confirmadas a 2026-12-16 na página de depósitos a prazo de bunq.com."
+        "Taxas confirmadas a 2026-12-23 na página de depósitos a prazo de bunq.com."
       ],
       "a_confirmar": false
     },
