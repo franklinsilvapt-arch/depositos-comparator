@@ -1,0 +1,11 @@
+{
+ "_nota": "bunq: taxas dos depósitos a prazo em vigor desde 2026-12-22, comunicadas por email pela equipa de afiliados da bunq e confirmadas a 2026-12-23 em https://www.bunq.com/pt-pt/personal/features/term-deposits. Os 3 meses ficam a 2,01%. Sem data_verificacao, porque só foi visto este banco.",
+ "taxas": [
+  {"id": "bunq-dp", "prazo": "6", "de": 2.31, "para": 2.51},
+  {"id": "bunq-dp", "prazo": "12", "de": 2.51, "para": 3.16},
+  {"id": "bunq-dp", "prazo": "24", "de": 2.51, "para": 2.71}
+ ],
+ "notas_sub": [
+  {"id": "bunq-dp", "antigo": "Taxas confirmadas a 2026-12-16 na página", "novo": "Taxas confirmadas a 2026-12-23 na página"}
+ ]
+}
