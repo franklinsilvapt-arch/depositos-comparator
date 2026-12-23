@@ -1619,41 +1619,6 @@
       "idade_max": 30
     },
     {
-      "id": "carregosa-natal",
-      "banco": "Banco Carregosa",
-      "produto": "Depósito Natal",
-      "prazos": {
-        "3": {
-          "tanb": 2.5
-        },
-        "6": {
-          "tanb": 2.75
-        },
-        "12": {
-          "tanb": 3.0
-        }
-      },
-      "min": 5000,
-      "max": 150000,
-      "novos": "montantes",
-      "mobilizacao": "nao",
-      "juros": "No início (dia útil seguinte à constituição)",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Digital",
-      "custo_conta": null,
-      "url": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/depositos-a-prazo-de-natal.pdf",
-      "url_fin": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/depositos-a-prazo-de-natal.pdf",
-      "notas": [
-        "Só novos montantes: dinheiro transferido de outro banco nos 30 dias anteriores e ainda não usado. De 5.000€ a 150.000€.",
-        "Os juros entram na conta à ordem até ao dia útil seguinte à constituição, não no vencimento.",
-        "Não permite mobilização antecipada nem reforços. Não renova. Só pelo homebanking.",
-        "Transferências para fora do banco custam 1,00€.",
-        "Confirmado a 2026-10-09 na FIN Mod0775V01_BC_PT_10-26 enviada pelo banco."
-      ],
-      "a_confirmar": false
-    },
-    {
       "id": "carregosa-poupanca-crescente",
       "banco": "Banco Carregosa",
       "produto": "Poupança Crescente",
