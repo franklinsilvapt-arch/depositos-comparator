@@ -38,4 +38,11 @@ jobs:
           git config user.email "bot@literaciafinanceira.pt"
           git add data/alertas || true
           git commit -m "Alertas: guardar estado das corretoras" || echo "sem alterações"
-          git pull --rebase && git push
+          # Outro workflow pode gravar no main ao mesmo tempo: volta a tentar em vez de falhar.
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 3))
+          done
+          echo "Não foi possível gravar depois de 5 tentativas"
+          exit 1
