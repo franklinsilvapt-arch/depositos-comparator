@@ -62,7 +62,7 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.5,
+   "mediana": 2.505,
    "mediana_campanhas": 2.75,
    "mediana_sem_condicoes": 2.1
   },
@@ -102,9 +102,9 @@
     "produto": "HB Sem Mobilização",
     "id": "haitong-sem"
    },
-   "mediana": 2.63,
+   "mediana": 2.73,
    "mediana_campanhas": null,
-   "mediana_sem_condicoes": 2.51
+   "mediana_sem_condicoes": 2.71
   }
  },
  "serie_12m": [
@@ -160,14 +160,36 @@
   },
   {
    "data": "2026-12-23",
-   "taxa": 2.701,
+   "taxa": 2.721,
    "depositos": 34
   }
  ],
  "alteracoes": {
   "desde": "2026-12-22",
   "ate": "2026-12-23",
-  "subidas": [],
+  "subidas": [
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 12,
+    "antes": 2.51,
+    "depois": 3.16
+   },
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 24,
+    "antes": 2.51,
+    "depois": 2.71
+   },
+   {
+    "banco": "bunq",
+    "produto": "Depósito a Prazo",
+    "prazo": 6,
+    "antes": 2.31,
+    "depois": 2.51
+   }
+  ],
   "descidas": [],
   "entraram": [],
   "sairam": [
