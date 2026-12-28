@@ -320,7 +320,7 @@
     "href": "https://www.bancocarregosa.com"
    },
    "risk": "Investir envolve risco de perda de capital.",
-   "src": "https://www.bancocarregosa.com/pt/repositorio/precarios/precario-de-produtos-financeiros-em-vigor-a-partir-de-1-de-outubro-de-2026.pdf",
+   "src": "https://www.bancocarregosa.com/pt/repositorio/precarios/precario-de-produtos-financeiros.pdf",
    "t": {
     "etfFee": {
      "v": "7€ até 31/12/2026",
@@ -998,8 +998,8 @@
      "v": "1€"
     },
     "fx": {
-     "v": "0,70%",
-     "s": "Passa a 1% a 8/11/2026. Aplicado sobre o fixing do Santander"
+     "v": "1%",
+     "s": "Aplicado sobre o fixing do Santander"
     },
     "venue": {
      "v": "Via Banco Santander",
