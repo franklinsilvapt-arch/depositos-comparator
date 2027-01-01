@@ -104,3 +104,15 @@ A pista veio da tabela do JRJordao (https://forumdoinvestidor.pt/topic/187-depos
 - Bison Rendimento Premium, até haver decisão sobre a remoção.
 
 `meta.data_verificacao` fica em 2026-12-16.
+
+
+---
+
+# Quarta passagem: decisões do Franklin (15:25 UTC)
+
+`alteracoes-decisoes.json`, aplicado pelo [workflow](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53159150408):
+
+- Bison Rendimento Premium fica. A página do produto mudou para https://bisonbank.com/pt-pt/dp-rendimento-premium-teste/ (indicada pelo Franklin), lida a 2027-01-01: 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€. O `url` e o `url_fin` foram atualizados. A página tem "teste" no endereço e está marcada como noindex, por isso pode voltar a mudar.
+- Novo: Bankinter Depósito Top (`bankinter-top`), 2,50% a 3 meses, 3,00% a 6, 2,40% a 12 e 2,50% a 24, de 5.000€ a 250.000€, só novos montantes de outras instituições. FIN de 01.11.2026 e página do produto lidas a 2027-01-01. A lista passa a 91 depósitos.
+
+Continua a bloquear a data: só o Banco Carregosa (9 entradas), com o site em manutenção. `meta.data_verificacao` fica em 2026-12-16.
