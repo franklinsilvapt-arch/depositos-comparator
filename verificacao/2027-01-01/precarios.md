@@ -26,7 +26,6 @@ Fonte: os preçários em PDF declarados em `data/precarios.json`. Este relatóri
 - Depósitos TOP 12m: 2.25, igual
 - **Depósito a Prazo Renda Mensal 6m: 1.85 -> 2.1**
 - Depósito a Prazo Novos Montantes 3m: 2.75, igual
-- big-especial-natal: temos esta entrada e o preçário não a confirmou nesta corrida
 - big-go: temos esta entrada e o preçário não a confirmou nesta corrida
 
 ### Banco Carregosa
@@ -39,8 +38,6 @@ Fonte: os preçários em PDF declarados em `data/precarios.json`. Este relatóri
 - Depósito Top 3 Meses 3m: 2.25, igual
 - Depósito Top 6 Meses 6m: 2.5, igual
 - Depósito Top 12 Meses 12m: 2.5, igual
-- montepio-especial-6m: temos esta entrada e o preçário não a confirmou nesta corrida
-- montepio-especial-6m-novos-capitais: temos esta entrada e o preçário não a confirmou nesta corrida
 - montepio-poupanca-reforco: temos esta entrada e o preçário não a confirmou nesta corrida
 - montepio-super-2-anos: temos esta entrada e o preçário não a confirmou nesta corrida
 - montepio-top-jovem: temos esta entrada e o preçário não a confirmou nesta corrida
