@@ -832,15 +832,15 @@
       "pais": "PT",
       "canal": "Balcão e digital",
       "custo_conta": null,
-      "url": "https://bisonbank.com/pt-pt/servicos-de-private-banking/depositos-a-prazo-rendimento-premium-bison-bank/",
-      "url_fin": null,
+      "url": "https://bisonbank.com/pt-pt/dp-rendimento-premium-teste/",
+      "url_fin": "https://bisonbank.com/wp-content/uploads/2026/10/IMP_FINDP_RPRE_FIN_SIS_DP-Bison-Rendimento-Premium_Site.pdf",
       "notas": [
         "Exclusivo para novos recursos. TANB de 3,00% igual em todos os prazos. De 5.000€ a 250.000€.",
         "Mobilização antecipada, parcial ou total, com penalização de 100% dos juros sobre o montante mobilizado.",
         "Adesão 100% digital. Renova à taxa do Depósito a Prazo Standard do preçário.",
         "A conta só permite constituir depósitos a prazo e transferências de manutenção, sem custos.",
         "Conta de um só titular, exclusivo a cidadãos portugueses com Cartão de Cidadão válido e residentes no EEE. Renovação automática à taxa Standard. Confirmado a 2026-11-01 no site do banco.",
-        "TANB de 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€, confirmada a 2026-12-21 no site do banco."
+        "TANB de 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€, confirmada a 2027-01-01 na página do produto, que mudou de endereço."
       ],
       "a_confirmar": false
     },
@@ -2806,6 +2806,44 @@
         "Mobilização antecipada a qualquer momento, com perda total dos juros. Renova por mais 6 meses à taxa do preçário em vigor nessa data.",
         "A conta à ordem associada pode ter comissão de manutenção, consoante a conta escolhida.",
         "Confirmado a 2027-01-01 na página do produto e na FIN em santander.pt."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "bankinter-top",
+      "banco": "Bankinter",
+      "produto": "Depósito Top",
+      "prazos": {
+        "3": {
+          "tanb": 2.5
+        },
+        "6": {
+          "tanb": 3.0
+        },
+        "12": {
+          "tanb": 2.4
+        },
+        "24": {
+          "tanb": 2.5
+        }
+      },
+      "min": 5000,
+      "max": 250000,
+      "novos": "montantes",
+      "mobilizacao": "total",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "ES",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.bankinter.pt/poupar-investir-no-bankinter/poupar/deposito-top",
+      "url_fin": "https://www.bankinter.pt/documents/20182/852651/FIN_DP_TOP.pdf/01d79afe-a87a-4c03-bd70-9a9e878da511",
+      "notas": [
+        "Só novos montantes vindos de outras instituições financeiras, que aumentem o património da conta face à posição 30 dias antes. De 5.000€ a 250.000€, somando todos os Depósitos Top da conta.",
+        "Mobilização antecipada, parcial ou total, com penalização total dos juros do montante mobilizado.",
+        "Renova automaticamente por igual prazo. A partir da primeira renovação paga 0,50%.",
+        "Sucursal em Portugal do Bankinter espanhol: garantia do fundo espanhol, retenção de IRS em Portugal.",
+        "TANB de 2,50% a 3 meses, 3,00% a 6, 2,40% a 12 e 2,50% a 24 confirmadas a 2027-01-01 na FIN de 1 de novembro de 2026 e na página do produto."
       ],
       "a_confirmar": false
     }

@@ -17,17 +17,17 @@
  "montante": 10000,
  "retencao_irs": 0.28,
  "universo": {
-  "depositos": 66,
+  "depositos": 67,
   "bancos": 25
  },
  "comparador": {
-  "depositos": 90,
+  "depositos": 91,
   "bancos": 26
  },
  "prazos": {
   "3": {
-   "n": 27,
-   "n_campanhas": 8,
+   "n": 28,
+   "n_campanhas": 9,
    "n_sem_condicoes": 19,
    "melhor": {
     "tanb": 4.0,
@@ -42,13 +42,13 @@
     "produto": "HB Sem Mobilização",
     "id": "haitong-sem"
    },
-   "mediana": 2.25,
+   "mediana": 2.375,
    "mediana_campanhas": 3.0,
    "mediana_sem_condicoes": 2.0
   },
   "6": {
-   "n": 41,
-   "n_campanhas": 17,
+   "n": 42,
+   "n_campanhas": 18,
    "n_sem_condicoes": 24,
    "melhor": {
     "tanb": 3.5,
@@ -63,13 +63,13 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.51,
-   "mediana_campanhas": 2.8,
+   "mediana": 2.53,
+   "mediana_campanhas": 2.9,
    "mediana_sem_condicoes": 1.975
   },
   "12": {
-   "n": 34,
-   "n_campanhas": 7,
+   "n": 35,
+   "n_campanhas": 8,
    "n_sem_condicoes": 27,
    "melhor": {
     "tanb": 3.75,
@@ -83,13 +83,13 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.475,
+   "mediana": 2.45,
    "mediana_campanhas": 3.0,
    "mediana_sem_condicoes": 2.0
   },
   "24": {
-   "n": 16,
-   "n_campanhas": 1,
+   "n": 17,
+   "n_campanhas": 2,
    "n_sem_condicoes": 15,
    "melhor": {
     "tanb": 3.3,
@@ -103,7 +103,7 @@
     "produto": "HB Sem Mobilização",
     "id": "haitong-sem"
    },
-   "mediana": 2.73,
+   "mediana": 2.71,
    "mediana_campanhas": null,
    "mediana_sem_condicoes": 2.71
   }
@@ -242,7 +242,8 @@
   ],
   "entraram": [
    "Santander, Depósito Novo Cliente",
-   "Santander, Depósito Novo Cliente Plus"
+   "Santander, Depósito Novo Cliente Plus",
+   "Bankinter, Depósito Top"
   ],
   "sairam": [
    "Banco Montepio, Depósito Especial 6 Meses Novos Capitais",
@@ -299,7 +300,7 @@
   {
    "mes": "2027-01",
    "data": "2027-01-01",
-   "mediana_12m": 2.475,
+   "mediana_12m": 2.45,
    "melhor_12m_sem_condicoes": {
     "tanb": 3.75,
     "banco": "BAI Europa",
