@@ -1,0 +1,79 @@
+{
+ "_nota": "Aprovado pelo Franklin a 2027-01-01. As três campanhas a remover acabavam a 31-12-2026 e já não aparecem nas listagens do BiG e do Montepio lidas a 2027-01-01.",
+ "remover": [
+  {
+   "id": "big-especial-natal",
+   "porque": "constituição até 31/12/2026 às 15h, fora da página do BiG a 2027-01-01"
+  },
+  {
+   "id": "montepio-especial-6m-novos-capitais",
+   "porque": "subscrição até 31/12/2026, fora da listagem do Montepio a 2027-01-01"
+  },
+  {
+   "id": "montepio-especial-6m",
+   "porque": "subscrição até 31/12/2026, fora da listagem do Montepio a 2027-01-01"
+  }
+ ],
+ "novos": [
+  {
+   "id": "santander-novo-cliente",
+   "banco": "Santander",
+   "produto": "Depósito Novo Cliente",
+   "prazos": {
+    "6": {
+     "tanb": 2.0
+    }
+   },
+   "min": 1000,
+   "max": 99999,
+   "novos": "clientes",
+   "mobilizacao": "total",
+   "mobil_nota": "Permite a qualquer momento, com perda total dos juros",
+   "juros": "No vencimento",
+   "irs_retido": true,
+   "pais": "PT",
+   "canal": "Balcão e digital",
+   "custo_conta": null,
+   "url": "https://www.santander.pt/poupancas/deposito-novo-cliente-santander",
+   "url_fin": "https://www.santander.pt/pdfs/particulares/poupar-e-investir/depositos-a-prazo/dps2/BST-IE-50009278.pdf",
+   "notas": [
+    "Exclusivo para novos clientes maiores de idade que abram, como primeiro titular, uma Conta Santander, Santander Mais, Jovem ou Jovem Mais entre 3 de novembro de 2026 e 25 de fevereiro de 2027. Não podes ter sido titular de uma conta à ordem ativa aberta depois de 2 de novembro de 2024.",
+    "Prazo de 6 meses. De 1.000€ a 99.999,99€. Um depósito por conta, sem reforços. Tens de o constituir até 30 dias depois de abrir a conta. A página do banco indica subscrição até 31 de março.",
+    "Mobilização antecipada a qualquer momento, com perda total dos juros. Renova por mais 6 meses à taxa do preçário em vigor nessa data.",
+    "A conta à ordem associada pode ter comissão de manutenção, consoante a conta escolhida.",
+    "Confirmado a 2027-01-01 na página do produto e na FIN em santander.pt."
+   ],
+   "a_confirmar": false
+  },
+  {
+   "id": "santander-novo-cliente-plus",
+   "banco": "Santander",
+   "produto": "Depósito Novo Cliente Plus",
+   "prazos": {
+    "6": {
+     "tanb": 2.5
+    }
+   },
+   "min": 100000,
+   "max": 500000,
+   "novos": "clientes",
+   "mobilizacao": "total",
+   "mobil_nota": "Permite a qualquer momento, com perda total dos juros",
+   "juros": "No vencimento",
+   "irs_retido": true,
+   "pais": "PT",
+   "canal": "Balcão e digital",
+   "custo_conta": null,
+   "url": "https://www.santander.pt/poupancas/deposito-novo-cliente-santander",
+   "url_fin": "https://www.santander.pt/pdfs/particulares/poupar-e-investir/depositos-a-prazo/dps2/BST-IE-50009277.pdf",
+   "notas": [
+    "Exclusivo para novos clientes maiores de idade que abram, como primeiro titular, uma Conta Santander, Santander Mais, Jovem ou Jovem Mais entre 3 de novembro de 2026 e 25 de fevereiro de 2027. Não podes ter sido titular de uma conta à ordem ativa aberta depois de 2 de novembro de 2024.",
+    "Prazo de 6 meses. De 100.000€ a 500.000€. Um depósito por conta, sem reforços. Tens de o constituir até 30 dias depois de abrir a conta. A página do banco indica subscrição até 31 de março.",
+    "Mobilização antecipada a qualquer momento, com perda total dos juros. Renova por mais 6 meses à taxa do preçário em vigor nessa data.",
+    "A conta à ordem associada pode ter comissão de manutenção, consoante a conta escolhida.",
+    "Confirmado a 2027-01-01 na página do produto e na FIN em santander.pt."
+   ],
+   "a_confirmar": false
+  }
+ ]
+}
