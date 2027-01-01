@@ -1,21 +1,22 @@
 {
- "execucao": "2026-12-31T18:06:06+00:00",
- "contactos": 55,
+ "execucao": "2027-01-01T18:29:42+00:00",
+ "contactos": 56,
  "por_tipo": {
-  "dm": 43,
+  "dm": 44,
   "dp": 0,
   "el": 12,
   "eu": 0,
   "co": 1
  },
  "a_avisar": {
-  "dm": 3,
+  "dm": 44,
   "dp": 0,
-  "el": 0,
+  "el": 5,
   "eu": 0,
   "co": 0
  },
  "campanhas": {
-  "dm": "860585304f"
+  "dm": "fb58d81c83",
+  "el": "baf5a91918"
  }
 }
