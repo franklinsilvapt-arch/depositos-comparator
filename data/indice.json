@@ -17,17 +17,17 @@
  "montante": 10000,
  "retencao_irs": 0.28,
  "universo": {
-  "depositos": 68,
+  "depositos": 66,
   "bancos": 25
  },
  "comparador": {
-  "depositos": 91,
+  "depositos": 90,
   "bancos": 26
  },
  "prazos": {
   "3": {
-   "n": 28,
-   "n_campanhas": 9,
+   "n": 27,
+   "n_campanhas": 8,
    "n_sem_condicoes": 19,
    "melhor": {
     "tanb": 4.0,
@@ -42,14 +42,14 @@
     "produto": "HB Sem Mobilização",
     "id": "haitong-sem"
    },
-   "mediana": 2.375,
-   "mediana_campanhas": 3.0,
+   "mediana": 2.25,
+   "mediana_campanhas": 2.875,
    "mediana_sem_condicoes": 2.0
   },
   "6": {
-   "n": 42,
+   "n": 41,
    "n_campanhas": 17,
-   "n_sem_condicoes": 25,
+   "n_sem_condicoes": 24,
    "melhor": {
     "tanb": 3.5,
     "banco": "Banco BiG",
@@ -65,7 +65,7 @@
    },
    "mediana": 2.5,
    "mediana_campanhas": 2.75,
-   "mediana_sem_condicoes": 2.1
+   "mediana_sem_condicoes": 1.975
   },
   "12": {
    "n": 34,
@@ -183,8 +183,15 @@
     "depois": 1.75
    }
   ],
-  "entraram": [],
-  "sairam": []
+  "entraram": [
+   "Santander, Depósito Novo Cliente",
+   "Santander, Depósito Novo Cliente Plus"
+  ],
+  "sairam": [
+   "Banco Montepio, Depósito Especial 6 Meses Novos Capitais",
+   "Banco Montepio, Depósito Especial 6 Meses",
+   "Banco BiG, Depósito Especial Natal"
+  ]
  },
  "edicoes": [
   {

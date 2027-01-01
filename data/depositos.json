@@ -2686,97 +2686,6 @@
       "a_confirmar": false
     },
     {
-      "id": "montepio-especial-6m-novos-capitais",
-      "banco": "Banco Montepio",
-      "produto": "Depósito Especial 6 Meses Novos Capitais",
-      "prazos": {
-        "6": {
-          "tanb": 2.5
-        }
-      },
-      "min": 1500,
-      "max": 150000,
-      "novos": "montantes",
-      "mobilizacao": "parcial",
-      "mobil_nota": "Permite, com penalização total dos juros. Mínimo de 500€ e em múltiplos de 50€",
-      "juros": "No vencimento",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Balcão e digital",
-      "custo_conta": null,
-      "url": "https://www.bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo/deposito-especial-6-meses-novos-capitais",
-      "url_fin": null,
-      "notas": [
-        "Exclusivo para Novos Capitais, ou seja montantes que entraram no banco nos 15 dias de calendário anteriores à constituição, sem contar com dinheiro de contas já existentes nem com resgates de aplicações no grupo Montepio.",
-        "TANB de 2,500%. Há uma TANB preferencial de 3,500% para quem subscrever o PPR Garantia de Futuro no montante mínimo de 1.500€ durante o prazo do depósito. A taxa que está no comparador é a standard, que é a que se obtém sem subscrever nada.",
-        "Prazo de 6 meses, não renovável, sem reforços, de 1.500€ a 150.000€. Depósito disponível para subscrição até 31/12/2026.",
-        "Mobilização antecipada permitida, com penalização total dos juros, por um mínimo de 500€ e em múltiplos de 50€.",
-        "Disponível no Montepio24 (Web e App) e nos balcões. Juros no vencimento e com retenção de IRS na fonte: o simulador do banco mostra 5.045,00€ no fim para 5.000€ aplicados, o que corresponde a 62,50€ de juros brutos menos 28% de retenção.",
-        "Confirmado a 2026-12-01 na listagem de depósitos a prazo e na página do produto em bancomontepio.pt."
-      ],
-      "a_confirmar": false
-    },
-    {
-      "id": "montepio-especial-6m",
-      "banco": "Banco Montepio",
-      "produto": "Depósito Especial 6 Meses",
-      "prazos": {
-        "6": {
-          "tanb": 2.25
-        }
-      },
-      "min": 1500,
-      "max": 150000,
-      "novos": null,
-      "mobilizacao": "parcial",
-      "mobil_nota": "Permite",
-      "juros": "No vencimento",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Balcão e digital",
-      "custo_conta": null,
-      "url": "https://www.bancomontepio.pt/particulares/poupanca-e-reforma/depositos-prazo",
-      "url_fin": null,
-      "notas": [
-        "Aberto a qualquer cliente particular, sem exigência de novos capitais nem de domiciliação de ordenado.",
-        "TANB de 2,250%. Há uma TANB preferencial de 3,000% para quem subscrever o PPR Garantia de Futuro no montante mínimo de 1.500€ durante o prazo do depósito. A taxa que está no comparador é a standard.",
-        "Prazo de 6 meses, não renovável, sem reforços, de 1.500€ a 150.000€. Depósito disponível para subscrição até 31/12/2026.",
-        "Disponível no Montepio24 (Web e App) e nos balcões. Juros no vencimento e com retenção de IRS na fonte: o simulador do banco mostra 5.040,50€ no fim para 5.000€ aplicados, o que corresponde a 56,25€ de juros brutos menos 28% de retenção.",
-        "Confirmado a 2026-12-01 na listagem de depósitos a prazo em bancomontepio.pt. O folheto de taxas de juro em vigor desde 16-nov-2026 tem uma linha de fora de comercialização neste bloco, mas o produto continua na listagem do site com botão de subscrição ativo, por isso entra."
-      ],
-      "a_confirmar": false
-    },
-    {
-      "id": "big-especial-natal",
-      "banco": "Banco BiG",
-      "produto": "Depósito Especial Natal",
-      "prazos": {
-        "3": {
-          "tanb": 3.0
-        }
-      },
-      "min": 5000,
-      "max": 100000,
-      "novos": "montantes",
-      "mobilizacao": "total",
-      "mobil_nota": "Permite pelo montante total, com penalização de 100% dos juros",
-      "juros": "No vencimento",
-      "irs_retido": true,
-      "pais": "PT",
-      "canal": "Balcão e digital",
-      "custo_conta": null,
-      "url": "https://www.big.pt/TaxasDepositos/DepositosPrazo/",
-      "url_fin": "https://www.big.pt/TaxasDepositos/DepositosPrazo/FIN?DepositCode=PTDP2026NATAL1",
-      "notas": [
-        "Exclusivo a novos recursos entrados no banco nos 90 dias anteriores ao pedido, que se traduzam num aumento face à posição no início do período. Não contam vencimentos ou mobilizações de outras aplicações no BiG nem depósitos em numerário.",
-        "TANB de 3,00% a 3 meses. Mínimo de 5.000€ e máximo de 100.000€ por conta. Não renovável e sem reforços.",
-        "Mobilização antecipada possível pelo montante total, com penalização de 100% dos juros. Juros creditados na conta à ordem no vencimento, com retenção de IRS na fonte a 28%.",
-        "Constituição válida até 31/12/2026 às 15H.",
-        "Confirmado a 2026-12-01 na FIN do BiG, referência PTDP2026NATAL1, com condições válidas desde 01-12-2026."
-      ],
-      "a_confirmar": false
-    },
-    {
       "id": "big-go",
       "banco": "Banco BiG",
       "produto": "Depósito GO",
@@ -2837,6 +2746,66 @@
         "Mobilização antecipada, total ou parcial, com penalização total de juros sobre o montante mobilizado, nos canais digitais e na loja.",
         "Renova automaticamente pelo mesmo prazo, à taxa do preçário na data da renovação. Não permite reforços.",
         "TANB de 1,85%, 2,10% e 2,20% confirmadas a 2026-12-21 na página do produto (capturas do Franklin). A FIN do prazo de 12 meses indica 1,85%, igual à de 6 meses, e o preçário 2,000%: vale a página do banco."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "santander-novo-cliente",
+      "banco": "Santander",
+      "produto": "Depósito Novo Cliente",
+      "prazos": {
+        "6": {
+          "tanb": 2.0
+        }
+      },
+      "min": 1000,
+      "max": 99999,
+      "novos": "clientes",
+      "mobilizacao": "total",
+      "mobil_nota": "Permite a qualquer momento, com perda total dos juros",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.santander.pt/poupancas/deposito-novo-cliente-santander",
+      "url_fin": "https://www.santander.pt/pdfs/particulares/poupar-e-investir/depositos-a-prazo/dps2/BST-IE-50009278.pdf",
+      "notas": [
+        "Exclusivo para novos clientes maiores de idade que abram, como primeiro titular, uma Conta Santander, Santander Mais, Jovem ou Jovem Mais entre 3 de novembro de 2026 e 25 de fevereiro de 2027. Não podes ter sido titular de uma conta à ordem ativa aberta depois de 2 de novembro de 2024.",
+        "Prazo de 6 meses. De 1.000€ a 99.999,99€. Um depósito por conta, sem reforços. Tens de o constituir até 30 dias depois de abrir a conta. A página do banco indica subscrição até 31 de março.",
+        "Mobilização antecipada a qualquer momento, com perda total dos juros. Renova por mais 6 meses à taxa do preçário em vigor nessa data.",
+        "A conta à ordem associada pode ter comissão de manutenção, consoante a conta escolhida.",
+        "Confirmado a 2027-01-01 na página do produto e na FIN em santander.pt."
+      ],
+      "a_confirmar": false
+    },
+    {
+      "id": "santander-novo-cliente-plus",
+      "banco": "Santander",
+      "produto": "Depósito Novo Cliente Plus",
+      "prazos": {
+        "6": {
+          "tanb": 2.5
+        }
+      },
+      "min": 100000,
+      "max": 500000,
+      "novos": "clientes",
+      "mobilizacao": "total",
+      "mobil_nota": "Permite a qualquer momento, com perda total dos juros",
+      "juros": "No vencimento",
+      "irs_retido": true,
+      "pais": "PT",
+      "canal": "Balcão e digital",
+      "custo_conta": null,
+      "url": "https://www.santander.pt/poupancas/deposito-novo-cliente-santander",
+      "url_fin": "https://www.santander.pt/pdfs/particulares/poupar-e-investir/depositos-a-prazo/dps2/BST-IE-50009277.pdf",
+      "notas": [
+        "Exclusivo para novos clientes maiores de idade que abram, como primeiro titular, uma Conta Santander, Santander Mais, Jovem ou Jovem Mais entre 3 de novembro de 2026 e 25 de fevereiro de 2027. Não podes ter sido titular de uma conta à ordem ativa aberta depois de 2 de novembro de 2024.",
+        "Prazo de 6 meses. De 100.000€ a 500.000€. Um depósito por conta, sem reforços. Tens de o constituir até 30 dias depois de abrir a conta. A página do banco indica subscrição até 31 de março.",
+        "Mobilização antecipada a qualquer momento, com perda total dos juros. Renova por mais 6 meses à taxa do preçário em vigor nessa data.",
+        "A conta à ordem associada pode ter comissão de manutenção, consoante a conta escolhida.",
+        "Confirmado a 2027-01-01 na página do produto e na FIN em santander.pt."
       ],
       "a_confirmar": false
     }
