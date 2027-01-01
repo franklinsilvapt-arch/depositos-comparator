@@ -65,3 +65,42 @@ Correção ao que escrevi de manhã: disse que o preçário do Montepio de 03-12
 - Bison Rendimento Premium: a página dá erro.
 
 BNI Europa: DP Natal a 6 meses (3,00%) e 12 meses (3,15%) têm as mesmas taxas do Não Mobilizável que já está na lista. Não acrescentei.
+
+
+---
+
+# Terceira passagem, no browser do computador do Franklin (12:30 a 13:30 UTC)
+
+Pedido do Franklin: confirmar o que bloqueava a data e juntar o Fórum do Investidor às fontes de pistas.
+
+## Aplicado
+
+`alteracoes-invest.json`, pela regra de 2/12 (mudanças a entradas que já existem, lidas em fonte primária):
+
+- Banco Invest · Choice Novos Montantes: 2,75% para 3,10% a 3, 6 e 12 meses. Só novos montantes a partir de 18/12/2026.
+- Banco Invest · Invest Depósito a Prazo: 3 meses 1,90% para 2,15%, 6 meses 2,10% para 2,40%, 12 e 24 meses 2,25% para 2,60%. A partir de 50.000€: 2,25%, 2,50%, 2,70% e 2,70%.
+- Banco Invest · Invest Mais: 180 dias, 2,30% para 2,70%.
+- Fonte: as três FIN de 18 de dezembro de 2026 ligadas em https://www.bancoinvest.pt/poupanca-e-investimento/depositos/aplicacoes-a-prazo, lidas em texto integral. Os `url_fin` passam para os ficheiros `_20261218.pdf`.
+
+A pista veio da tabela do JRJordao (https://forumdoinvestidor.pt/topic/187-depositos-a-prazo#p4319, atualizada a 23/12/2026), que dava o Choice a 3,10%.
+
+## Por decidir
+
+- Remover `bison-premium`: a página https://bisonbank.com/pt-pt/servicos-de-private-banking/depositos-a-prazo-rendimento-premium-bison-bank/ dá 404 e a área de Private Banking do site deixou de listar depósitos. O Bison Growth continua com página própria.
+- Novo, Bankinter · Depósito TOP: 3 meses 2,50%, 6 meses 3,00%, 12 meses 2,40%, 24 meses 2,50%. De 5.000€ a 250.000€, novos montantes vindos de outras instituições. Mobilização parcial ou total com perda dos juros do montante mobilizado. Renova a 0,50%. https://www.bankinter.pt/poupar-investir-no-bankinter/poupar/deposito-top
+- Novo, Bankinter · Depósito Digital: 2,75%, de 5.000€ a 50.000€, novos montantes, só na app e no site, renova a 1,25%. A página do produto diz 3 meses e a listagem https://www.bankinter.pt/poupar-investir-no-bankinter/poupar diz 6 meses: confirmar o prazo na FIN antes de entrar.
+- A listagem do Bankinter tem ainda o TOP Premier (2,30% a 2,50%, de 250.000€ a 500.000€) e o Depósito Net (0,15% a 2,30%, a partir de 500€), por ler.
+
+## Confirmado nesta passagem, sem diferenças
+
+- Bison Growth: 3,00% a 12 meses, de 25.000€ a 500.000€.
+- Bankinter Net Boas Vindas: 3,00% a 6 meses, de 1.000€ a 100.000€.
+- Openbank Novos Clientes Tri: 2,50% a 6 meses, a partir de 1€.
+- Tabela do fórum contra o nosso JSON: BiG Super Depósito, ActivoBank, BAI, Best, BNI, Haitong, Finantia, Klarna, bunq, CTT, CGD +Valor, Novobanco e ABANCA Especial batem certo. É só pista, não conta como confirmação.
+
+## Continua a bloquear a data
+
+- Banco Carregosa: o site continua em "manutenção programada" (10 entradas). O preçário no Portal do Cliente Bancário (0235) tem o folheto de taxas de 15-out-2026, anterior às taxas de dezembro.
+- Bison Rendimento Premium, até haver decisão sobre a remoção.
+
+`meta.data_verificacao` fica em 2026-12-16.

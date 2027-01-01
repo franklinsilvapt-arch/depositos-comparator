@@ -26,10 +26,27 @@ sem aprovação explícita.
    o montante mínimo e a regra de mobilização antecipada. Se a página não tiver a
    taxa (o Haitong, por exemplo, só a publica no preçário), dizer isso e apontar onde
    confirmar à mão.
-4. Abrir o post do JRJordao no Fórum do Investidor
-   (https://forumdoinvestidor.pt/viewtopic.php?p=4319#p4319), ver a data de
-   "Última atualização" e a imagem da tabela. Anotar qualquer taxa diferente da nossa
-   ou oferta nova com TANB >= 1,00% que não esteja no Excel nem no nosso JSON.
+4. Fórum do Investidor, só para apanhar pistas, nunca para confirmar (fontes pedidas pelo
+   Franklin a 1 jan 2027). O fórum mudou de endereço em 2026: os links antigos
+   `viewtopic.php` deixaram de servir. As tabelas do JRJordao são imagens dentro do primeiro
+   post, por isso o WebFetch não as lê: abrir o tópico num browser, tirar o `src` das
+   imagens do post e ler cada imagem.
+   - Depósitos a prazo: https://forumdoinvestidor.pt/topic/187-depositos-a-prazo#p4319
+     Ver a data de "Última atualização" e as duas imagens da tabela, ordenadas por TANB.
+     Anotar cada taxa diferente da nossa e cada oferta com TANB >= 1,00% que não esteja no
+     nosso JSON. As últimas páginas do tópico (`?page=N`) costumam falar das campanhas novas
+     antes de a tabela ser atualizada.
+   - Contas remuneradas: https://forumdoinvestidor.pt/topic/638-contas-remuneradas#p13883
+     Serve sobretudo o comparador de contas bancárias (linha "Poupança"), mas também mostra
+     campanhas de bancos que temos nesta lista.
+   - Tópicos por banco em https://forumdoinvestidor.pt/forum/8 (Banco Best, Banco Carregosa,
+     Caixa Geral de Depósitos, Openbank, Klarna): ler a última página quando um banco não
+     deixar ler o site, para saber o que procurar.
+   Regras para o fórum: ignorar as linhas e notas com bonificação "Proteste". Os bancos
+   estrangeiros da tabela que não temos (BluOr, Easisave, MeDirect, BIL, Advanzia) não são
+   para propor: a lista só tem a Klarna e a bunq de fora. Uma pista do fórum só entra depois
+   de lida no site do banco, na FIN ou no preçário. A 1 jan 2027 foi esta tabela que mostrou
+   o Choice Novos Montantes do Banco Invest a 3,10%, e as FIN de 18 dez 2026 confirmaram-no.
 5. Escrever o resumo final no topo de `relatorio.md`, nesta ordem:
    - **Mudou**: depósitos cuja TANB, mínimo ou mobilização mudou, com fonte e data.
    - **Novo**: ofertas a acrescentar, com TANB, prazo, mínimo, condições e link.

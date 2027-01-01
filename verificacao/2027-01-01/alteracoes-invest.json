@@ -1,0 +1,110 @@
+{
+ "_nota": "Terceira passagem de 2027-01-01, no browser do computador do Franklin. As três FIN do Banco Invest têm versão nova, de 18 de dezembro de 2026, lidas a 2027-01-01 em https://www.bancoinvest.pt/poupanca-e-investimento/depositos/aplicacoes-a-prazo. A pista veio da tabela do JRJordao no Fórum do Investidor (atualizada a 23/12/2026), que dava o Choice Novos Montantes a 3,10%. Sem data_verificacao: o site do Banco Carregosa continua em manutenção e a página do Bison Rendimento Premium dá 404.",
+ "taxas": [
+  {
+   "id": "invest-choice",
+   "prazo": "3",
+   "de": 2.75,
+   "para": 3.1
+  },
+  {
+   "id": "invest-choice",
+   "prazo": "6",
+   "de": 2.75,
+   "para": 3.1
+  },
+  {
+   "id": "invest-choice",
+   "prazo": "12",
+   "de": 2.75,
+   "para": 3.1
+  },
+  {
+   "id": "invest-dp",
+   "prazo": "3",
+   "de": 1.9,
+   "para": 2.15
+  },
+  {
+   "id": "invest-dp",
+   "prazo": "6",
+   "de": 2.1,
+   "para": 2.4
+  },
+  {
+   "id": "invest-dp",
+   "prazo": "12",
+   "de": 2.25,
+   "para": 2.6
+  },
+  {
+   "id": "invest-dp",
+   "prazo": "24",
+   "de": 2.25,
+   "para": 2.6
+  },
+  {
+   "id": "invest-mais",
+   "prazo": "6",
+   "de": 2.3,
+   "para": 2.7
+  }
+ ],
+ "campos": [
+  {
+   "id": "invest-choice",
+   "campo": "url_fin",
+   "de": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_choice_novos_montantes_20260925.pdf",
+   "para": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_choice_novos_montantes_20261218.pdf"
+  },
+  {
+   "id": "invest-dp",
+   "campo": "url_fin",
+   "de": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_deposito_a_prazo_20260917.pdf",
+   "para": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_deposito_a_prazo_20261218.pdf"
+  },
+  {
+   "id": "invest-mais",
+   "campo": "url_fin",
+   "de": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest-mais_20260917.pdf",
+   "para": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest-mais_20261218.pdf"
+  }
+ ],
+ "notas_sub": [
+  {
+   "id": "invest-choice",
+   "antigo": "Só novos montantes entrados no Banco Invest a partir de 17 de setembro de 2026",
+   "novo": "Só novos montantes entrados no Banco Invest a partir de 18 de dezembro de 2026"
+  },
+  {
+   "id": "invest-choice",
+   "antigo": "TANB de 2,75% reconfirmada a 2026-11-02 no preçário em vigor a 02-10-2026, nos prazos de 92, 183 e 365 dias. Exclusivo para novos montantes no banco a partir de 17 de setembro de 2026, que representem incremento patrimonial face à posição nessa data, com máximo agregado de 150.000€.",
+   "novo": "TANB de 3,10% a 92, 183 e 365 dias confirmada a 2027-01-01 na FIN de 18 de dezembro de 2026. Exclusivo para novos montantes no banco a partir de 18 de dezembro de 2026, que representem incremento patrimonial face à posição nessa data, com máximo agregado de 150.000€."
+  },
+  {
+   "id": "invest-dp",
+   "antigo": "Para qualquer cliente, a partir de 2.000€. A 3 meses paga 1,90%. A partir de 50.000€ as taxas sobem 0,10 pontos (2,20% a 6 meses, 2,35% a 12 e 24 meses).",
+   "novo": "Para qualquer cliente, a partir de 2.000€. A 3 meses paga 2,15%. A partir de 50.000€ as taxas sobem 0,10 pontos (2,50% a 6 meses, 2,70% a 12 e 24 meses)."
+  },
+  {
+   "id": "invest-dp",
+   "antigo": "Confirmado a 2026-10-02 no Folheto de Taxas de Juro do Banco Invest em vigor a 2 de outubro de 2026: 92 dias 1,90%, 183 dias 2,10%, 365 dias 2,25% e 730 dias 2,25% no escalão a partir de 2.000€, e mais 0,10 pontos no escalão a partir de 50.000€.",
+   "novo": "Confirmado a 2027-01-01 na FIN de 18 de dezembro de 2026: 92 dias 2,15%, 183 dias 2,40%, 365 dias 2,60% e 730 dias 2,60% no escalão a partir de 2.000€, e mais 0,10 pontos no escalão a partir de 50.000€."
+  },
+  {
+   "id": "invest-dp",
+   "antigo": "TANB de 1,90% a 3 meses, 2,10% a 6, 2,25% a 12 e 2,25% a 24 confirmadas a 2026-11-02 no preçário do Banco Invest em vigor a 02-10-2026, secção 17.2, no escalão a partir de 2.000€. A partir de 50.000€ as taxas sobem para 2,00%, 2,20%, 2,35% e 2,35%. Máximo agregado de 5.000.000€ por cliente, mobilizações com penalização de 100% dos juros.",
+   "novo": "Máximo agregado de 5.000.000€ por cliente, somando os outros depósitos a prazo em vigor no banco."
+  },
+  {
+   "id": "invest-mais",
+   "antigo": "Confirmado a 2026-10-16 na FIN de 17 de setembro de 2026.",
+   "novo": "Confirmado a 2027-01-01 na FIN de 18 de dezembro de 2026."
+  },
+  {
+   "id": "invest-mais",
+   "antigo": "TANB de 2,30% a 180 dias reconfirmada a 2026-11-02 no preçário em vigor a 02-10-2026. Exclusivo a clientes com mais de 30% do património da conta em ativos, com máximo agregado de 300.000€.",
+   "novo": "TANB de 2,70% a 180 dias confirmada a 2027-01-01 na FIN de 18 de dezembro de 2026. Exclusivo a clientes com mais de 30% do património da conta em ativos, com máximo agregado de 300.000€."
+  }
+ ]
+}
