@@ -1,0 +1,12 @@
+{
+ "_nota": "Verificação automática de 2027-01-01. ABANCA JÁ 6M Livre: a campanha de 2,750% (máximo de 100.000€) acabou a 31-12-2026. A página do produto lida a 2027-01-01 (https://abanca.pt/pt/poupancas/deposito-a-prazo-ja-6-meses) dá TANB de 1,750%, mínimo de 500€ e máximo não aplicável. Sem data_verificacao: nem todas as entradas foram confirmadas nesta execução.",
+ "campos": [
+  {"id": "abanca-ja-livre", "campo": "prazos",
+   "de": {"6": {"tanb": 2.75, "max": 100000}, "12": {"tanb": 1.75}},
+   "para": {"6": {"tanb": 1.75}, "12": {"tanb": 1.75}}}
+ ],
+ "notas_sub": [
+  {"id": "abanca-ja-livre", "antigo": "JÁ 6M Livre (2,750% até 31 de dezembro de 2026, máximo de 100.000€)", "novo": "JÁ 6M Livre (1,750%, sem máximo)"},
+  {"id": "abanca-ja-livre", "antigo": "Confirmado a 2026-12-16 nas páginas dos dois produtos em abanca.pt.", "novo": "Confirmado a 2027-01-01 nas páginas dos dois produtos em abanca.pt. A campanha de 2,750% a 6 meses acabou a 31-12-2026."}
+ ]
+}
