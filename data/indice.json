@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2027-01-01",
  "verificacoes": [
   "2026-09-17",
   "2026-09-26",
@@ -11,7 +11,8 @@
   "2026-12-16",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2027-01-01"
  ],
  "montante": 10000,
  "retencao_irs": 0.28,
@@ -62,7 +63,7 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.505,
+   "mediana": 2.5,
    "mediana_campanhas": 2.75,
    "mediana_sem_condicoes": 2.1
   },
@@ -162,39 +163,28 @@
    "data": "2026-12-23",
    "taxa": 2.721,
    "depositos": 34
+  },
+  {
+   "data": "2027-01-01",
+   "taxa": 2.721,
+   "depositos": 34
   }
  ],
  "alteracoes": {
-  "desde": "2026-12-22",
-  "ate": "2026-12-23",
-  "subidas": [
+  "desde": "2026-12-23",
+  "ate": "2027-01-01",
+  "subidas": [],
+  "descidas": [
    {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
-    "prazo": 12,
-    "antes": 2.51,
-    "depois": 3.16
-   },
-   {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
-    "prazo": 24,
-    "antes": 2.51,
-    "depois": 2.71
-   },
-   {
-    "banco": "bunq",
-    "produto": "Depósito a Prazo",
+    "banco": "ABANCA",
+    "produto": "Depósito a Prazo JÁ Livre",
     "prazo": 6,
-    "antes": 2.31,
-    "depois": 2.51
+    "antes": 2.75,
+    "depois": 1.75
    }
   ],
-  "descidas": [],
   "entraram": [],
-  "sairam": [
-   "Banco Carregosa, Depósito Natal"
-  ]
+  "sairam": []
  },
  "edicoes": [
   {
@@ -240,6 +230,17 @@
     "produto": "Conta poupança a prazo fixo",
     "id": "klarna-fixo",
     "sem_retencao": true
+   }
+  },
+  {
+   "mes": "2027-01",
+   "data": "2027-01-01",
+   "mediana_12m": 2.35,
+   "melhor_12m_sem_condicoes": {
+    "tanb": 3.75,
+    "banco": "BAI Europa",
+    "produto": "Depósito a Prazo Não Mobilizável",
+    "id": "bai-naomob"
    }
   }
  ],
