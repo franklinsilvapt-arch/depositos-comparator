@@ -31,3 +31,37 @@ BCE: facilidade de depósito a 2,75% desde 23/12/2026 (subida de 0,25 p.p. decid
 ## Falhou
 
 - Workflow `verificar-depositos.yml` (dispatch manual, porque o agendamento das 07:00 ainda não tinha corrido): o passo "Guardar relatório no repo" falhou com push rejeitado (não fast-forward), porque o `verificar-precarios.yml` fez push antes. A repetição falhou da mesma forma, porque reusa o mesmo commit. O relatório acima foi recuperado do log. A issue não foi aberta.
+
+
+---
+
+# Segunda passagem, com o Franklin presente (11:00 a 11:25 UTC)
+
+As páginas que de manhã davam PROVENANCE_REQUIRED abriram. Muitas são cópias guardadas: a data vai indicada quando conta.
+
+## Aplicado, aprovado pelo Franklin
+
+`alteracoes-aprovadas.json`: [dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53130459739) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53130478646), ambos com success. A lista passa de 91 para 90 depósitos.
+
+- Saíram `big-especial-natal`, `montepio-especial-6m` e `montepio-especial-6m-novos-capitais`. Nenhum aparece nas listagens atuais do BiG e do Montepio.
+- Entraram `santander-novo-cliente` (6 meses, 2,00%) e `santander-novo-cliente-plus` (6 meses, 2,50%), com os dados das FIN de 31/12/2026.
+
+Correção ao que escrevi de manhã: disse que o preçário do Montepio de 03-12-2026 não tinha os dois depósitos Especial 6 Meses. O verificador só não os procura, porque não estão declarados em `data/precarios.json`. A prova da saída é a listagem do site.
+
+## O que tinha falhado
+
+`verificar-depositos.yml` correu até ao fim ([run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53129856857)) depois da correção do PR #30. Relatório gravado e issue #32 aberta.
+
+## Confirmado nesta passagem, sem diferenças
+
+- BiG: todos, incluindo Renda Mensal (1,85% a 6 meses, 2,10% a 12 meses) e GO 2,75%. O 2,10% a 6 meses do `verificar_precarios.py` é mesmo falso positivo.
+- Montepio, Finantia, Haitong, BPG, BPI, Atlântico, bunq, Klarna, CTT DP XL, ABANCA DP Grow, Crédito Agrícola DP Net Super, Bison Growth, BBVA a 1 ano.
+- Best e Millennium App: iguais, mas lidos num resumo da página e não no texto integral.
+
+## Continua por confirmar, bloqueia a data
+
+- Banco Carregosa: site em manutenção.
+- Banco Invest: a página é uma cópia sem data, com taxas antigas, e os PDF não se deixam ler.
+- Bison Rendimento Premium: a página dá erro.
+
+BNI Europa: DP Natal a 6 meses (3,00%) e 12 meses (3,15%) têm as mesmas taxas do Não Mobilizável que já está na lista. Não acrescentei.
