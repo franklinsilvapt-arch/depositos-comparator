@@ -13,7 +13,7 @@ O script NUNCA altera data/depositos.json. A alteração é feita depois da apro
 do Franklin (ver verificacao/TAREFA.md).
 
 Uso:
-    pip install requests openpyxl beautifulsoup4 pypdf
+    pip install requests openpyxl beautifulsoup4 "pypdf[crypto]"
     python3 scripts/verificar_depositos.py            # mês corrente
     python3 scripts/verificar_depositos.py --sem-bancos   # só o Excel (mais rápido)
 """
