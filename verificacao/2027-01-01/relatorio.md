@@ -246,7 +246,7 @@ BCE: facilidade de depósito a 2,75% desde 23/12/2026 (subida de 0,25 p.p. decid
 
 ## Aplicado
 
-- ABANCA · Depósito a Prazo JÁ Livre, 6 meses: 2,75% (máximo de 100.000€) para 1,75% sem máximo. A campanha acabava a 31/12/2026 e a página do produto lida hoje dá TANB de 1,750%, mínimo de 500€ e "montante máximo: não aplicável" (https://abanca.pt/pt/poupancas/deposito-a-prazo-ja-6-meses). Patch `alteracoes-auto.json`.
+- ABANCA · Depósito a Prazo JÁ Livre, 6 meses: 2,75% (máximo de 100.000€) para 1,75% sem máximo. A campanha acabava a 31/12/2026 e a página do produto lida hoje dá TANB de 1,750%, mínimo de 500€ e "montante máximo: não aplicável" (https://abanca.pt/pt/poupancas/deposito-a-prazo-ja-6-meses). Patch `alteracoes-auto.json`: [dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53115835402) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53115865697), ambos com success. Commit do lf-bot a625058 com data/depositos.json e comparador-depositos.js.
 
 ## Não aplicado, de propósito
 
