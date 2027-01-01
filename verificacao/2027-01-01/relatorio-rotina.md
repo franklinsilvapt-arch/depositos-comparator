@@ -100,7 +100,7 @@ A pista veio da tabela do JRJordao (https://forumdoinvestidor.pt/topic/187-depos
 
 ## Continua a bloquear a data
 
-- Banco Carregosa: o site continua em "manutenção programada" (10 entradas). O preçário no Portal do Cliente Bancário (0235) tem o folheto de taxas de 15-out-2026, anterior às taxas de dezembro.
+- Banco Carregosa: o site continua em "manutenção programada" (9 entradas). O preçário no Portal do Cliente Bancário (0235) tem o folheto de taxas de 15-out-2026, anterior às taxas de dezembro.
 - Bison Rendimento Premium, até haver decisão sobre a remoção.
 
 `meta.data_verificacao` fica em 2026-12-16.
