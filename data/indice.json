@@ -43,7 +43,7 @@
     "id": "haitong-sem"
    },
    "mediana": 2.25,
-   "mediana_campanhas": 2.875,
+   "mediana_campanhas": 3.0,
    "mediana_sem_condicoes": 2.0
   },
   "6": {
@@ -63,8 +63,8 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.5,
-   "mediana_campanhas": 2.75,
+   "mediana": 2.51,
+   "mediana_campanhas": 2.8,
    "mediana_sem_condicoes": 1.975
   },
   "12": {
@@ -83,7 +83,7 @@
     "produto": "Depósito a Prazo Não Mobilizável",
     "id": "bai-naomob"
    },
-   "mediana": 2.35,
+   "mediana": 2.475,
    "mediana_campanhas": 3.0,
    "mediana_sem_condicoes": 2.0
   },
@@ -166,14 +166,71 @@
   },
   {
    "data": "2027-01-01",
-   "taxa": 2.721,
+   "taxa": 2.741,
    "depositos": 34
   }
  ],
  "alteracoes": {
   "desde": "2026-12-23",
   "ate": "2027-01-01",
-  "subidas": [],
+  "subidas": [
+   {
+    "banco": "Banco Invest",
+    "produto": "Invest Mais",
+    "prazo": 6,
+    "antes": 2.3,
+    "depois": 2.7
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Choice Novos Montantes",
+    "prazo": 3,
+    "antes": 2.75,
+    "depois": 3.1
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Choice Novos Montantes",
+    "prazo": 6,
+    "antes": 2.75,
+    "depois": 3.1
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Choice Novos Montantes",
+    "prazo": 12,
+    "antes": 2.75,
+    "depois": 3.1
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Invest Depósito a Prazo",
+    "prazo": 12,
+    "antes": 2.25,
+    "depois": 2.6
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Invest Depósito a Prazo",
+    "prazo": 24,
+    "antes": 2.25,
+    "depois": 2.6
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Invest Depósito a Prazo",
+    "prazo": 6,
+    "antes": 2.1,
+    "depois": 2.4
+   },
+   {
+    "banco": "Banco Invest",
+    "produto": "Invest Depósito a Prazo",
+    "prazo": 3,
+    "antes": 1.9,
+    "depois": 2.15
+   }
+  ],
   "descidas": [
    {
     "banco": "ABANCA",
@@ -242,7 +299,7 @@
   {
    "mes": "2027-01",
    "data": "2027-01-01",
-   "mediana_12m": 2.35,
+   "mediana_12m": 2.475,
    "melhor_12m_sem_condicoes": {
     "tanb": 3.75,
     "banco": "BAI Europa",

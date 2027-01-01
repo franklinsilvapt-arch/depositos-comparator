@@ -441,13 +441,13 @@
       "produto": "Choice Novos Montantes",
       "prazos": {
         "3": {
-          "tanb": 2.75
+          "tanb": 3.1
         },
         "6": {
-          "tanb": 2.75
+          "tanb": 3.1
         },
         "12": {
-          "tanb": 2.75
+          "tanb": 3.1
         }
       },
       "min": 2000,
@@ -460,12 +460,12 @@
       "canal": "Balcão e digital",
       "custo_conta": null,
       "url": "https://www.bancoinvest.pt/poupanca-e-investimento/depositos/aplicacoes-a-prazo",
-      "url_fin": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_choice_novos_montantes_20260925.pdf",
+      "url_fin": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_choice_novos_montantes_20261218.pdf",
       "notas": [
-        "Só novos montantes entrados no Banco Invest a partir de 17 de setembro de 2026, de novos clientes ou clientes atuais. De 2.000€ a 150.000€ acumulados.",
+        "Só novos montantes entrados no Banco Invest a partir de 18 de dezembro de 2026, de novos clientes ou clientes atuais. De 2.000€ a 150.000€ acumulados.",
         "Mobilização antecipada, total ou parcial, com penalização de 100% dos juros.",
         "Transferências para fora do banco custam 0,50€.",
-        "TANB de 2,75% reconfirmada a 2026-11-02 no preçário em vigor a 02-10-2026, nos prazos de 92, 183 e 365 dias. Exclusivo para novos montantes no banco a partir de 17 de setembro de 2026, que representem incremento patrimonial face à posição nessa data, com máximo agregado de 150.000€."
+        "TANB de 3,10% a 92, 183 e 365 dias confirmada a 2027-01-01 na FIN de 18 de dezembro de 2026. Exclusivo para novos montantes no banco a partir de 18 de dezembro de 2026, que representem incremento patrimonial face à posição nessa data, com máximo agregado de 150.000€."
       ],
       "a_confirmar": false
     },
@@ -991,23 +991,23 @@
       "pais": "PT",
       "canal": "Balcão e digital",
       "custo_conta": null,
-      "url_fin": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_deposito_a_prazo_20260917.pdf",
+      "url_fin": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest_deposito_a_prazo_20261218.pdf",
       "max": 5000000,
       "id": "invest-dp",
       "banco": "Banco Invest",
       "produto": "Invest Depósito a Prazo",
       "prazos": {
         "3": {
-          "tanb": 1.9
+          "tanb": 2.15
         },
         "6": {
-          "tanb": 2.1
+          "tanb": 2.4
         },
         "12": {
-          "tanb": 2.25
+          "tanb": 2.6
         },
         "24": {
-          "tanb": 2.25
+          "tanb": 2.6
         }
       },
       "min": 2000,
@@ -1015,11 +1015,11 @@
       "mobilizacao": "total",
       "url": "https://www.bancoinvest.pt/poupanca-e-investimento/depositos/aplicacoes-a-prazo",
       "notas": [
-        "Para qualquer cliente, a partir de 2.000€. A 3 meses paga 1,90%. A partir de 50.000€ as taxas sobem 0,10 pontos (2,20% a 6 meses, 2,35% a 12 e 24 meses).",
+        "Para qualquer cliente, a partir de 2.000€. A 3 meses paga 2,15%. A partir de 50.000€ as taxas sobem 0,10 pontos (2,50% a 6 meses, 2,70% a 12 e 24 meses).",
         "Mobilização antecipada, total ou parcial, com penalização de 100% dos juros.",
         "Transferências para fora do banco custam 0,50€.",
-        "Confirmado a 2026-10-02 no Folheto de Taxas de Juro do Banco Invest em vigor a 2 de outubro de 2026: 92 dias 1,90%, 183 dias 2,10%, 365 dias 2,25% e 730 dias 2,25% no escalão a partir de 2.000€, e mais 0,10 pontos no escalão a partir de 50.000€.",
-        "TANB de 1,90% a 3 meses, 2,10% a 6, 2,25% a 12 e 2,25% a 24 confirmadas a 2026-11-02 no preçário do Banco Invest em vigor a 02-10-2026, secção 17.2, no escalão a partir de 2.000€. A partir de 50.000€ as taxas sobem para 2,00%, 2,20%, 2,35% e 2,35%. Máximo agregado de 5.000.000€ por cliente, mobilizações com penalização de 100% dos juros."
+        "Confirmado a 2027-01-01 na FIN de 18 de dezembro de 2026: 92 dias 2,15%, 183 dias 2,40%, 365 dias 2,60% e 730 dias 2,60% no escalão a partir de 2.000€, e mais 0,10 pontos no escalão a partir de 50.000€.",
+        "Máximo agregado de 5.000.000€ por cliente, somando os outros depósitos a prazo em vigor no banco."
       ],
       "a_confirmar": false
     },
@@ -1892,7 +1892,7 @@
       "produto": "Invest Mais",
       "prazos": {
         "6": {
-          "tanb": 2.3
+          "tanb": 2.7
         }
       },
       "min": 2000,
@@ -1905,13 +1905,13 @@
       "canal": "Digital",
       "custo_conta": null,
       "url": "https://www.bancoinvest.pt/poupanca-e-investimento/depositos/aplicacoes-a-prazo",
-      "url_fin": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest-mais_20260917.pdf",
+      "url_fin": "https://www.bancoinvest.pt/docs/default-source/aplicacoesprazo/invest-mais_20261218.pdf",
       "notas": [
         "Prazo de 180 dias, de 2.000€ a 300.000€.",
         "Exclusivo para clientes que detenham mais de 30% em ativos do total do seu património na respetiva conta junto do Banco Invest.",
         "Mobilização antecipada, total ou parcial, com penalização de 100% dos juros.",
-        "Confirmado a 2026-10-16 na FIN de 17 de setembro de 2026.",
-        "TANB de 2,30% a 180 dias reconfirmada a 2026-11-02 no preçário em vigor a 02-10-2026. Exclusivo a clientes com mais de 30% do património da conta em ativos, com máximo agregado de 300.000€."
+        "Confirmado a 2027-01-01 na FIN de 18 de dezembro de 2026.",
+        "TANB de 2,70% a 180 dias confirmada a 2027-01-01 na FIN de 18 de dezembro de 2026. Exclusivo a clientes com mais de 30% do património da conta em ativos, com máximo agregado de 300.000€."
       ],
       "a_confirmar": false
     },
