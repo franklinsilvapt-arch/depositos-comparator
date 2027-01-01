@@ -69,13 +69,13 @@ BNI Europa: DP Natal a 6 meses (3,00%) e 12 meses (3,15%) têm as mesmas taxas d
 
 ---
 
-# Terceira passagem, no browser do computador do Franklin (12:30 a 13:30 UTC)
+# Terceira passagem, no browser do computador do Franklin (12:25 a 12:45 UTC)
 
 Pedido do Franklin: confirmar o que bloqueava a data e juntar o Fórum do Investidor às fontes de pistas.
 
 ## Aplicado
 
-`alteracoes-invest.json`, pela regra de 2/12 (mudanças a entradas que já existem, lidas em fonte primária):
+`alteracoes-invest.json`, pela regra de 2/12 (mudanças a entradas que já existem, lidas em fonte primária): [dry run](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53139807759) e [aplicação](https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53139932501), ambos com success.
 
 - Banco Invest · Choice Novos Montantes: 2,75% para 3,10% a 3, 6 e 12 meses. Só novos montantes a partir de 18/12/2026.
 - Banco Invest · Invest Depósito a Prazo: 3 meses 1,90% para 2,15%, 6 meses 2,10% para 2,40%, 12 e 24 meses 2,25% para 2,60%. A partir de 50.000€: 2,25%, 2,50%, 2,70% e 2,70%.
