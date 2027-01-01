@@ -1,0 +1,64 @@
+{
+ "_nota": "Decisões do Franklin a 2027-01-01 (15:25). Bison Rendimento Premium: a página do produto mudou para https://bisonbank.com/pt-pt/dp-rendimento-premium-teste/ (lida a 2027-01-01: 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€), com FIN ligada. Bankinter Depósito Top: entra na lista, com a FIN de 01.11.2026 e a página do produto lidas a 2027-01-01. Sem data_verificacao: o site do Banco Carregosa continua em manutenção.",
+ "campos": [
+  {
+   "id": "bison-premium",
+   "campo": "url",
+   "de": "https://bisonbank.com/pt-pt/servicos-de-private-banking/depositos-a-prazo-rendimento-premium-bison-bank/",
+   "para": "https://bisonbank.com/pt-pt/dp-rendimento-premium-teste/"
+  },
+  {
+   "id": "bison-premium",
+   "campo": "url_fin",
+   "de": null,
+   "para": "https://bisonbank.com/wp-content/uploads/2026/10/IMP_FINDP_RPRE_FIN_SIS_DP-Bison-Rendimento-Premium_Site.pdf"
+  }
+ ],
+ "notas_sub": [
+  {
+   "id": "bison-premium",
+   "antigo": "TANB de 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€, confirmada a 2026-12-21 no site do banco.",
+   "novo": "TANB de 3,00% a 3, 6, 12 e 24 meses, de 5.000€ a 250.000€, confirmada a 2027-01-01 na página do produto, que mudou de endereço."
+  }
+ ],
+ "novos": [
+  {
+   "id": "bankinter-top",
+   "banco": "Bankinter",
+   "produto": "Depósito Top",
+   "prazos": {
+    "3": {
+     "tanb": 2.5
+    },
+    "6": {
+     "tanb": 3.0
+    },
+    "12": {
+     "tanb": 2.4
+    },
+    "24": {
+     "tanb": 2.5
+    }
+   },
+   "min": 5000,
+   "max": 250000,
+   "novos": "montantes",
+   "mobilizacao": "total",
+   "juros": "No vencimento",
+   "irs_retido": true,
+   "pais": "ES",
+   "canal": "Balcão e digital",
+   "custo_conta": null,
+   "url": "https://www.bankinter.pt/poupar-investir-no-bankinter/poupar/deposito-top",
+   "url_fin": "https://www.bankinter.pt/documents/20182/852651/FIN_DP_TOP.pdf/01d79afe-a87a-4c03-bd70-9a9e878da511",
+   "notas": [
+    "Só novos montantes vindos de outras instituições financeiras, que aumentem o património da conta face à posição 30 dias antes. De 5.000€ a 250.000€, somando todos os Depósitos Top da conta.",
+    "Mobilização antecipada, parcial ou total, com penalização total dos juros do montante mobilizado.",
+    "Renova automaticamente por igual prazo. A partir da primeira renovação paga 0,50%.",
+    "Sucursal em Portugal do Bankinter espanhol: garantia do fundo espanhol, retenção de IRS em Portugal.",
+    "TANB de 2,50% a 3 meses, 3,00% a 6, 2,40% a 12 e 2,50% a 24 confirmadas a 2027-01-01 na FIN de 1 de novembro de 2026 e na página do produto."
+   ],
+   "a_confirmar": false
+  }
+ ]
+}
