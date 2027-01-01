@@ -43,7 +43,14 @@ jobs:
             echo "Sem relatório novo."
           else
             git commit -m "Verificação por preçário ${{ steps.v.outputs.data }}"
-            git push
+            # Outro workflow pode gravar no main ao mesmo tempo: volta a tentar em vez de falhar.
+            for i in 1 2 3 4 5; do
+              git pull --rebase && git push && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 3))
+            done
+            echo "Não foi possível gravar depois de 5 tentativas"
+            exit 1
           fi
 
       - name: Abrir issue se houver alguma coisa a ver

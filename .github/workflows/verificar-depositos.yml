@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install requests openpyxl beautifulsoup4 pypdf
+      - run: pip install requests openpyxl beautifulsoup4 "pypdf[crypto]" # [crypto]: CGD e ABANCA usam PDF cifrados
       - name: Correr verificação
         run: python3 scripts/verificar_depositos.py
       - name: Guardar relatório no repo
@@ -26,7 +26,14 @@ jobs:
           git config user.email "bot@literaciafinanceira.pt"
           git add verificacao/
           git commit -m "Verificação depósitos $(date +%Y-%m-%d)" || echo "nada a commitar"
-          git push
+          # Outro workflow pode gravar no main ao mesmo tempo: volta a tentar em vez de falhar.
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 3))
+          done
+          echo "Não foi possível gravar depois de 5 tentativas"
+          exit 1
       - name: Abrir issue com o relatório
         uses: actions/github-script@v8
         with:
