@@ -26,4 +26,6 @@ Nota: as janelas de detalhe da página NextGen mostram valores diferentes das FI
 
 `alteracoes-carregosa.json`: o `url_fin` do Depósito Bem-Vindo e da Poupança Crescente era o nome do documento e passou a ser o link da FIN no site do banco.
 
-RUNS
+Runs do workflow `aplicar-alteracoes.yml`:
+- Dry run: https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53291602350 (success)
+- A sério: https://github.com/franklinsilvapt-arch/depositos-comparator/actions/runs/53291727666 (success)
