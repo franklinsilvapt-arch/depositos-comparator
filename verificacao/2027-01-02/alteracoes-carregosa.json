@@ -1,0 +1,7 @@
+{
+  "_fonte": "Páginas de depósitos do Banco Carregosa lidas a 2027-01-02, depois da manutenção do site. Só links de FIN: taxas, montantes e condições sem diferenças.",
+  "campos": [
+    {"id": "carregosa-bemvindo", "campo": "url_fin", "de": "FIN Mod0244V01_BC_PT_09-26", "para": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/fin-dp-bem-vindo.pdf"},
+    {"id": "carregosa-poupanca-crescente", "campo": "url_fin", "de": "FIN Mod0706_BC_PT_10-26", "para": "https://www.bancocarregosa.com/pt/repositorio/fins-dps/deposito-a-prazo-poupanca-crescente.pdf"}
+  ]
+}
